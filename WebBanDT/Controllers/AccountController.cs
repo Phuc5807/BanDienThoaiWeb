@@ -7,8 +7,8 @@ namespace WebBanDT.Controllers
 {
 	public class AccountController : Controller
 	{
-		private UserManager<AppUserModel> _userManager;
-		private SignInManager<AppUserModel> _signInManager;
+		private readonly UserManager<AppUserModel> _userManager;
+		private readonly SignInManager<AppUserModel> _signInManager;
 
 		public AccountController(SignInManager<AppUserModel> signInManager, UserManager<AppUserModel> userManager)
 		{
@@ -18,9 +18,9 @@ namespace WebBanDT.Controllers
 
 		// Hiển thị trang login - GET
 		[HttpGet]
-		public IActionResult Login(string returnUrl)
+		public IActionResult Login()
 		{
-			return View(new LoginViewModel { ReturnUrl = returnUrl });
+			return View(new UserModel()); // Trả về UserModel cho View
 		}
 
 		// Xử lý dữ liệu đăng nhập - POST
@@ -36,39 +36,47 @@ namespace WebBanDT.Controllers
 				{
 					return Redirect(model.ReturnUrl ?? "/");
 				}
+
 				ModelState.AddModelError(string.Empty, "Đăng nhập không thành công.");
 			}
 			return View(model);
 		}
 
 		// Hiển thị trang tạo user - GET
+		[HttpGet]
 		public IActionResult Create()
 		{
-			return View();
+			return View(new UserModel());
 		}
 
 		// Xử lý việc tạo user - POST
 		[HttpPost]
-	
-		public async Task<IActionResult> Create(UserModel user)
+		[ValidateAntiForgeryToken]
+        public async Task<IActionResult> Create(UserModel user)
+        {
+            if (ModelState.IsValid)
+            {
+                AppUserModel newUser = new AppUserModel { UserName = user.Username, Email = user.Email };
+                IdentityResult result = await _userManager.CreateAsync(newUser, user.Password);
+
+                if (result.Succeeded)
+                {
+                    TempData["success"] = "Tạo user thành công";
+                    return Redirect("/Account/Login");
+                }
+
+                foreach (IdentityError error in result.Errors)
+                {
+                    ModelState.AddModelError("", error.Description);
+                }
+            }
+            return View(user);
+        }
+		public async Task<IActionResult> Logout(string returnUlr="/")
 		{
-			if (ModelState.IsValid)
-			{
-				AppUserModel newUser = new AppUserModel { UserName = user.Username, Email = user.Email };
-				IdentityResult result = await _userManager.CreateAsync(newUser, user.Password);
-
-				if (result.Succeeded)
-				{
-					TempData["success"] = "Tạo user thành công";
-					return Redirect("/account/login");
-				}
-
-				foreach (IdentityError error in result.Errors)
-				{
-					ModelState.AddModelError("", error.Description);
-				}
-			}
-			return View(user);
+			await _signInManager.SignOutAsync();
+			return Redirect(returnUlr);
 		}
-	}
+    }
 }
+
