@@ -9,9 +9,9 @@
         pageNo = pager.CurrentPage;
     }
 }
-<h3>List Products</h3>
-<a asp-action="Create" asp-controller="Product">Add Product</a>
-<table class="table">
+<h3>Danh sách sản phẩm</h3>
+<a asp-action="Create" asp-controller="Product">Thêm mới</a>
+<table class="table" id="my-table">
     <thead>
         <tr>
             <th scope="col">#</th>
@@ -22,7 +22,7 @@
             <th scope="col">Product Slug </th>
             <th scope="col">Product Category </th>
             <th scope="col">Product Brand </th>
-            <th scope="col">Product Manage </th>
+            <th scope="col">Hành động </th>
         </tr>
     </thead>
     <tbody>
@@ -33,14 +33,14 @@
                 <td>@item.Name</td>
                 @* <td>@item.Description</td> *@
                 <td>@Html.Raw(item.Description)</td>
-                <td>@item.Price</td>
+                <td>@item.Price.ToString("#,##0 VNĐ")</td>
                 <td><img src="~/media/products/@item.Image" width="120"/></td>
                 <td>@item.Slug</td>
                 <td>@item.Category.Name</td>
                 <td>@item.Brand.Name</td>
                 <td>
-                    <a asp-action="Edit" class="btn btn-warning btn-sm confirmDeletion" asp-controller="Product" asp-route-Id="@item.Id" class="btn btn-warning btn-sm">Edit</a>
-                    <a asp-action="Delete" class="btn btn-danger btn-sm confirmDeletion" asp-controller="Product" asp-route-Id="@item.Id" class="btn btn-danger btn-sm">Delete</a>
+                    <a asp-action="Edit" class="btn btn-warning btn-sm confirmDeletion" asp-controller="Product" asp-route-Id="@item.Id" class="btn btn-warning btn-sm">Sửa</a>
+                    <a asp-action="Delete" class="btn btn-danger btn-sm confirmDeletion" asp-controller="Product" asp-route-Id="@item.Id" class="btn btn-danger btn-sm">Xóa</a>
                 </td>
             </tr>
         }
@@ -48,4 +48,7 @@
       
     </tbody>
 </table>
-<partial name="_PaginPartial" model="@pager" />
+@* <partial name="_PaginPartial" model="@pager" /> *@
+@section Scripts{
+   
+}

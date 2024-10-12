@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "ROTLRmjfj3h2qey5eUG8tS8uR/dK3ETk1aqAq4JkiSw=",
+  "Hash": "KdoEjT3pAFXSIZLEBf4+sPSMG6EshABtrSrcYoGdMuw=",
   "Source": "WebBanDT",
   "BasePath": "_content/WebBanDT",
   "Mode": "Default",
@@ -395,6 +395,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\js\\price-range.js"
+    },
+    {
+      "Identity": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\Scripts.js",
+      "SourceId": "WebBanDT",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\",
+      "BasePath": "_content/WebBanDT",
+      "RelativePath": "js/Scripts.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\Scripts.js"
     },
     {
       "Identity": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",

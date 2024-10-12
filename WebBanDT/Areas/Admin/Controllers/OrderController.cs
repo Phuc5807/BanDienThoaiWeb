@@ -23,5 +23,25 @@ namespace WebBanDT.Areas.Admin.Controllers
 			var detailsOrder=await _dataContext.OrderDetails.Include(od=>od.Product).Where(od=>od.OrderCode==orderCode).ToListAsync();
             return View(detailsOrder);
         }
+		[HttpPost]
+        public async Task<IActionResult> UpdateOrder(string orderCode,int status)
+		{
+            var order = await _dataContext.Orders.FirstOrDefaultAsync(o=>o.OrderCode== orderCode);
+			if (order == null)
+			{
+				return NotFound();
+			}
+			order.Status = status;
+			try
+			{
+				await _dataContext.SaveChangesAsync();
+				return Ok(new { success = true, message = "Trạng thái đơn hàng đã được cập nhật thành công" });
+				
+			}catch (Exception ex)
+			{
+				return StatusCode(500,"Xảy ra lỗi trong quá trình cập nhật đơn hàng");
+			}
+           
+        }
     }
 }

@@ -41,6 +41,10 @@
       "PackagePath": "staticwebassets\\favicon.ico"
     },
     {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\Scripts.js",
+      "PackagePath": "staticwebassets\\js\\Scripts.js"
+    },
+    {
       "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\bootstrap.min.js",
       "PackagePath": "staticwebassets\\js\\bootstrap.min.js"
     },

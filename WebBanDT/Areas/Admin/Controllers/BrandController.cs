@@ -76,7 +76,7 @@ namespace WebBanDT.Areas.Admin.Controllers
 
                 _dataContext.Add(brand);
                 await _dataContext.SaveChangesAsync();
-                TempData["success"] = "Thêm danh mục thành công";
+                TempData["success"] = "Thêm thương hiệu thành công";
                 return RedirectToAction("Index");
             }
             else
@@ -139,7 +139,7 @@ namespace WebBanDT.Areas.Admin.Controllers
 
             _dataContext.Brands.Remove(brand);
             await _dataContext.SaveChangesAsync();
-            TempData["success"] = "Thương hiêju đã xóa";
+            TempData["success"] = "Thương hiệu đã xóa";
             return RedirectToAction("Index");
         }
     }

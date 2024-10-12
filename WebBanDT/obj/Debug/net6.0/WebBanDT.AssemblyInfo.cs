@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WebBanDT")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+236fe96381724d6b79d25ce1f974f033ceb3a694")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e51a66e68e91fa52ff457bb3151036ef5c4df44e")]
 [assembly: System.Reflection.AssemblyProductAttribute("WebBanDT")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WebBanDT")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

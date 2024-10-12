@@ -1,5 +1,6 @@
 ﻿using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using WebBanDT.Areas.Admin.Repository;
 using WebBanDT.Models;
 using WebBanDT.Models.Repository;
 
@@ -9,6 +10,8 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddDbContext<DataContext>(options =>{
     options.UseSqlServer(builder.Configuration["ConnectionStrings:ConnectedDb"]);
 });
+//Add Email Sender
+builder.Services.AddTransient<IEmailSender, EmailSender>();
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 builder.Services.AddDistributedMemoryCache();

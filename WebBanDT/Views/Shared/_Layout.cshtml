@@ -8,6 +8,7 @@
 	<title>TTD Shop</title>
 	<link href="~/css/bootstrap.min.css" rel="stylesheet">
 	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet"> <!--icon-->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
 	<link href="~/css/prettyPhoto.css" rel="stylesheet">
 	<link href="~/css/price-range.css" rel="stylesheet">
 	<link href="~/css/animate.css" rel="stylesheet">
@@ -102,9 +103,13 @@
 						</div>
 					</div>
 					<div class="col-sm-3">
-						<div class="search_box pull-right">
-							<input type="text" placeholder="Search" />
-						</div>
+						<form asp-controller="Product" asp-action="Search" menthod="post">
+							<div class="search_box pull-right">
+								<input type="text" placeholder="Tìm kiếm sản phẩm ngay...." name="searchTerm"/>
+								<button class="btn btn-warning" type="submit">Tìm kiếm</button>
+							</div>
+						</form>
+						
 					</div>
 				</div>
 			</div>
@@ -194,6 +199,7 @@
 	<script src="~/js/price-range.js"></script>
 	<script src="~/js/jquery.prettyPhoto.js"></script>
 	<script src="~/js/main.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
 	@await RenderSectionAsync("Scripts",required:false)
 </body>
 </html>

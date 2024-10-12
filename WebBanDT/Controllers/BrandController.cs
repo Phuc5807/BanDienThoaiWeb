@@ -17,7 +17,7 @@ namespace WebBanDT.Controllers
 			BrandModel brand = _dataContext.Brands.Where(p => p.Slug == Slug).FirstOrDefault();
 			if (brand == null) return RedirectToAction("Index");
 			var productsByBrand = _dataContext.Products.Where(p => p.BrandId == brand.Id);
-
+			ViewBag.Slug = Slug;	
 			return View(await productsByBrand.OrderByDescending(p => p.Id).ToListAsync());
 		}
 	}

@@ -17,7 +17,7 @@ namespace WebBanDT.Controllers
 			CategoryModel category= _dataContext.Categories.Where(p=>p.Slug == Slug).FirstOrDefault();
 			if (category == null) return RedirectToAction("Index");
 			var productsByCategory = _dataContext.Products.Where(p => p.CategoryId == category.Id);
-
+			ViewBag.Slug = Slug;
 			return View(await productsByCategory.OrderByDescending(p=>p.Id).ToListAsync());
 		}
 	}
