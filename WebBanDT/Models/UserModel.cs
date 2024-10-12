@@ -10,7 +10,7 @@ public class UserModel
     [Required(ErrorMessage = "Vui lòng nhập Email")]
     [EmailAddress(ErrorMessage = "Địa chỉ email không hợp lệ")]
     public string Email { get; set; }
-
+    public string Phone { get; set; }
     [DataType(DataType.Password)]
     [Required(ErrorMessage = "Vui lòng nhập Password")]
     public string Password { get; set; }

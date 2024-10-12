@@ -10,7 +10,8 @@ using WebBanDT.Models.Repository;
 namespace WebBanDT.Areas.Admin.Controllers
 {
     [Area("Admin")]
-    [Authorize]
+    
+    [Authorize(Roles = "Admin")] // Chỉ cho phép người dùng có vai trò Admin
     public class ProductController : Controller
     {
         private readonly DataContext _dataContext;

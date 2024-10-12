@@ -6,5 +6,6 @@ namespace WebBanDT.Models
 
 	{
 		public string Occupation;
+		public string RoleId { get; set; }
 	}
 }

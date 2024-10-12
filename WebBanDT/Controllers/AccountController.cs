@@ -56,7 +56,7 @@ namespace WebBanDT.Controllers
         {
             if (ModelState.IsValid)
             {
-                AppUserModel newUser = new AppUserModel { UserName = user.Username, Email = user.Email };
+                AppUserModel newUser = new AppUserModel { UserName = user.Username, Email = user.Email,PhoneNumber=user.Phone };
                 IdentityResult result = await _userManager.CreateAsync(newUser, user.Password);
 
                 if (result.Succeeded)

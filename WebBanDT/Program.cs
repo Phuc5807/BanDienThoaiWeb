@@ -46,10 +46,10 @@ app.UseHttpsRedirection();
 app.UseStaticFiles();
 //phải để đúng vị trí
 app.UseRouting();
-app.UseAuthentication(); //xác thực
+app.UseAuthentication(); //xác thực đăng nhập trước
 
 
-app.UseAuthorization();
+app.UseAuthorization();//kiểm tra quyền
 //backend
 app.MapControllerRoute(
     name: "Areas",
@@ -71,5 +71,5 @@ app.MapControllerRoute(
     pattern: "{controller=Home}/{action=Index}/{id?}");
 
 
-SeedData.SeedingData(context);
+//SeedData.SeedingData(context);
 app.Run();

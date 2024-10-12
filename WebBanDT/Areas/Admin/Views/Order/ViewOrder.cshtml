@@ -1,0 +1,43 @@
+﻿@model IEnumerable<OrderDetailModel>
+@{
+    ViewData["title"] = "Chi tiết đơn hàng";
+}
+<h3>Danh sách đơn hàng</h3>
+
+<table class="table">
+    <thead>
+        <tr>
+
+            <th scope="col">Order Code</th>
+            <th scope="col"> User Name </th>
+            <th scope="col">Oder Date </th>
+            <th scope="col">Order Status</th>
+
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <th scope="row">@item.OrderCode</th>
+                @* <td>@item.UserName</td>
+                @* <td>@item.Description</td> 
+                <td>@Html.Raw(item.CreatedDate)</td>
+                <td>
+                    @if (@item.Status == 1)
+                    {
+                        <span class="text text-success"> Đơn hàng mới</span>
+                    }
+                    else
+                    {
+                        <span class="text text-success"> Đơn hàng dã xử lý</span>
+                    }
+                </td> *@
+              
+            </tr>
+        }
+
+
+    </tbody>
+</table>
+
