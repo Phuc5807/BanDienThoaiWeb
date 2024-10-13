@@ -94,6 +94,22 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
+[D:/HK1Nam3/DoAnPhamMemLT/git_lay_code_DAPM/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Slider/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2xpZGVyXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HK1Nam3/DoAnPhamMemLT/git_lay_code_DAPM/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Slider/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2xpZGVyXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HK1Nam3/DoAnPhamMemLT/git_lay_code_DAPM/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Slider/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2xpZGVyXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HK1Nam3/DoAnPhamMemLT/git_lay_code_DAPM/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Slider/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2xpZGVyXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
 [D:/HK1Nam3/DoAnPhamMemLT/git_lay_code_DAPM/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/User/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcVXNlclxDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
@@ -180,6 +196,10 @@ build_metadata.AdditionalFiles.CssScope =
 
 [D:/HK1Nam3/DoAnPhamMemLT/git_lay_code_DAPM/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_SidebarPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9TaWRlYmFyUGFydGlhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HK1Nam3/DoAnPhamMemLT/git_lay_code_DAPM/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_SliderPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9TbGlkZXJQYXJ0aWFsLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/HK1Nam3/DoAnPhamMemLT/git_lay_code_DAPM/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_ValidationScriptsPartial.cshtml]

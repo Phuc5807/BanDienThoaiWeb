@@ -156,6 +156,7 @@ namespace WebBanDT.Areas.Admin.Controllers
             }
 
         }
+        [HttpPost]
         public async Task<IActionResult> Delete(int Id)
         {
             ProductModel product = await _dataContext.Products.FindAsync(Id);
@@ -175,15 +176,7 @@ namespace WebBanDT.Areas.Admin.Controllers
             {
                 ModelState.AddModelError("", "An error occurred while deleteing the product image");
             }
-            //if (!string.Equals(product.Image, "noimage.jpg"))
-            //{ 
-            //    string uploadDir = Path.Combine(_webHostEnviroment.WebRootPath, "media/products");
-            //    string oldfileImage = Path.Combine(uploadDir, product.Image);
-            //    if(System.IO.File.Exists(oldfileImage))
-            //    {
-            //        System.IO.File.Delete(oldfileImage);
-            //    }
-            //}
+          
             _dataContext.Products.Remove(product);
             await _dataContext.SaveChangesAsync();
             TempData["error"] = "Sản phẩm đã xóa";

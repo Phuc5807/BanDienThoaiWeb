@@ -1,6 +1,8 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using WebBanDT.Models;
 using WebBanDT.Models.Repository;
+using WebBanDT.Models.ViewModels;
 
 namespace WebBanDT.Controllers
 {
@@ -11,21 +13,49 @@ namespace WebBanDT.Controllers
 		{
 			_dataContext = context;
 		}
-		public IActionResult Index()
+		public async Task<IActionResult> Index()
 		{
-			return View();
+			var products = await _dataContext.Products.ToListAsync();
+			return View(products);
 		}
+
 		public async Task<IActionResult> Details(int Id)
 		{
-			if(Id == null) return RedirectToAction("Index");
-			var productsById = _dataContext.Products.Where(p => p.Id == Id).FirstOrDefault();
-			//
-			var relatedProducts=await _dataContext.Products
-				.Where(p=>p.CategoryId == productsById.CategoryId&&p.Id!=productsById.Id)
-				.Take(4)
-				.ToListAsync();
-			ViewBag.RelatedProducts=relatedProducts;
-			return View(productsById);
+			//if(Id ==null) return RedirectToAction("Index");//vừa đổi Id==0 thành cái kia
+			//var productsById = _dataContext.Products
+			//	.Include(p=>p.Ratings).Where(p => p.Id == Id).FirstOrDefault();
+			//         //
+			//         if (productsById == null)
+			//         {
+			//             TempData["error"] = "Sản phẩm không tồn tại.";
+			//             return RedirectToAction("Index","Home");
+			//         }
+			if (Id <= 0) return RedirectToAction("Index");
+			var productsById = await _dataContext.Products
+				.Include(p => p.Ratings)
+				.FirstOrDefaultAsync(p => p.Id == Id);
+
+			if (productsById == null)
+			{
+				TempData["error"] = "Sản phẩm không tồn tại.";
+				return RedirectToAction("Index", "Home");
+			}
+			if (productsById != null)
+            {
+                var relatedProducts = await _dataContext.Products
+                    .Where(p => p.CategoryId == productsById.CategoryId && p.Id != productsById.Id)
+                    .Take(4)
+                    .ToListAsync();
+                ViewBag.RelatedProducts = relatedProducts;
+            }
+
+
+            var viewModel = new ProductDetailsViewModel
+			{
+				ProductDetals = productsById,
+			//	RatingDetails=productsById.Ratings
+			};
+			return View(viewModel);
 		}
 		public async Task<IActionResult> Search(string searchTerm)
 		{
@@ -35,5 +65,41 @@ namespace WebBanDT.Controllers
 			ViewBag.Keyword=searchTerm;
 			return View(products);
 		}
-	}
+        public async Task<IActionResult> CommentProduct(RatingModel rating)
+		{
+			if(ModelState.IsValid)
+			{
+				var ratingEntity = new RatingModel
+				{
+					ProductId = rating.ProductId,
+					Name = rating.Name,
+					Email = rating.Email,
+					Comment = rating.Comment,
+					Star = rating.Star
+					//Cac trg khac neu can
+				};
+				_dataContext.Ratings.Add(ratingEntity);
+				await _dataContext.SaveChangesAsync();
+				TempData["success"] = "Thêm đánh giá thành công";
+				return Redirect(Request.Headers["Referer"]);
+			}
+			else
+			{
+                TempData["error"] = "Model có vài thứ đang bị lỗi";
+				List<string> errors = new List<string>();
+				foreach (var value in ModelState.Values)
+				{
+					foreach (var error in value.Errors)
+					{
+						errors.Add(error.ErrorMessage);
+					}
+				}
+				string errorMessage=string.Join("\n ", errors);
+				return RedirectToAction("Details", new { id=rating.ProductId});
+            }
+
+            return Redirect(Request.Headers["Referer"]);
+        }
+
+    }
 }

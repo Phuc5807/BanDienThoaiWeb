@@ -309,20 +309,112 @@
       "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
     },
     {
-      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\1.jpg",
-      "PackagePath": "staticwebassets\\media\\products\\1.jpg"
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\google-pixel-5a.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\google-pixel-5a.jpg"
     },
     {
-      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\2.jpg",
-      "PackagePath": "staticwebassets\\media\\products\\2.jpg"
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\google-pixel-6-pro.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\google-pixel-6-pro.jpg"
     },
     {
-      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\macbook m1.png",
-      "PackagePath": "staticwebassets\\media\\products\\macbook m1.png"
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\huawei-mate-x2.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\huawei-mate-x2.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\huawei-p50-pro.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\huawei-p50-pro.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\iphone-13-pro-max.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\iphone-13-pro-max.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\iphone-se-2022.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\iphone-se-2022.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\oneplus-9-pro.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\oneplus-9-pro.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\oneplus-nord-2.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\oneplus-nord-2.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\oppo-a94.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\oppo-a94.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\oppo-reno6-pro.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\oppo-reno6-pro.jpg"
     },
     {
       "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\oppo_F9.jpg",
       "PackagePath": "staticwebassets\\media\\products\\oppo_F9.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\phone-13-pro-max.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\phone-13-pro-max.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\realme-c25.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\realme-c25.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\realme-gt.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\realme-gt.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\samsung-galaxy-s21-ultra.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\samsung-galaxy-s21-ultra.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\samsung-galaxy-z-fold3.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\samsung-galaxy-z-fold3.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\sony-xperia-1-iii.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\sony-xperia-1-iii.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\sony-xperia-5-iii.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\sony-xperia-5-iii.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\star.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\star.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\vivo-x60-pro.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\vivo-x60-pro.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\vivo-y20.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\vivo-y20.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\xiaomi-mi-11.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\xiaomi-mi-11.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\xiaomi-poco-x3-pro.jpg",
+      "PackagePath": "staticwebassets\\media\\products\\xiaomi-poco-x3-pro.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\slider\\banner1.jpg",
+      "PackagePath": "staticwebassets\\media\\slider\\banner1.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\slider\\banner1.png",
+      "PackagePath": "staticwebassets\\media\\slider\\banner1.png"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\slider\\banner2.jpg",
+      "PackagePath": "staticwebassets\\media\\slider\\banner2.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\slider\\banner4.jpg",
+      "PackagePath": "staticwebassets\\media\\slider\\banner4.jpg"
     },
     {
       "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.WebBanDT.Microsoft.AspNetCore.StaticWebAssets.props",

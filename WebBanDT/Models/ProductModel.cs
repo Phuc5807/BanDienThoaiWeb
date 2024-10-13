@@ -25,9 +25,11 @@ namespace WebBanDT.Models
         public BrandModel Brand { get; set; }
         public CategoryModel Category { get; set; }
         public string Image { get; set; } 
+        public RatingModel Ratings { get; set; }
 		[NotMapped]
 		[FileExtension]
         [Required(ErrorMessage = "Yêu cầu chọn hình ảnh sản phẩm")]
         public IFormFile? ImageUpload {  get; set; }
+
 	}
 }
