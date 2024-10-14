@@ -309,6 +309,14 @@
       "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
     },
     {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\logo\\cuahang.jpg",
+      "PackagePath": "staticwebassets\\media\\logo\\cuahang.jpg"
+    },
+    {
+      "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\logo\\logo.png",
+      "PackagePath": "staticwebassets\\media\\logo\\logo.png"
+    },
+    {
       "Id": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\google-pixel-5a.jpg",
       "PackagePath": "staticwebassets\\media\\products\\google-pixel-5a.jpg"
     },

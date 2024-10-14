@@ -1,0 +1,37 @@
+﻿@model ContactModel
+
+<div class="row">
+    <div class="col-sm-2 text-center">
+        <div class="companyinfo">
+            <img src="~/media/logo/@Model.LogoImage" width="150" height="150" alt="Company Logo" />
+            <p>@Html.Raw(Model.Description)</p>
+        </div>
+    </div>
+    
+    <div class="col-sm-3">
+        <div class="address">
+            <h5><strong>Tên liên hệ:</strong> @Model.Name</h5>
+            <h5><strong>Email liên hệ:</strong> @Model.Email</h5>
+            <h5><strong>Điện thoại liên hệ:</strong> @Model.Phone</h5>
+        </div>
+    </div>
+    <div class="col-sm-7">
+        <div class="map-container">
+            @Html.Raw(Model.Map)
+        </div>
+    </div>
+</div>
+
+<style>
+    .companyinfo {
+        margin-bottom: 20px; /* Add spacing for better separation */
+    }
+    .map-container {
+        height: 300px; /* Set a fixed height for the map */
+        overflow: hidden; /* Hide overflow */
+        border: 1px solid #ccc; /* Optional: Add a border around the map */
+    }
+    .address h5 {
+        margin-bottom: 10px; /* Add spacing between address lines */
+    }
+</style>

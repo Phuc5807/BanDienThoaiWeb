@@ -18,12 +18,48 @@ namespace WebBanDT.Controllers
 			_dataContext = context;
 		}
 
-        public IActionResult Index()
+		public IActionResult Index(int pg = 1)
+		{
+			const int pageSize = 6; // 6 sản phẩm mỗi trang
+
+			// Đảm bảo số trang không nhỏ hơn 1
+			if (pg < 1)
+			{
+				pg = 1;
+			}
+
+			// Truy vấn tổng số bản ghi trong cơ sở dữ liệu
+			int recsCount = _dataContext.Products.Count();
+
+			// Tạo một instance mới của Paginate dựa trên tổng số bản ghi và trang hiện tại
+			var pager = new Paginate(recsCount, pg, pageSize);
+
+			// Tính số bản ghi cần bỏ qua
+			int recSkip = (pg - 1) * pageSize;
+
+			// Lấy các sản phẩm cần thiết với phân trang và bao gồm các thực thể liên quan
+			var data = _dataContext.Products
+								   .Include(p => p.Category)
+								   .Include(p => p.Brand)
+								   .Skip(recSkip)
+								   .Take(pager.PageSize)
+								   .ToList();
+
+			// Lấy các slider với trạng thái == 1
+			var sliders = _dataContext.Sliders.Where(s => s.Status == 1).ToList();
+
+			// Truyền pager và sliders đến view qua ViewBag
+			ViewBag.Pager = pager;
+			ViewBag.Sliders = sliders;
+
+			// Truyền dữ liệu sản phẩm đã phân trang đến view
+			return View(data);
+		}
+
+		public async Task<IActionResult>Contact()
         {
-            var products =_dataContext.Products.Include("Category").Include("Brand").ToList();
-            var sliders=_dataContext.Sliders.Where(s=>s.Status==1).ToList();
-            ViewBag.Sliders = sliders;
-            return View(products);
+            var contact=await _dataContext.Contacts.FirstAsync();	
+            return View(contact);
         }
 
         public IActionResult Privacy()

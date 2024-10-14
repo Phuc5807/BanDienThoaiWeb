@@ -45,6 +45,7 @@
 							<ul class="nav navbar-nav">
 								<li><a href="#"><i class="fa fa-user"></i> Account</a></li>
 								<li><a href="#"><i class="fa fa-star"></i> Wishlist</a></li>
+								<li><a href="#"><i class="fa fa-user"></i> Compare</a></li>
 								<li><a asp-action="Index" asp-controller="Cart"><i class="fa fa-shopping-cart"></i> Cart</a></li>
 								@if(User.Identity?.IsAuthenticated ?? false)
 								{
@@ -84,11 +85,11 @@
 								<li class="dropdown">
 									<a asp-controller="Product">Shop<i class="fa fa-angle-down"></i></a>
 									<ul role="menu" class="sub-menu">
-										<li><a asp-action="Index" asp-controller="Category">Categories</a></li>
-										<li><a asp-action="Details" asp-controller="Product">Product Details</a></li>
+										@* <li><a asp-action="Index" asp-controller="Category">Categories</a></li>
+										<li><a asp-action="Details" asp-controller="Product">Product Details</a></li> *@
 										<li><a asp-action="Checkout" asp-controller="Cart">Checkout</a></li>
 										<li><a asp-action="Index" asp-controller="Cart">Cart</a></li>
-										<li><a >Login</a></li>
+										<li><a asp-action="Login" asp-controller="Account">Login</a></li>
 									</ul>
 								</li>
 								<li class="dropdown">
@@ -99,7 +100,7 @@
 									</ul>
 								</li>
 								<li><a href="404.html">404</a></li>
-								<li><a href="contact-us.html">Contact</a></li>
+								<li><a asp-action="Contact" asp-controller="Home">Contact</a></li>
 							</ul>
 						</div>
 					</div>
@@ -128,12 +129,90 @@
 		</div>
 	</section>
 
+
 	<footer id="footer">
-	
-	đây là footer
+			<!--Footer-->
+			<partial name="_FooterPartial"/>
 
-	</footer><!--/Footer-->
+			@* <div class="footer-widget">
+				<div class="container">
+					<div class="row">
+						<div class="col-sm-2">
+							<div class="single-widget">
+								<h2>Service</h2>
+								<ul class="nav nav-pills nav-stacked">
+									<li><a href="#">Online Help</a></li>
+									<li><a href="#">Contact Us</a></li>
+									<li><a href="#">Order Status</a></li>
+									<li><a href="#">Change Location</a></li>
+									<li><a href="#">FAQ’s</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-sm-2">
+							<div class="single-widget">
+								<h2>Quock Shop</h2>
+								<ul class="nav nav-pills nav-stacked">
+									<li><a href="#">T-Shirt</a></li>
+									<li><a href="#">Mens</a></li>
+									<li><a href="#">Womens</a></li>
+									<li><a href="#">Gift Cards</a></li>
+									<li><a href="#">Shoes</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-sm-2">
+							<div class="single-widget">
+								<h2>Policies</h2>
+								<ul class="nav nav-pills nav-stacked">
+									<li><a href="#">Terms of Use</a></li>
+									<li><a href="#">Privecy Policy</a></li>
+									<li><a href="#">Refund Policy</a></li>
+									<li><a href="#">Billing System</a></li>
+									<li><a href="#">Ticket System</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-sm-2">
+							<div class="single-widget">
+								<h2>About Shopper</h2>
+								<ul class="nav nav-pills nav-stacked">
+									<li><a href="#">Company Information</a></li>
+									<li><a href="#">Careers</a></li>
+									<li><a href="#">Store Location</a></li>
+									<li><a href="#">Affillate Program</a></li>
+									<li><a href="#">Copyright</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-sm-3 col-sm-offset-1">
+							<div class="single-widget">
+								<h2>About Shopper</h2>
+								<form action="#" class="searchform">
+									<input type="text" placeholder="Your email address" />
+									<button type="submit" class="btn btn-default"><i class="fa fa-arrow-circle-o-right"></i></button>
+									<p>Get the most recent updates from <br />our site and be updated your self...</p>
+								</form>
+							</div>
+						</div>
 
+					</div>
+				</div>
+			</div> *@
+
+			<div class="footer-bottom">
+				<div class="container">
+					<div class="row">
+						<p class="pull-left">Copyright © 2024 TTD-SHOPPER Inc. All rights reserved.</p>
+					<p class="pull-right">Thiết kế bởi <span><a target="_blank" href="https://www.facebook.com/tien.trung.71868964" style="color: #007bff;">Nhóm G13-18 Đồ Án Phần Mềm</a></span></p>
+
+					</div>
+				</div>
+			</div>
+
+		</footer><!--/Footer-->
+	<div id="fb-root"></div>
+	<script async defer crossorigin="anonymous" src="https://connect.facebook.net/vi_VN/sdk.js#xfbml=1&version=v21.0"></script>
 
 
 	<script src="~/js/jquery.js"></script>

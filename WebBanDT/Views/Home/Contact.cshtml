@@ -1,0 +1,65 @@
+﻿<h2 class="text-center">Thông tin liên hệ của TTD shop</h2>
+@model ContactModel
+
+<div class="row">
+
+   
+
+    <div class="col-sm-4">
+        <div class="fb-page"
+             data-href="https://www.facebook.com/FPTShopOnline"
+             data-tabs="timeline"
+             data-width=""
+             data-height=""
+             data-small-header="false"
+             data-adapt-container-width="true"
+             data-hide-cover="false"
+             data-show-facepile="true">
+            <blockquote cite="https://www.facebook.com/FPTShopOnline" class="fb-xfbml-parse-ignore">
+                <a href="https://www.facebook.com/FPTShopOnline">FPT Shop (Fptshop.com.vn)</a>
+            </blockquote>
+        </div>
+    </div>
+    <div class="col-sm-5 col-md-5">
+        <div class="map-container">
+            @Html.Raw(Model.Map)
+        </div>
+    </div>
+    <div class="col-sm-3">
+        <div class="address">
+            <h5><strong>Tên liên hệ:</strong> @Model.Name</h5>
+            <h5><strong>Email liên hệ:</strong> <a href="mailto:@Model.Email">@Model.Email</a></h5>
+            <h5><strong>Điện thoại liên hệ:</strong> <a href="tel:@Model.Phone">@Model.Phone</a></h5>
+        </div>
+    </div>
+
+</div>
+
+<style>
+    .text-center {
+        text-align: center; /* Center-align the heading */
+        margin-bottom: 20px; /* Add spacing below the heading */
+    }
+
+    .map-container {
+        height: 300px; /* Fixed height for the map */
+        overflow: hidden; /* Hide overflow */
+        border: 1px solid #ccc; /* Border around the map */
+        border-radius: 5px; /* Rounded corners */
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+    }
+
+    .address h5 {
+        margin-bottom: 10px; /* Spacing between address lines */
+        color: #333; /* Text color */
+    }
+
+        .address h5 strong {
+            color: #007bff; /* Strong text color */
+        }
+
+    .fb-page {
+        margin: 0 auto; /* Center the Facebook page */
+        max-width: 400px; /* Set max width for the Facebook page */
+    }
+</style>

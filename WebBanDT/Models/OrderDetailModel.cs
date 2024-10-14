@@ -12,7 +12,7 @@ namespace WebBanDT.Models
 		public double Price { get; set; }
 		public int Quantity { get; set; }
 		public string Address { get; set; }
-	//	[ForeignKey("ProductId")]
+		//[ForeignKey("ProductId")]
 		public ProductModel Product { get; set; }
 	}
 }
