@@ -12,4 +12,5 @@ namespace WebBanDT.Models
         [ForeignKey("ProductId")]
         public ProductModel Product { get; set; }
     }
+
 }

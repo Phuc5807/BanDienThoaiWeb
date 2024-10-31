@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "co1/rL0A22Y=",
+  "dgSpecHash": "I9VM8VPDfXY=",
   "success": true,
-  "projectFilePath": "D:\\HK1Nam3\\DoAnPhamMemLT\\git_lay_code_DAPM\\WebBanDT_Asp.netCore\\WebBanDT\\WebBanDT.csproj",
+  "projectFilePath": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\WebBanDT.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\PC\\.nuget\\packages\\azure.core\\1.24.0\\azure.core.1.24.0.nupkg.sha512",
     "C:\\Users\\PC\\.nuget\\packages\\azure.identity\\1.6.0\\azure.identity.1.6.0.nupkg.sha512",

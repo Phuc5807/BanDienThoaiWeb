@@ -2,6 +2,7 @@
 using WebBanDT.Models.Repository;
 using WebBanDT.Models;
 using Microsoft.EntityFrameworkCore;
+using System.Globalization;
 
 namespace WebBanDT.Controllers
 {
@@ -12,13 +13,52 @@ namespace WebBanDT.Controllers
 		{
 			_dataContext = context;
 		}
-		public async Task<IActionResult> Index(string Slug = "")
+		public async Task<IActionResult> Index(string Slug = "", string sort_by = "", string startprice = "", string endprice = "")
 		{
 			BrandModel brand = _dataContext.Brands.Where(p => p.Slug == Slug).FirstOrDefault();
 			if (brand == null) return RedirectToAction("Index");
 			var productsByBrand = _dataContext.Products.Where(p => p.BrandId == brand.Id);
-			ViewBag.Slug = Slug;	
-			return View(await productsByBrand.OrderByDescending(p => p.Id).ToListAsync());
+			ViewBag.Slug = Slug;
+			//lấy tất cả các sản phẩm
+			var count = await productsByBrand.CountAsync();
+			if (count > 0)
+			{
+				if (sort_by == "price_increase")
+				{
+					productsByBrand = productsByBrand.OrderBy(p => p.Price);
+				}
+				else if (sort_by == "price_decrease")
+				{
+					productsByBrand = productsByBrand.OrderByDescending(p => p.Price);
+				}
+				else if (sort_by == "price_newest")
+				{
+					productsByBrand = productsByBrand.OrderByDescending(p => p.Id);
+				}
+				else if (sort_by == "price_oldest")
+				{
+					productsByBrand = productsByBrand.OrderBy(p => p.Id);
+				}
+				else if (startprice != "" && endprice != "")
+				{
+					double startPriceValue;
+					double endPriceValue;
+					if (double.TryParse(startprice, out startPriceValue) && double.TryParse(endprice, out endPriceValue))
+					{
+						productsByBrand = productsByBrand.Where(p => p.Price >= startPriceValue && p.Price <= endPriceValue);
+					}
+					else
+					{
+						productsByBrand = productsByBrand.OrderByDescending(p => p.Id);
+					}
+				}
+				else
+				{
+					productsByBrand = productsByBrand.OrderByDescending(p => p.Id);
+				}
+				
+			}
+			return View(await productsByBrand.ToListAsync());
 		}
 	}
 }

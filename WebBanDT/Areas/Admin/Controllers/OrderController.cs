@@ -21,6 +21,10 @@ namespace WebBanDT.Areas.Admin.Controllers
         public async Task<IActionResult> ViewOrder(string orderCode)
         {
 			var detailsOrder=await _dataContext.OrderDetails.Include(od=>od.Product).Where(od=>od.OrderCode==orderCode).ToListAsync();
+			//lấy shippingCost
+			var Order = _dataContext.Orders.Where(o => o.OrderCode == orderCode).First();
+			ViewBag.ShippingCost= Order.ShippingCost;
+            ViewBag.Status= Order.Status;
             return View(detailsOrder);
         }
 		[HttpPost]

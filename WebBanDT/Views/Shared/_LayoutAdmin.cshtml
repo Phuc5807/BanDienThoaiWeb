@@ -1,0 +1,156 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="">
+	<meta name="author" content="">
+	<title>TTD Shop</title>
+	<link href="~/css/bootstrap.min.css" rel="stylesheet">
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet"> <!--icon-->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+	<link rel="stylesheet" href="https://code.jquery.com/ui/1.14.0/themes/base/jquery-ui.css">
+
+    <link href="~/css/csslayout.css" rel="stylesheet" />
+
+	<link rel="shortcut icon" href="images/ico/favicon.ico">
+	<link rel="apple-touch-icon-precomposed" sizes="144x144" href="images/ico/apple-touch-icon-144-precomposed.png">
+	<link rel="apple-touch-icon-precomposed" sizes="114x114" href="images/ico/apple-touch-icon-114-precomposed.png">
+	<link rel="apple-touch-icon-precomposed" sizes="72x72" href="images/ico/apple-touch-icon-72-precomposed.png">
+	<link rel="apple-touch-icon-precomposed" href="images/ico/apple-touch-icon-57-precomposed.png">
+</head><!--/head-->
+
+<body>
+	<header id="header">
+		<!--header-->
+
+		<div class="header-middle">
+			<!--header-middle-->
+			<div class="container">
+				<div class="row">
+					<div class="col-sm-4">
+						<div class="logo pull-left">
+							<a asp-action="Index" asp-controller="Home"><img style="height:100px" src="~/media/logo/logo.png" alt="TTD Shop Logo" /></a>
+						</div>
+					</div>
+					<div class="col-sm-8">
+						<div class="shop-menu pull-right">
+							<ul class="nav navbar-nav">
+								<li class="dropdown">
+									<a style="cursor:pointer" class="dropdown-toggle" data-toggle="dropdown">
+										<i class="fa fa-user"></i> Tài khoản <span class="caret"></span>
+									</a>
+									<ul class="dropdown-menu">
+										<li><a asp-action="History" asp-controller="Account">Lịch sử đơn hàng</a></li>
+										<li><a asp-action="UpdateAccount" asp-controller="Account">Cập nhật tài khoản</a></li>
+									
+									</ul>
+								</li>
+								<li><a asp-action="Wishlist" asp-controller="Home"><i class="fa fa-heart"></i> Yêu thích</a></li>
+								<li><a asp-action="Compare" asp-controller="Home"><i class="fa fa-star"></i> So sánh</a></li>
+								<li><a asp-action="Index" asp-controller="Cart"><i class="fa fa-shopping-cart"></i> Giỏ hàng</a></li>
+								<li>
+									<a asp-action="Index" asp-controller="Dashboard" asp-area="Admin">
+										<i class="fa fa-tachometer-alt"></i> Quản lý
+									</a>
+								</li>
+
+
+								@if (User.Identity?.IsAuthenticated ?? false)
+								{
+									<li><a><i class="fa fa-user"></i> Xin chào, @User.Identity.Name</a></li>
+									<li><a asp-controller="Account" asp-action="Logout"><i class="fa fa-lock"></i> Đăng xuất</a></li>
+								}
+								else
+								{
+									<li><a asp-action="Login" asp-controller="Account"><i class="fa fa-user"></i> Đăng nhập</a></li>
+								}
+							</ul>
+
+						</div>
+					</div>
+				</div>
+			</div>
+		</div><!--/header-middle-->
+
+		<div class="header-bottom">
+			<!--header-bottom-->
+			<div class="container">
+				<div class="row">
+					<div class="col-sm-9">
+						<div class="navbar-header">
+							<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+								<span class="sr-only">Toggle navigation</span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+							</button>
+						</div>
+						<div class="mainmenu pull-left">
+							<ul class="nav navbar-nav collapse navbar-collapse">
+								<li><a asp-controller="Home" asp-action="Index" class="active">Home</a></li>
+								
+
+								<li><a asp-action="Contact" asp-controller="Home">Contact</a></li>
+							</ul>
+						</div>
+					</div>
+					<div class="col-sm-3">
+						<form asp-controller="Product" asp-action="Search" menthod="post">
+							<div class="search_box pull-right">
+								<input type="text" placeholder="Tìm kiếm sản phẩm ngay...." name="searchTerm" />
+								<button class="btn btn-warning" type="submit">Tìm kiếm</button>
+							</div>
+						</form>
+
+					</div>
+				</div>
+			</div>
+		</div><!--/header-bottom-->
+	</header><!--/header-->
+	<!--/chỗ này là của slider-->
+
+
+	<section>
+		<div class="container">
+			<div class="row">
+				@Html.Partial("_NotificationPartial")
+				@RenderBody()
+			</div>
+		</div>
+	</section>
+
+
+	<footer id="footer">
+		<!--Footer-->
+		<partial name="_FooterPartial" />
+		<!--chatbot -->
+		<script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+		<df-messenger intent="WELCOME"
+					  chat-title="TTDPhone"
+					  agent-id="913d5c88-90d0-4be1-b909-dc1a0f37f847"
+					  language-code="vi"></df-messenger>
+		<div class="footer-bottom">
+			<div class="container">
+				<div class="row">
+					<p class="pull-left">Copyright © 2024 TTD-SHOPPER Inc. All rights reserved.</p>
+					<p class="pull-right">Thiết kế bởi <span><a target="_blank" href="https://www.facebook.com/tien.trung.71868964" style="color: #007bff;">Nhóm G13-18 Đồ Án Phần Mềm</a></span></p>
+
+				</div>
+			</div>
+		</div>
+
+	</footer><!--/Footer-->
+	<div id="fb-root"></div>
+	<script async defer crossorigin="anonymous" src="https://connect.facebook.net/vi_VN/sdk.js#xfbml=1&version=v21.0"></script>
+
+
+	<script src="~/js/jquery.js"></script>
+	<script src="~/js/bootstrap.min.js"></script>
+
+	<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
+	@await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

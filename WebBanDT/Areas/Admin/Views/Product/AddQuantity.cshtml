@@ -1,0 +1,60 @@
+﻿@model ProductQuantityModel
+@{
+    ViewData["title"] = "Thêm số lượng";
+    var total_quantities = 0;
+    var key = 1;
+}
+<h4>Thêm mới thương hiệu</h4>
+@* enctype="multipart/form-data" dùng để thêm hình ảnh *@
+<div class="col-md-9">
+    <form asp-action="StoreProductQuantity" asp-controller="Product" enctype="multipart/form-data">
+        <input type="hidden" name="ProductId" value="@ViewBag.Id" />
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+        <div class="form-group">
+            <label>Số lượng</label>
+            <input min="1" value="1" max="1000" asp-for="Quantity" class="form-control" />
+            <span asp-validation-for="Quantity" class="text-danger" />
+        </div>
+
+       
+
+        <div class="form-group">
+            <button class="btn btn-primary">Tạo</button>
+        </div>
+    </form>
+    <h3> Existing Product Quantities:</h3>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Key</th>
+                <th>Quantity added</th>
+                <th>Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var productQuantity in ViewBag.ProductByQuantity)
+            {
+                total_quantities += productQuantity.Quantity;
+            <tr>
+                <td> @key</td>
+                <td>@productQuantity.Quantity</td>
+                <td>@productQuantity.DateCreated</td>
+            </tr>
+            key++;
+            }
+            <tr>
+                <td colspan="2"><strong>Total Quantities:</strong></td>
+                <td>@total_quantities</td> <!-- Hiển thị tổng số lượng ở đây -->
+            </tr>
+        </tbody>
+    </table>
+    <a asp-controller="Product" asp-action="Index">Quay lại</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+}
+

@@ -1,57 +1,54 @@
 ﻿@model IEnumerable<OrderModel>
 @{
     ViewData["title"] = "Đơn hàng";
-    //
-    // Paginate pager = new Paginate();
-    // int pageNo = 0;
-    // if (ViewBag.Pager != null)
-    // {
-    //     pager = ViewBag.Pager;
-    //     pageNo = pager.CurrentPage;
-    // }
 }
+
 <h3>Danh sách đơn hàng</h3>
 
 <table class="table" id="my-table">
     <thead>
         <tr>
-            
             <th scope="col">Order Code</th>
-            <th scope="col"> User Name </th>
-            <th scope="col"> User Email </th>
-            <th scope="col">Oder Date </th>
+            <th scope="col">Shipping Cost</th>
+            <th scope="col">CouponCode</th>
+            <th scope="col">User Name</th>
+            <th scope="col">User Email</th> <!-- Thêm cột Email -->
+            <th scope="col">Created Date</th>
             <th scope="col">Order Status</th>
-            <th scope="col">Hành động</th>
+            <th scope="col">Action</th>
         </tr>
     </thead>
     <tbody>
         @foreach (var item in Model)
         {
             <tr>
-                <th scope="row">@item.OrderCode</th>
+                <td>@item.OrderCode</td>
+                <td>@item.ShippingCost.ToString("#,##0 VNĐ")</td>
+                <td>@item.CouponCode</td>
                 <td>@item.UserName</td>
                 <td>@item.UserEmail</td>
-                @* <td>@item.Description</td> *@
-                <td>@Html.Raw(item.CreatedDate)</td>
+                <td>@item.CreatedDate.ToString("dd/MM/yyyy HH:mm")</td> <!-- Thêm giờ vào định dạng -->
+
                 <td>
-                    @if (@item.Status == 1)
+                    @if (item.Status == 1)
                     {
-                        <span class="text text-success"> Đơn hàng mới</span>
+                        <span class="text-success">Đơn hàng mới</span>
+                    }
+                    else if (item.Status == 2)
+                    {
+                        <span class="text-primary">Đơn hàng đã xử lý</span>
                     }
                     else
                     {
-                        <span class="text text-success"> Đơn hàng đã xử lý</span>
+                        <span class="text-success">Đơn hàng đã hủy</span>
                     }
                 </td>
                 <td>
-                    <a asp-action="ViewOrder" class="btn btn-warning btn-sm confirmDeletion" asp-controller="Order" asp-route-ordercode="@item.OrderCode" class="btn btn-warning btn-sm">ViewOrder</a>
-                    <a asp-action="Edit" class="btn btn-warning btn-sm confirmDeletion" asp-controller="Order" asp-route-Id="@item.Id" class="btn btn-warning btn-sm">Edit</a>
-                    <a asp-action="Delete" class="btn btn-danger btn-sm confirmDeletion" asp-controller="Oder" asp-route-Id="@item.Id" class="btn btn-danger btn-sm">Delete</a>
+                    <a asp-action="ViewOrder" asp-controller="Order" asp-route-ordercode="@item.OrderCode" class="btn btn-warning btn-sm">View Order</a>
+                    <a asp-action="Delete" asp-controller="Order" asp-route-Id="@item.Id" class="btn btn-danger btn-sm confirmDeletion">Delete</a>
                 </td>
             </tr>
         }
-
-
     </tbody>
 </table>
 

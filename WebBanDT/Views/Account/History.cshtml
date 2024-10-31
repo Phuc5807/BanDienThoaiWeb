@@ -1,0 +1,59 @@
+﻿@model IEnumerable<OrderModel>
+@{
+    ViewData["title"] = "Lịch sử đơn hàng của " + " " + ViewBag.UserName;
+}
+
+<h3>Lịch sử đơn hàng của @ViewBag.UserName</h3>
+
+<table class="table" id="my-table">
+    <thead>
+        <tr>
+            <th scope="col">Order Code</th>
+            <th scope="col">Shipping Cost</th>
+            <th scope="col">CouponCode</th>
+            <th scope="col">User Name</th>
+            <th scope="col">User Email</th> <!-- Thêm cột Email -->
+            <th scope="col">Created Date</th>
+            <th scope="col">Order Status</th>
+            <th scope="col">Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.OrderCode</td>
+                <td>@item.ShippingCost.ToString("#,##0 VNĐ")</td>
+                <td>@item.CouponCode</td>
+                <td>@item.UserName</td>
+                <td>@item.UserEmail</td>
+                <td>@item.CreatedDate.ToString("dd/MM/yyyy HH:mm")</td> <!-- Thêm giờ vào định dạng -->
+
+                <td>
+                    @if (item.Status == 1)
+                    {
+                        <span class="text-success">Đơn hàng mới</span>
+                    }
+                    else if(item.Status==2)
+                    {
+                        <span class="text-primary">Đơn hàng đã xử lý</span>
+                    }
+                    else
+                    {
+                        <span class="text-success">Đơn hàng đã hủy</span>
+                    }
+                    </td>
+                <td>
+                    @if(item.Status!=3)
+                    {
+                        <a class="btn btn-danger" onclick="return confirm('Xác nhận hủy đơn')" asp-action="CancelOrder" asp-controller="Account" asp-route-ordercode="@item.OrderCode" class="btn btn-warning btn-sm">Hủy đơn hàng</a>
+                    }
+                    
+                
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+

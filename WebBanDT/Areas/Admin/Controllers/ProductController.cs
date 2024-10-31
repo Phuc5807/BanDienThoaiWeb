@@ -182,5 +182,36 @@ namespace WebBanDT.Areas.Admin.Controllers
             TempData["error"] = "Sản phẩm đã xóa";
             return RedirectToAction("Index");
         }
+        // add more quantity to products
+        //[Route("AddQuantity")]
+        [HttpGet]
+        public async Task<IActionResult> AddQuantity(int Id)
+        {
+            var productbyquantity = await _dataContext.ProductQuantities.Where(pq => pq.ProductId == Id).ToListAsync();
+            ViewBag.Id = Id;
+            ViewBag.ProductByQuantity = productbyquantity;
+
+            return View();
+        }
+
+        //[Route("StoreProductQuantity")]
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public IActionResult StoreProductQuantity(ProductQuantityModel productQuantityModel)
+        {
+            var product = _dataContext.Products.Find(productQuantityModel.ProductId);
+            if (product == null)
+            {
+                return NotFound(); 
+            }
+            product.Quantity += productQuantityModel.Quantity;
+            productQuantityModel.Quantity = productQuantityModel.Quantity;
+            productQuantityModel.ProductId = productQuantityModel.ProductId;
+            productQuantityModel.DateCreated = DateTime.Now;
+            _dataContext.Add(productQuantityModel);
+            _dataContext.SaveChangesAsync();
+            TempData["Success"] = " Thêm số lượng sản phẩm thành công";
+            return RedirectToAction("AddQuantity", "Product", new {Id= productQuantityModel.ProductId});    
+        }
     }
 }

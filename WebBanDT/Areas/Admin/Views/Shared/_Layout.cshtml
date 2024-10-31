@@ -1,4 +1,8 @@
-﻿<!DOCTYPE html>
+﻿@{
+	ViewData["Title"] ="Admin CMS";
+}
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
 	<meta charset="utf-8">
@@ -8,11 +12,7 @@
 	<title>@ViewData["title"]-Admin Areas</title>
 	<link href="~/css/bootstrap.min.css" rel="stylesheet">
 	<link href="~/css/font-awesome.min.css" rel="stylesheet">
-	<link href="~/css/prettyPhoto.css" rel="stylesheet">
-	<link href="~/css/price-range.css" rel="stylesheet">
-	<link href="~/css/animate.css" rel="stylesheet">
-	<link href="~/css/main.css" rel="stylesheet">
-	<link href="~/css/responsive.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/morris.js/0.5.1/morris.css">
 	<link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.2/dist/sweetalert2.min.css" rel="stylesheet">
 	<link href="https://cdn.datatables.net/2.1.8/css/dataTables.dataTables.min.css" rel="stylesheet">
 	<link href="https://cdn.datatables.net/buttons/3.1.2/css/buttons.dataTables.css" rel="stylesheet">
@@ -74,16 +74,19 @@
 						</div>
 						<div class="mainmenu pull-left">
 							<ul class="nav navbar-nav collapse navbar-collapse">
-								
-									<li><a asp-controller="Home" asp-action="Index" class="active">Trang chủ</a></li>
-									<li><a asp-area="Admin" asp-controller="Product" asp-action="Index">Quản lý sản phẩm</a></li>
-									<li><a asp-area="Admin" asp-controller="Category" asp-action="Index">Quản lý danh mục</a></li>
-									<li><a asp-area="Admin" asp-controller="Brand" asp-action="Index">Quản lý thương hiệu</a></li>
-									<li><a asp-area="Admin" asp-controller="Order" asp-action="Index">Quản lý đơn hàng</a></li>
-									<li><a asp-area="Admin" asp-controller="User" asp-action="Index">Quản lý tài khoản</a></li>
-									<li><a asp-area="Admin" asp-controller="Role" asp-action="Index">Quản lý quyền</a></li>
-									<li><a asp-area="Admin" asp-controller="Slider" asp-action="Index">Quản lý Slider</a></li>
-									<li><a asp-area="Admin" asp-controller="Contact" asp-action="Index">Quản lý liên hệ</a></li>
+
+									<li><a asp-area="" asp-controller="Home" asp-action="IndexAdmin">Trang chủ</a></li>
+									<li><a asp-area="Admin" asp-controller="Dashboard" asp-action="Index" class="active">Thống kê</a></li>
+									<li><a asp-area="Admin" asp-controller="Product" asp-action="Index">Sản phẩm</a></li>
+									<li><a asp-area="Admin" asp-controller="Shipping" asp-action="Index">Vận chuyển</a></li>
+									<li><a asp-area="Admin" asp-controller="Category" asp-action="Index">Danh mục</a></li>
+									<li><a asp-area="Admin" asp-controller="Brand" asp-action="Index">Thương hiệu</a></li>
+									<li><a asp-area="Admin" asp-controller="Order" asp-action="Index">Đơn hàng</a></li>
+									<li><a asp-area="Admin" asp-controller="User" asp-action="Index">Tài khoản</a></li>
+									<li><a asp-area="Admin" asp-controller="Role" asp-action="Index">Phân quyền</a></li>
+									<li><a asp-area="Admin" asp-controller="Slider" asp-action="Index">Sliders</a></li>
+									<li><a asp-area="Admin" asp-controller="Contact" asp-action="Index">Liên hệ</a></li>
+								<li><a asp-area="Admin" asp-controller="Coupon" asp-action="Index">Khuyến mãi</a></li>
 
 							</ul>
 						</div>
@@ -127,6 +130,10 @@
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
 	<script src="https://cdn.datatables.net/buttons/3.1.2/js/buttons.html5.min.js"></script>
 	<script src="https://cdn.datatables.net/buttons/3.1.2/js/buttons.print.min.js"></script>
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/raphael/2.3.0/raphael.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/morris.js/0.5.1/morris.min.js"></script>
+	
 	<script>
 		$(function () {
 			var message = '@TempData["success"]';

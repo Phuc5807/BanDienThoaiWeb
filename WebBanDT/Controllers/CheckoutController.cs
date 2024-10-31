@@ -1,4 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using Newtonsoft.Json;
 using System.Security.Claims;
 using WebBanDT.Areas.Admin.Repository;
 using WebBanDT.Models;
@@ -53,7 +55,18 @@ namespace WebBanDT.Controllers
 
 				var orderItem = new OrderModel();
                 orderItem.OrderCode = orderCode;  // Sử dụng mã đơn hàng mới tạo
-                
+                                                  // nhận shipping giá từ cookie
+                var shippingPriceCookie = Request.Cookies["ShippingPrice"];
+                decimal shippingPrice = 0;
+                //Nhận Coupon Code từ cookie
+                var coupon_code = Request.Cookies["CouponTitle"];
+                if (shippingPriceCookie != null)
+                {
+                    var shippingPriceJson = shippingPriceCookie;
+                    shippingPrice = JsonConvert.DeserializeObject<decimal>(shippingPriceJson);  // hàm dùng để giải cái object ra kiểu Json
+                }
+                orderItem.ShippingCost = shippingPrice;
+                orderItem.CouponCode = coupon_code;
                 orderItem.UserName = UserName;
                 orderItem.UserEmail = UserEmail;
                 orderItem.Status = 1;
@@ -65,23 +78,26 @@ namespace WebBanDT.Controllers
                 List<CartItemModel> cartItems = HttpContext.Session.GetJson<List<CartItemModel>>("Cart") ?? new List<CartItemModel>();
                 foreach (var cart in cartItems)
                 {
-                    var orderDetails = new OrderDetailModel
-                    {
-                        UserEmail = UserEmail,
-                        UserName = UserName,
-                        OrderCode = orderCode,  // Sử dụng mã đơn hàng mới tạo
-                        ProductId = (int)cart.ProductId,
-                        Price = cart.Price,
-                        Quantity = cart.Quantity
-                        // orderDetails.Address = ... // Nếu có địa chỉ, hãy thêm vào đây
-                    };
+                    var orderdetail = new OrderDetailModel();
 
+                   orderdetail.UserName = UserEmail;
+                    orderdetail.OrderCode = orderCode;  // Sử dụng mã đơn hàng mới tạo
+                    orderdetail.ProductId = (int)cart.ProductId;
+                    orderdetail.Price = cart.Price;
+                    orderdetail.Quantity = cart.Quantity;
+                    // orderDetails.Address = ... // Nếu có địa chỉ, hãy thêm vào đây
+                    //update quantity:
+                    var product = await _dataContext.Products.Where(p => p.Id == cart.ProductId).FirstAsync();
+                    product.Quantity -= cart.Quantity;
+                    product.Sold += cart.Quantity;
+                    _dataContext.Update(product);
+                    _dataContext.Add(orderdetail);
                     // Thêm chi tiết đơn hàng vào DataContext
-                    _dataContext.OrderDetails.Add(orderDetails);
-                }
+                    _dataContext.OrderDetails.Add(orderdetail);
+                    _dataContext.SaveChanges();
 
-                // Lưu tất cả các thay đổi vào cơ sở dữ liệu
-                await _dataContext.SaveChangesAsync();
+                }
+               
 
                 HttpContext.Session.Remove("Cart");
                 //Send Email khi đặt hàng thành công
@@ -90,8 +106,9 @@ namespace WebBanDT.Controllers
                 var message = "Đặt hàng thành công trải nghiệm dịch vụ nhé";
                 await _emailSender.SendEmailAsync(receiver, subject, message);
                 TempData["success"] = "Đơn hàng đã được tạo, vui lòng chờ duyệt đơn hàng";
-                return RedirectToAction("Index", "Cart");
+                return RedirectToAction("History", "Account");
             }
+            return View();
         }
     }
 }

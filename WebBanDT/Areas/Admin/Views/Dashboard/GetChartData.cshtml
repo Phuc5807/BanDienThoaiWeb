@@ -1,0 +1,46 @@
+﻿
+<div class="col-md-12">
+    <h4 class="text-center">Thống kê doanh thu</h4>
+    <div id="myfirstchart" style="height: 250px;"></div>
+</div>
+ @section Scripts {
+<script>
+    $(document).ready(function () {
+        $.ajax({
+
+            url: "@Url.Action("GetChartData", "Dashboard")",
+            type: "POST",
+            dataType: "json",
+            success: function (data) {
+                // Process the retrieved data
+                var chartData = data.map(function (item) {
+                    return {
+                        date: item.date,
+                        sold: item.sold,
+                        quantity: item.quantity,
+                        revenue: item.revenue,
+                        profit: item.profit
+                    };
+                });
+             
+                new Morris.Line({
+                    element: 'myfirstchart',
+                    data: chartData,
+                    xkey: 'date',
+                    xLabelFormat: function (x) {
+                        return new Date(x).toLocaleDateString();
+                    },
+                    ykeys: ['sold', 'quantity', 'revenue', 'profit'],
+                    labels: ["Số lượng bán ra", "Đơn hàng", "Doanh thu", "Lợi nhuận"]
+                });
+            },
+            error: function (error) {
+                console.error("Lỗi lấy dữ liệu", error);
+            }
+        });
+
+    });
+
+
+</script>
+ }

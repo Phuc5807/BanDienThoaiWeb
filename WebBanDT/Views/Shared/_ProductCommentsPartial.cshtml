@@ -1,0 +1,25 @@
+﻿@* @model IEnumerable<RatingViewModel>
+
+<div class="product-reviews">
+    @if (Model != null && Model.Any())
+    {
+        foreach (var review in Model)
+        {
+            <div class="review-item">
+                <h4>@review.Name</h4>
+                <p><strong>Email:</strong> @review.Email</p>
+                <p><strong>Rating:</strong> @for (int i = 0; i < review.Star; i++)
+                    {
+                        <i class="fa fa-star text-warning"></i>
+                    }</p>
+                <p>@review.Comment</p>
+                <hr />
+            </div>
+        }
+    }
+    else
+    {
+        <p>Hiện chưa có đánh giá nào cho sản phẩm này.</p>
+    }
+</div>
+ *@

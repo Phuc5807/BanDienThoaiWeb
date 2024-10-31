@@ -11,79 +11,191 @@
 <div class="col-sm-12">
     <!-- Partial view for Slider -->
     <div>
-        <partial name="_SliderPartial"/>
+        <partial name="_SliderPartial" />
     </div>
 </div>
 
-<div class="col-sm-4"> <!-- Thay đổi kích thước từ 3 thành 4 -->
+<div class="col-sm-4">
+    <!-- Thay đổi kích thước từ 3 thành 4 -->
     @Html.Partial("_SidebarPartial")
 </div>
 
-<div class="col-sm-8 padding-right"> <!-- Thay đổi kích thước từ 9 thành 8 -->
-
+<div class="col-sm-8 padding-right">
+    <!-- Thay đổi kích thước từ 9 thành 8 -->
+    @* 	<partial name="_FilterProductsPartial"> *@
     <div class="features_items">
         <h2 class="title text-center">Danh sách sản phẩm</h2>
-    
-        <div class="row"> <!-- Thêm hàng để sắp xếp các sản phẩm -->
+
+        <div class="row">
+            <!-- Thêm hàng để sắp xếp các sản phẩm -->
             @foreach (var item in Model)
             {
-                    <div class="col-sm-4">
-                        <div class="product-image-wrapper">
-                            <div class="single-products">
-                                <div class="productinfo text-center">
-                                    <a asp-action="Details" asp-controller="Product" asp-route-Id="@item.Id">
-                                        <img src="~/media/products/@item.Image" alt="@item.Name" width="100%" />
-                                        <h2>@item.Price.ToString("#,##0 VNĐ")</h2>
-                                        <p>@item.Name</p>
-                                        <p>Danh mục : @item.Category.Name</p>
-                                        <p>Thương hiệu : @item.Brand.Name</p>
-                                    </a>
-                                    <button class="btn btn-default add-to-cart" data-product_id="@item.Id">
-                                        <i class="fa fa-shopping-cart"></i>Thêm vào giỏ hàng
+                <div class="col-sm-4">
+                    <div class="product-image-wrapper">
+                        <div class="single-products">
+                            <div class="productinfo text-center">
+                                <a asp-action="Details" asp-controller="Product" asp-route-Id="@item.Id">
+                                    <img src="~/media/products/@item.Image" alt="@item.Name" width="120px"; height="120px" />
+                                    <h2>@item.Price.ToString("#,##0 VNĐ")</h2>
+                                    <p>@item.Name</p>
+                                    <p>Danh mục : @item.Category.Name</p>
+                                    <p>Thương hiệu : @item.Brand.Name</p>
+                                </a>
+                           
+                                @if (@item.Quantity > 0)
+                                {
+                                    <a class="btn btn-default add-to-cart" asp-action="Add" asp-controller="Cart" asp-route-Id="@item.Id"><i class="fa fa-shopping-cart"></i>Thêm vào giỏ hàng</a>
+                                }
+                                else
+                                {
+
+                                    <button type="button" class="btn btn-default ">
+                                        <i class="fa fa-shopping-cart"></i> Hết hàng
                                     </button>
-                                </div>
+                                }
                             </div>
                         </div>
-                        <div class="choose">
+                   
+                    <div class="choose">
+                        @if (User.Identity?.IsAuthenticated ?? false)
+                        {
                             <ul class="nav nav-pills nav-justified">
-                                <li><a href="#"><i class="fa fa-plus-square"></i>Add to wishlist</a></li>
-                                <li><a href="#"><i class="fa fa-plus-square"></i>Add to compare</a></li>
+                                    <li>
+                                        <button class="btn btn-danger add-btn-wishlist" data-product_id="@item.Id">
+                                            <i class="fa fa-heart"></i> Yêu thích
+                                        </button>
+                                    </li>
+                                    <li>
+                                        <button class="btn btn-primary add-btn-compare" data-product_id="@item.Id">
+                                            <i class="fa fa-heart"></i> So sánh
+                                        </button>
+                                    </li>
+                                
+
+                      
                             </ul>
-                        </div>
+                        }
                     </div>
+                </div>
+                </div>
             }
         </div> <!-- Kết thúc hàng -->
-    </div><!--features_items-->
+    </div> <!-- features_items -->
 </div>
+
 <!-- Phân trang được đặt ở đây -->
 <div class="text-center">
-    <partial name="_PaginPartial" model="@pager" />
+    @Html.Partial("_PaginPartial", pager)
 </div>
-@section Scripts {
-        <script>
-            $(document).ready(function () {
-                $('.add-to-cart').click(function () { 
-                    var Id = $(this).data("product_id");
 
-                    $.ajax({
-                        type: "POST",
-                        url: "@Url.Action("Add", "Cart")",
-                        data: { Id: Id },
-                        success: function (result) {
-                            if (result) {
-                                Swal.fire("Thêm giỏ hàng thành công");
-                            } 
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.0/jquery-ui.js"></script>
+    <script>
+        $(document).ready(function () {
+            $(function () {
+            $("#slider-range").slider({
+                range: true,
+                step:100000,
+                min: 100000,
+                max: 5000000,
+                values: [100000, 300000],
+                slide: function (event, ui) {
+                    $("#amount").val("$" + ui.values[0] + " - $" + ui.values[1]);
+                }
+            });
+            $("#amount").val("$" + $("#slider-range").slider("values", 0) +
+                " - $" + $("#slider-range").slider("values", 1));
+            });
+            //btn lọc giá
+            $('.btn-locgia').on('click', function () {
+                var url = $(this).data("current_url");
+                if(url){
+                    window.location = url + "?startprice=" + $("#slider-range").slider("values",0)
+                        + "&endprice=" + $("#slider-range").slider("values", 1)
+                }
+                return false;
+        });
+        });
+    </script>
+    <script>
+        $(document).ready(function () {
+			$('#sort_by').on('change', function () {
+				var url = $(this).val();
+				if (url) {
+					window.location = url;
+				}
+				return false;
+			});
+		});
+        $(document).ready(function () {
+            // Thêm vào giỏ hàng
+            $('.add-to-cart').click(function () {
+                var Id = $(this).data("product_id");
+
+                $.ajax({
+                    type: "POST",
+                    url: "@Url.Action("Add", "Cart")",
+                    data: { Id: Id },
+                    success: function (result) {
+                        if (result) {
+                            Swal.fire("Thêm vào giỏ hàng thành công");
                         }
-                    });
+                    }
                 });
             });
-        </script>
+            </script>
+          
+    <script>
+        $(document).ready(function () {
+         
+            $('.add-btn-wishlist').click(function () {
+                var Id = $(this).data("product_id");
+
+                $.ajax({
+                    type: "POST",
+                    url: "@Url.Action("AddWishList", "Home")",
+                    data: { Id: Id },
+                    success: function (result) {
+                        if (result.success) {
+                            Swal.fire("Thêm vào sản phẩm yêu thích thành công");
+                        } else {
+                            Swal.fire("Đã xảy ra lỗi khi thêm vào yêu thích");
+                        }
+                    },
+                    error: function () {
+                        Swal.fire("Đã xảy ra lỗi khi thêm vào yêu thích");
+                    }
+                });
+            });
+        });
+    </script>
+
+    <!--so sánh -->
+    <script>
+        $('.add-btn-compare').click(function () {
+            var Id = $(this).data("product_id");
+
+            $.ajax({
+                type: "POST",
+                url: "@Url.Action("AddCompare", "Home")",
+                data: { Id: Id }, //gửi data về ht
+                success: function (result) {
+                    if (result) {
+                        Swal.fire("Thêm vào so sánh sản phẩm thành công");
+                    }
+                }
+            });
+        });
+          
+    </script>
 }
 
 <style>
     .product-image-wrapper {
         height: 450px;
     }
+
     /* Phân trang */
     .pagination {
         display: inline-block;

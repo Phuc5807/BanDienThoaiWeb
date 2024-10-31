@@ -18,7 +18,12 @@
 		}
 		public CartItemModel(ProductModel product)
 		{
-			ProductId = product.Id;
+            if (product == null)
+            {
+                throw new ArgumentNullException(nameof(product), "Product cannot be null");
+            }
+
+            ProductId = product.Id;
 			ProductName = product.Name;
 			Price= product.Price;
 			Quantity = 1;

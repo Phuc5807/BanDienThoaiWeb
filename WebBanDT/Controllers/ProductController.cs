@@ -18,6 +18,34 @@ namespace WebBanDT.Controllers
 			var products = await _dataContext.Products.ToListAsync();
 			return View(products);
 		}
+		//public async Task<IActionResult> Index(string sort_by = "")
+		//{
+		//    var products = _dataContext.Products.AsQueryable();
+
+		//    // Thêm logic sắp xếp
+		//    if (sort_by == "price_increase")
+		//    {
+		//        products = products.OrderBy(p => p.Price);
+		//    }
+		//    else if (sort_by == "price_decrease")
+		//    {
+		//        products = products.OrderByDescending(p => p.Price);
+		//    }
+		//    else if (sort_by == "price_newest")
+		//    {
+		//        products = products.OrderByDescending(p => p.Id);
+		//    }
+		//    else if (sort_by == "price_oldest")
+		//    {
+		//        products = products.OrderBy(p => p.Id);
+		//    }
+		//    else
+		//    {
+		//        products = products.OrderByDescending(p => p.Id);
+		//    }
+
+		//    return View(await products.ToListAsync());
+		//}
 
 		public async Task<IActionResult> Details(int Id)
 		{

@@ -1,0 +1,201 @@
+﻿<head>
+    <title>Thống kê</title>
+  
+
+</head>
+<body>
+    <div class="container mt-5">
+        <h3 class="text-center">Thống kê</h3>
+        <h4 class="text-center">Tổng Doanh thu của Cửa hàng</h4>
+
+        <div class="row my-4">
+            <div class="col-md-4">
+                <div class="card text-white bg-primary mb-3">
+                    <div class="card-header">Tổng doanh thu</div>
+                    <div class="card-body">
+                        <p class="card-text">@ViewBag.TotalRevenue VND</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-white bg-success mb-3">
+                    <div class="card-header">Tổng doanh thu sản phẩm</div>
+                    <div class="card-body">
+                        <p class="card-text">@ViewBag.TotalProductValue</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-white bg-warning mb-3">
+                    <div class="card-header">Tổng doanh thu tiền ship</div>
+                    <div class="card-body">
+                        <p class="card-text">@ViewBag.TotalShippingCost</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h2>Thống Kê Doanh Thu Theo Ngày</h2>
+
+        <!-- Canvas cho biểu đồ -->
+        <canvas id="revenueChart" width="800" height="400"></canvas>
+        <h4 class="text-center">Thống kê khác</h4>
+        <div class="row">
+            <div class="col-md-2">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <p class="card-text">Sản phẩm</p>
+                        <h5>@ViewBag.CountProduct</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <p class="card-text">Đơn hàng</p>
+                        <h5>@ViewBag.CountOrder</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <p class="card-text">Danh mục</p>
+                        <h5>@ViewBag.CountCategory</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <p class="card-text">Thương hiệu</p>
+                        <h5>@ViewBag.CountBrand</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <p class="card-text">Người dùng</p>
+                        <h5>@ViewBag.CountUser</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-md-12">
+                <h4 class="text-center">Thống kê biểu đồ</h4>
+                <div id="myfirstchart" style="height: 250px;"></div>
+            </div>
+            
+        </div>
+    </div>
+    <div class="text-center my-4">
+        <a href="@Url.Action("GetChartData", "Dashboard")" class="btn btn-primary">Xem Dữ Liệu Biểu Đồ</a>
+    </div>
+
+    @section Scripts {
+
+        <!-- Thêm thư viện Chart.js -->
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+        <script>
+            // Lấy dữ liệu từ ViewBag
+            const labels = @Html.Raw(Newtonsoft.Json.JsonConvert.SerializeObject(ViewBag.NgayList));
+            const data = @Html.Raw(Newtonsoft.Json.JsonConvert.SerializeObject(ViewBag.DoanhThuList));
+
+            // Cấu hình biểu đồ
+            const ctx = document.getElementById('revenueChart').getContext('2d');
+            const revenueChart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        label: 'Doanh Thu (VND)',
+                        data: data,
+                        backgroundColor: 'rgba(54, 162, 235, 0.2)',
+                        borderColor: 'rgba(54, 162, 235, 1)',
+                        borderWidth: 1,
+                        fill: false,
+                        tension: 0.1
+                    }]
+                },
+                options: {
+                    scales: {
+                        x: {
+                            title: {
+                                display: true,
+                                text: 'Ngày'
+                            }
+                        },
+                        y: {
+                            beginAtZero: true,
+                            title: {
+                                display: true,
+                                text: 'Doanh Thu (VND)'
+                            }
+                        }
+                    }
+                }
+            });
+        </script>
+
+        <script>
+            new Morris.Bar({
+                // ID của phần tử trong đó vẽ biểu đồ.
+                element: 'myfirstchart',
+                // Dữ liệu cho biểu đồ.
+                data: [
+                    { label: 'Sản phẩm', value: @ViewBag.CountProduct },
+                    { label: 'Đơn hàng', value: @ViewBag.CountOrder },
+                    { label: 'Danh mục', value: @ViewBag.CountCategory },
+                    { label: 'Thương hiệu', value: @ViewBag.CountBrand },
+                    { label: 'Người dùng', value: @ViewBag.CountUser }
+                ],
+                // Tên của thuộc tính dữ liệu ghi lại x-values.
+                xkey: 'label',
+                // Danh sách các tên thuộc tính dữ liệu ghi lại y-values.
+                ykeys: ['value'],
+                // Nhãn cho các ykey - sẽ được hiển thị khi bạn di chuột qua biểu đồ.
+                labels: ['Giá trị']
+            });
+        </script>
+        <script>
+            $(document).ready(function () {
+                $.ajax({
+                    url: "@Url.Action("GetChartData", "Dashboard")",
+                    type: "POST",
+                    dataType: "json",
+                    success: function (data) {
+                        // Process the retrieved data
+                        var chartData = data.map(function (item) {
+                            return {
+                                date: item.date,
+                                sold: item.sold,
+                                quantity: item.quantity,
+                                revenue: item.revenue,
+                                profit: item.profit
+                            };
+                        });
+                        new Morris.Line({
+                            element: 'mysecondchart',
+                            data: chartData,
+                            xkey: 'date',
+                            xLabelFormat: function (x) {
+                                return new Date(x).toLocaleDateString();
+                            },
+                            ykeys: ['sold', 'quantity', 'revenue', 'profit'],
+                            labels: ["Số lượng bán ra", "Đơn hàng", "Doanh thu", "Lợi nhuận"]
+                        });
+                    },
+                    error: function (error) {
+                        console.error("Lỗi lấy dữ liệu", error);
+                    }
+                });
+
+            });
+           
+
+        </script>
+    }
+</body>

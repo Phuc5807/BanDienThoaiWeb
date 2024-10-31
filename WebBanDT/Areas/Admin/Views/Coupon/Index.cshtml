@@ -1,0 +1,120 @@
+﻿@model CouponModel
+@{
+    ViewData["title"] = "Thêm mới khuyến mãi";
+}
+<h4>Thêm mới khuyến mãi</h4>
+@* enctype="multipart/form-data" dùng để thêm hình ảnh *@
+<div class="col-md-9">
+    <form asp-action="Create" autocomplete="off" enctype="multipart/form-data">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+        <div class="form-group">
+            <label>Tên khuyến mãi</label>
+            <input asp-for="Name" class="form-control" />
+            <span asp-validation-for="Name" class="text-danger" />
+        </div>
+
+        <div class="form-group">
+            <label>Mô tả</label>
+            <input asp-for="Description" class="form-control" />
+            <span asp-validation-for="Description" class="text-danger" />
+        </div>
+        
+        <div class="form-group">
+            <label>Ngày bắt đầu</label>
+            <input asp-for="DateStart" class="form-control" />
+            <span asp-validation-for="DateStart" class="text-danger" />
+        </div>
+        <div class="form-group">
+            <label>Ngày hết hạn</label>
+            <input asp-for="DateExpired" class="form-control" />
+            <span asp-validation-for="DateExpired" class="text-danger" />
+        </div>
+        <div class="form-group">
+            <label>Status</label>
+            <select asp-for="Status" class="form-control">
+                <option value="1"> Hiển thị</option>
+                <option value="0"> Ẩn</option>
+            </select>
+            <span asp-validation-for="Status" class="text-danger" />
+        </div>
+
+        <div class="form-group">
+            <button class="btn-btn-primary">Tạo</button>
+        </div>
+    </form>
+    <h5>Danh sách khuyến mãi</h5>
+    <table class="table" id="my-table">
+        <thead>
+            <tr>
+                <th scope="col">Tên khuyến mãi</th>
+                <th scope="col">Mô tả khuyến mãi</th>
+                <th scope="col">Ngày bắt đầu</th>
+                <th scope="col">Ngày hết hạn </th>
+                <th scope="col"> Số lượng </th>
+                <th scope="col"> Trạng thái </th>
+                <th scope="col">Hành động</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var coupon in ViewBag.Coupons)
+            {
+                <tr>
+                   
+                    <td>@coupon.Name</td>
+                    <td>@Html.Raw(coupon.Description)</td>
+
+                    <td>@coupon.DateStart.ToString("dd-MM-yyyy")</td>
+                    <td>@coupon.DateExpired.ToString("dd-MM-yyyy")</td>
+                    <td>@coupon.Quantity</td>
+                    <td>
+                        @if (coupon.Status == 1)
+                        {
+                            <select name="Status">
+                                <option selected value="1">Kích hoạt</option>
+                                <option  value="0">Ẩn</option>
+                            </select>
+                         
+                        }
+                        else
+                        {
+                            <select name="Status">
+                                <option  value="1">Kích hoạt</option>
+                                <option selected value="0">Ẩn</option>
+                            </select>
+                        }
+                    </td>
+                    <td>
+                        @if (coupon.DateExpired < DateTime.Now)
+                        {
+                            <span class="text text-danger">Hết hạn</span>
+                        }
+                        else
+                        {
+                            TimeSpan remainingTime = coupon.DateExpired - DateTime.Now;
+                            int daysRemaining = remainingTime.Days;
+                            @if (daysRemaining == 0)
+                            {
+                                <span class="text text-danger">Hôm nay</span>
+                            }
+                            else
+                            {
+                                <span class="text text-success">@daysRemaining ngày còn lại</span>
+                            }
+
+                    }
+                        </td>
+                </tr>
+            }
+
+
+        </tbody>
+    </table>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+}
+
