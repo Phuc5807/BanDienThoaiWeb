@@ -1,8 +1,10 @@
-﻿
-<div class="col-md-12">
-    <h4 class="text-center">Thống kê doanh thu</h4>
-    <div id="myfirstchart" style="height: 250px;"></div>
-</div>
+﻿<body>
+    <div class="col-md-12">
+        <h4 class="text-center">Thống kê doanh thu</h4>
+        <div id="mysecondchart" style="height: 250px;"></div>
+    </div>
+</body>
+
  @section Scripts {
 <script>
     $(document).ready(function () {
@@ -24,7 +26,7 @@
                 });
              
                 new Morris.Line({
-                    element: 'myfirstchart',
+                    element: 'mysecondchart',
                     data: chartData,
                     xkey: 'date',
                     xLabelFormat: function (x) {

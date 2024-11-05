@@ -313,10 +313,6 @@
       "PackagePath": "staticwebassets\\media\\products\\huawei-p50-pro.jpg"
     },
     {
-      "Id": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\iphone-13-pro-max.jpg",
-      "PackagePath": "staticwebassets\\media\\products\\iphone-13-pro-max.jpg"
-    },
-    {
       "Id": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\iphone-se-2022.jpg",
       "PackagePath": "staticwebassets\\media\\products\\iphone-se-2022.jpg"
     },

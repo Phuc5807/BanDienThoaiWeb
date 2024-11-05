@@ -450,6 +450,9 @@ namespace WebBanDT.Migrations
                     b.Property<int>("BrandId")
                         .HasColumnType("int");
 
+                    b.Property<double>("CapitalPrice")
+                        .HasColumnType("float");
+
                     b.Property<int>("CategoryId")
                         .HasColumnType("int");
 
@@ -604,14 +607,14 @@ namespace WebBanDT.Migrations
                     b.Property<DateTime>("DateCreated")
                         .HasColumnType("datetime2");
 
-                    b.Property<int>("Profit")
-                        .HasColumnType("int");
+                    b.Property<double>("Profit")
+                        .HasColumnType("float");
 
                     b.Property<int>("Quantity")
                         .HasColumnType("int");
 
-                    b.Property<int>("Revenue")
-                        .HasColumnType("int");
+                    b.Property<double>("Revenue")
+                        .HasColumnType("float");
 
                     b.Property<int>("Sold")
                         .HasColumnType("int");

@@ -37,10 +37,10 @@ namespace WebBanDT.Controllers
 			};
 			return View(cartVM);
 		}
-		public IActionResult Checkout()
-		{
-			return View("~/Views/Cart/Checkout/Index.cshtml");
-		}
+		//public IActionResult Checkout()
+		//{
+		//	return View("~/Views/Cart/Checkout/Index.cshtml");
+		//}
 		public async Task<IActionResult> Add(int Id)
 		{ 
 			ProductModel product=await _dataContext.Products.FindAsync(Id); // tìm sp theo id

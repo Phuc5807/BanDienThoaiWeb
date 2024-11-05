@@ -17,6 +17,8 @@ namespace WebBanDT.Models
 
         [Required(ErrorMessage = "Yêu cầu nhập giá sản phẩm")]
         public double Price { get; set; }
+        [Required(ErrorMessage = "Yêu cầu nhập giá vốn sản phẩm")]
+        public double CapitalPrice { get; set; }
         [Required, Range(1, int.MaxValue, ErrorMessage = "Chọn 1 thương hiệu ")]
         public int BrandId { get; set; }
 

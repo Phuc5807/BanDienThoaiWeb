@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "uTr3YXexvo1pMrelb1iYvWO5wJIl4tRYr7I2CLJn05Y=",
+  "Hash": "wYQWQLRo4sYXcEyralXUM8KS3n+u+1ZxGxDSIBtOwq8=",
   "Source": "WebBanDT",
   "BasePath": "_content/WebBanDT",
   "Mode": "Default",
@@ -1516,25 +1516,6 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\media\\products\\huawei-p50-pro.jpg"
-    },
-    {
-      "Identity": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\iphone-13-pro-max.jpg",
-      "SourceId": "WebBanDT",
-      "SourceType": "Discovered",
-      "ContentRoot": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\",
-      "BasePath": "_content/WebBanDT",
-      "RelativePath": "media/products/iphone-13-pro-max.jpg",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
-      "AssetMergeSource": "",
-      "RelatedAsset": "",
-      "AssetTraitName": "",
-      "AssetTraitValue": "",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\media\\products\\iphone-13-pro-max.jpg"
     },
     {
       "Identity": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\iphone-se-2022.jpg",

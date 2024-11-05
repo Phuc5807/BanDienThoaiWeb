@@ -1,4 +1,7 @@
-﻿using Microsoft.AspNetCore.Identity;
+﻿using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Authentication.Cookies;
+using Microsoft.AspNetCore.Authentication.Google;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using NuGet.Protocol;
@@ -390,9 +393,72 @@ namespace WebBanDT.Controllers
         }
 		public async Task<IActionResult> Logout(string returnUlr="/")
 		{
-			await _signInManager.SignOutAsync();
+            await HttpContext.SignOutAsync();
+            await _signInManager.SignOutAsync();
+           
 			return Redirect(returnUlr);
 		}
+
+        public async Task LoginByGoogle()
+        {
+            await HttpContext.ChallengeAsync(GoogleDefaults.AuthenticationScheme,
+
+                new AuthenticationProperties
+                { 
+                    RedirectUri = Url.Action("GoogleResponse")
+                });
+        }
+        public async Task<IActionResult> GoogleResponse()
+        {
+            
+            var result = await HttpContext
+               .AuthenticateAsync(GoogleDefaults.AuthenticationScheme);
+            if(!result.Succeeded)
+            {
+                //Nếu xác thực ko thành công quay về trang login
+                return RedirectToAction("Login");
+            }
+            var claims = result.Principal.Identities.FirstOrDefault().Claims.Select(claim => new
+            {
+                claim.Issuer,
+                claim.OriginalIssuer,
+                claim.Type,
+                claim.Value
+            });
+           // return Json(claims);
+           var email=claims.FirstOrDefault(c=>c.Type==ClaimTypes.Email)?.Value;
+            string UserName = email.Split('@')[0];
+            //check xem user có tồn tại không
+            var existingUser=await _userManager.FindByEmailAsync(email);
+            if(existingUser==null)
+            {
+                //nếu user không tồn tại trong db thì tạo user mới với password hashed mặc định 1-9
+                var passwordHasher = new PasswordHasher<AppUserModel>();
+                var hasedPassword = passwordHasher.HashPassword(null, "123456789");
+                //tạo user mới 
+                var newUser = new AppUserModel { UserName = UserName, Email = email, };
+                newUser.PasswordHash = hasedPassword;
+                var CreateUserResult=await _userManager.CreateAsync(newUser);
+                if(!CreateUserResult.Succeeded)
+                {
+                    TempData["error"] = "Đăng ký tài khoản thất bai vui lòng thử lại sau";
+                    return RedirectToAction("Login","Account");
+                }
+                else
+                {
+                    await _signInManager.SignInAsync(newUser,isPersistent:false);
+                    TempData["success"] = "Đăng ký tài khoản thành công";
+                    return RedirectToAction("Index","Home");
+                }
+            }
+            else
+            {
+                //User đã tồn tại thì đăng nhập luôn vs existingUser
+                await _signInManager.SignInAsync(existingUser, isPersistent: false);
+                TempData["success"] = "Đăng nhập thành công";
+            }
+            return RedirectToAction("Index","Home");
+        }
     }
 }
 

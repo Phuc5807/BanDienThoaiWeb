@@ -1,10 +1,15 @@
-﻿using Microsoft.AspNetCore.Identity;
+﻿using Microsoft.AspNetCore.Authentication.Cookies;
+using Microsoft.AspNetCore.Authentication.Google;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using WebBanDT.Areas.Admin.Repository;
 using WebBanDT.Models;
 using WebBanDT.Models.Repository;
 
 var builder = WebApplication.CreateBuilder(args);
+
+
+
 
 //Connection db
 builder.Services.AddDbContext<DataContext>(options =>{
@@ -32,6 +37,21 @@ builder.Services.Configure<IdentityOptions>(options =>
 	options.Password.RequireUppercase = false;
 	options.Password.RequiredLength = 4; //chiều dài p
 	options.User.RequireUniqueEmail = true; //yc email
+});
+
+//Configuration Login Account
+builder.Services.AddAuthentication(options =>
+{
+    //options.DefaultAuthenticateScheme = CookieAuthenticationDefaults.AuthenticationScheme;
+    //options.DefaultSignInScheme = CookieAuthenticationDefaults.AuthenticationScheme;
+    //options.DefaultChallengeScheme = CookieAuthenticationDefaults.AuthenticationScheme;
+
+
+}).AddCookie().AddGoogle(GoogleDefaults.AuthenticationScheme, options =>
+{
+    options.ClientId = builder.Configuration.GetSection("GoogleKeys:ClientId").Value;
+    options.ClientSecret = builder.Configuration.GetSection("GoogleKeys:ClientSecret").Value;
+
 });
 
 var app = builder.Build();

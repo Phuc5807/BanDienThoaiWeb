@@ -1,9 +1,12 @@
-﻿<head>
+﻿@model StatisticalModel
+
+<head>
     <title>Thống kê</title>
   
 
 </head>
 <body>
+    
     <div class="container mt-5">
         <h3 class="text-center">Thống kê</h3>
         <h4 class="text-center">Tổng Doanh thu của Cửa hàng</h4>
@@ -33,6 +36,33 @@
                     </div>
                 </div>
             </div>
+        </div>
+       
+        <div class="col-md-12">
+            <h4 class="text-center">Thống kê doanh thu</h4>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <h4>Lọc dữ liệu theo:</h4>
+                        <select class="filter-select">
+                            <option value="30">----Lọc dữ liệu-----</option>
+                            <option value="7">7 ngày trước</option>
+                            <option value="30">1 tháng trước</option>
+                            <option value="90">3 tháng trước</option>
+                            <option value="365">1 năm trước</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <h4>Tùy chọn: </h4>
+                      <label>Từ ngày</label>
+                      <input  type="date" class="form-control" id="date_from" asp-for="@Model.DateCreated"/>
+                      <label>Đến ngày</label>
+                        <input type="date" class="form-control" id="date_to" asp-for="@Model.DateCreated" />
+                        <button id="filterButton" class="btn btn-primary">Filter</button>
+                    </div>
+                </div>
+            </div>
+            <div id="mysecondchart" style="height: 250px;"></div>
         </div>
         <h2>Thống Kê Doanh Thu Theo Ngày</h2>
 
@@ -82,18 +112,13 @@
             </div>
         </div>
 
-        <div class="row mt-4">
-            <div class="col-md-12">
-                <h4 class="text-center">Thống kê biểu đồ</h4>
-                <div id="myfirstchart" style="height: 250px;"></div>
-            </div>
-            
-        </div>
+       
     </div>
     <div class="text-center my-4">
-        <a href="@Url.Action("GetChartData", "Dashboard")" class="btn btn-primary">Xem Dữ Liệu Biểu Đồ</a>
+      @*   <a href="@url.action("getchartdata", "dashboard", new { area = "areas" })" class="btn btn-primary">xem dữ liệu biểu đồ</a> *@
+      @*   <a asp-area="Admin" asp-controller="Dashboard" asp-action="GetChartData" class="active">Xem dữ liệu biểu đồ</a> *@
     </div>
-
+    
     @section Scripts {
 
         <!-- Thêm thư viện Chart.js -->
@@ -162,13 +187,17 @@
         </script>
         <script>
             $(document).ready(function () {
-                $.ajax({
-                    url: "@Url.Action("GetChartData", "Dashboard")",
-                    type: "POST",
-                    dataType: "json",
-                    success: function (data) {
-                        // Process the retrieved data
-                        var chartData = data.map(function (item) {
+                var ChartMorris = new Morris.Line({
+                    element: 'mysecondchart',
+                    data: [],
+                    xkey: 'date',
+                    ykeys: ['sold', 'quantity', 'revenue', 'profit'],
+                    labels: ["Số lượng bán ra", "Đơn hàng", "Doanh thu", "Lợi nhuận"]
+                });
+
+                function updateChart(data) {
+                    if (data && data.length) {
+                        ChartMorris.setData(data.map(function (item) {
                             return {
                                 date: item.date,
                                 sold: item.sold,
@@ -176,26 +205,83 @@
                                 revenue: item.revenue,
                                 profit: item.profit
                             };
-                        });
-                        new Morris.Line({
-                            element: 'mysecondchart',
-                            data: chartData,
-                            xkey: 'date',
-                            xLabelFormat: function (x) {
-                                return new Date(x).toLocaleDateString();
-                            },
-                            ykeys: ['sold', 'quantity', 'revenue', 'profit'],
-                            labels: ["Số lượng bán ra", "Đơn hàng", "Doanh thu", "Lợi nhuận"]
-                        });
+                        }));
+                    } else {
+                        console.warn("Không có dữ liệu để cập nhật cho biểu đồ.");
+                        // Thay vì xóa dữ liệu, bạn có thể chỉ cần vẽ biểu đồ với dữ liệu rỗng
+                        ChartMorris.setData([]); // Hoặc không cần gọi dòng này nếu muốn giữ nguyên biểu đồ.
+                        // Có thể hiển thị một thông báo trong biểu đồ hoặc trên trang để thông báo không có dữ liệu.
+                    }
+                }
+
+                $.ajax({
+                    url: '@Url.Action("GetChartData", "Dashboard", new { area = "Admin" })',
+                    type: "POST",
+                    dataType: "json",
+                    success: function (data) {
+                        updateChart(data);
                     },
                     error: function (error) {
-                        console.error("Lỗi lấy dữ liệu", error);
+                        console.error("Lỗi lấy dữ liệu:", error);
                     }
                 });
 
-            });
-           
+                $('.filter-select').on('change', function () {
+                    var days = $(this).val();
+                    var endDate = new Date();
+                    var startDate = new Date(endDate.getTime() - days * 24 * 60 * 60 * 1000);
+                    //alert(startDate);
+                    //alert(endDate);
+                    $.ajax({
+                        url: '@Url.Action("GetChartDataBySelect", "Dashboard", new { area = "Admin" })',
+                        type: "POST",
+                        dataType: "json",
+                        data: {
+                            startDate: startDate.toISOString().split('T')[0],
+                            endDate: endDate.toISOString().split('T')[0]
+                        },
+                        success: function (data) {
+                            updateChart(data);
+                        },
+                        error: function (error) {
+                            console.error("Lỗi lấy dữ liệu:", error);
+                        }
+                    });
+                });
 
+                $('#filterButton').click(function () {
+                    var fromDate = $("#date_from").val();
+                    var toDate = $("#date_to").val();
+
+                    $.ajax({
+                        url: '@Url.Action("FilterData", "Dashboard", new { area = "Admin" })',
+                        data: { fromDate: fromDate, toDate: toDate },
+                        type: "POST",
+                        success: function (data) {
+                            if (data) {
+                                ChartMorris.setData(data.map(function (item) {
+                                    return {
+                                        date: item.date,
+                                        sold: item.sold,
+                                        quantity: item.quantity,
+                                        revenue: item.revenue,
+                                        profit: item.profit
+                                    };
+                                }));
+                            } else {
+                                console.warn("Không cập nhật được biểu đồ");
+                                ChartMorris.setData([]);
+                            }
+                        },
+                        error: function (error) {
+                            console.error("Lỗi lấy dữ liệu:", error);
+                        }
+                    });
+                });
+
+            });
         </script>
+
+
     }
 </body>

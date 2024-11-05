@@ -34,7 +34,7 @@
                     {
                         <span class="text-success">Đơn hàng mới</span>
                     }
-                    else if(item.Status==2)
+                    else if(item.Status==0)
                     {
                         <span class="text-primary">Đơn hàng đã xử lý</span>
                     }
@@ -44,7 +44,7 @@
                     }
                     </td>
                 <td>
-                    @if(item.Status!=3)
+                    @if(item.Status!=0)
                     {
                         <a class="btn btn-danger" onclick="return confirm('Xác nhận hủy đơn')" asp-action="CancelOrder" asp-controller="Account" asp-route-ordercode="@item.OrderCode" class="btn btn-warning btn-sm">Hủy đơn hàng</a>
                     }

@@ -86,7 +86,8 @@ namespace WebBanDT.Areas.Admin.Controllers
             return View();
         }
         [HttpPost]
-        public IActionResult GetChartData()
+        [Route("GetChartData")]
+        public async Task<IActionResult>  GetChartData()
         {
             var data = _dataContext.Statisticals
                 .Select(s => new
@@ -99,7 +100,46 @@ namespace WebBanDT.Areas.Admin.Controllers
                 }).ToList();
             return Json(data);
         }
+        [HttpPost]
+        [Route("GetChartDataBySelect")]
+        public async Task<IActionResult> GetChartDataBySelect(DateTime startDate,DateTime endDate)
+        {
+            var data = _dataContext.Statisticals
+                .Where(s=>s.DateCreated>=startDate&&s.DateCreated<=endDate)
+                .Select(s => new
+                {
+                    date = s.DateCreated.ToString("yyyy-MM-dd"),
+                    sold = s.Sold,
+                    quantity = s.Quantity,
+                    revenue = s.Revenue,
+                    profit = s.Profit
+                }).ToList();
+            return Json(data);
+        }
 
+        [HttpPost]
+        [Route("FilterData")]
+        public async Task<IActionResult> FilterData(DateTime? formDate, DateTime? toDate)
+        {
+            var query = _dataContext.Statisticals.AsQueryable();
+            if (formDate.HasValue)
+            {
+                query = query.Where(s => s.DateCreated >= formDate);
+            }
+            if (toDate.HasValue)
+            {
+                query = query.Where(s => s.DateCreated <= toDate);
+            }
+            var data = query.Select(s => new
+            {
+                date = s.DateCreated.ToString("yyyy-MM-dd"),
+                sold = s.Sold,
+                quantity = s.Quantity,
+                revenue = s.Revenue,
+                profit = s.Profit
+            }).ToList();
+            return Json(data);
+        }
 
         //public IActionResult ThongKeDoanhThuTheoNgay()
         //{

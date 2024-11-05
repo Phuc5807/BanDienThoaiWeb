@@ -1189,3 +1189,5 @@ E:\WebBanDT_Asp.netCore\WebBanDT\obj\Debug\net6.0\refint\WebBanDT.dll
 E:\WebBanDT_Asp.netCore\WebBanDT\obj\Debug\net6.0\WebBanDT.pdb
 E:\WebBanDT_Asp.netCore\WebBanDT\obj\Debug\net6.0\WebBanDT.genruntimeconfig.cache
 E:\WebBanDT_Asp.netCore\WebBanDT\obj\Debug\net6.0\ref\WebBanDT.dll
+E:\WebBanDT_Asp.netCore\WebBanDT\bin\Debug\net6.0\Microsoft.AspNetCore.Authentication.Google.dll
+E:\WebBanDT_Asp.netCore\WebBanDT\bin\Debug\net6.0\System.Formats.Asn1.dll

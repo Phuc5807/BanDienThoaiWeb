@@ -19,6 +19,7 @@
             <th scope="col">Số lượng sản phẩm</th>
             <th scope="col">Sản phẩm đã bán</th>
             <th scope="col">Giá sản phẩm</th>
+            <th scope="col">Giá vốn sản phẩm</th>
             <th scope="col">Hình ảnh sản phẩm</th>
             <th scope="col">Slug sản phẩm</th>
             <th scope="col">Danh mục sản phẩm</th>
@@ -38,6 +39,7 @@
                 </td>
                 <td><b>@item.Sold</b></td>
                 <td>@item.Price.ToString("#,##0 VNĐ")</td>
+                <td>@item.CapitalPrice.ToString("#,##0 VNĐ")</td>
                 <td><img src="~/media/products/@item.Image" width="120" /></td>
                 <td>@item.Slug</td>
                 <td>@item.Category.Name</td>

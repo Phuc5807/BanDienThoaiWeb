@@ -2,6 +2,35 @@
 @{
     ViewData["Title"] = "Login";
 }
+<style>
+    .google-login-btn {
+        display: inline-flex;
+        align-items: center;
+        padding: 10px 15px;
+        font-size: 16px;
+        font-weight: bold;
+        color: #ffffff;
+        background-color: #4285F4; /* Google's blue color */
+        border: none;
+        border-radius: 4px;
+        text-decoration: none;
+        transition: background-color 0.3s ease;
+    }
+
+        .google-login-btn:hover {
+            background-color: #357ae8; /* Slightly darker blue on hover */
+        }
+
+        .google-login-btn img {
+            margin-right: 8px; /* Adds space between the icon and text */
+        }
+
+    /* Removes bullet points from the list */
+    ul {
+        list-style-type: none;
+        padding-left: 0;
+    }
+</style>
 
 <section id="login-form">
     <div class="container">
@@ -25,6 +54,15 @@
                         </div>
 
                         <button type="submit" class="btn btn-default">Login</button>
+                        <ul>
+                            <li>
+                                <a asp-action="LoginByGoogle" asp-controller="Account" class="google-login-btn">
+                                    <img src="https://wwwhatsnew.com/wp-content/uploads/2015/11/login-google.png" alt="Google Login Icon" style="width: 160px; vertical-align: middle;">
+                               @*      Đăng nhập bằng tài khoản Google *@
+                                </a>
+                            </li>
+                        </ul>
+
                         <a asp-action="Create" asp-controller="Account">Đăng Ký</a>
                         <a asp-action="ForgotPass" asp-controller="Account">Quên mật khẩu</a>
                     </form>
@@ -33,6 +71,7 @@
         </div>
     </div>
 </section>
+
 
 @section Scripts {
     @{

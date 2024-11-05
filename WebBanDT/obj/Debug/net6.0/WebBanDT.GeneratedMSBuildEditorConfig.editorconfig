@@ -162,6 +162,10 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
+[E:/WebBanDT_Asp.netCore/WebBanDT/template/FormMail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = dGVtcGxhdGVcRm9ybU1haWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
 [E:/WebBanDT_Asp.netCore/WebBanDT/Views/Account/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
