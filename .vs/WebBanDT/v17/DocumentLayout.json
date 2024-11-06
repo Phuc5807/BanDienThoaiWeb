@@ -3,6 +3,22 @@
   "WorkspaceRootPath": "E:\\WebBanDT_Asp.netCore\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\repository\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\repository\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\repository\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\repository\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -73,14 +89,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\template\\formmail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\template\\formmail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\repository\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\repository\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -154,7 +162,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Bookmark",
@@ -166,7 +174,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "ProductModel.cs",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ProductModel.cs",
               "RelativeDocumentMoniker": "WebBanDT\\Models\\ProductModel.cs",
@@ -178,7 +186,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "ViewOrder.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Order\\ViewOrder.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Order\\ViewOrder.cshtml",
@@ -186,12 +194,11 @@
               "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Order\\ViewOrder.cshtml",
               "ViewState": "AgIAACcAAAAAAAAAAAAAACMAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-04T04:24:27.205Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-11-04T04:24:27.205Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 25,
               "Title": "Details.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Product\\Details.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Views\\Product\\Details.cshtml",
@@ -203,7 +210,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
               "Title": "OrderController.cs",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\OrderController.cs",
               "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Controllers\\OrderController.cs",
@@ -215,7 +222,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
+              "Title": "EmailSender.cs",
+              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
+              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAmwDgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-01T06:39:19.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "ProductController.cs",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\ProductController.cs",
               "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Controllers\\ProductController.cs",
@@ -227,7 +247,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Order\\Index.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Order\\Index.cshtml",
@@ -239,20 +259,56 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
               "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
               "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "ViewState": "AgIAAGgAAAAAAAAAAAAAwGoAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAwG4AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-10-30T15:28:59.594Z",
+              "WhenOpened": "2024-10-30T15:28:59.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\CheckoutController.cs",
+              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "WebBanDT\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAqwIkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-01T05:54:06.226Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\CategoryController.cs",
+              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "WebBanDT\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T11:58:26.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEmailSender.cs",
+              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Repository\\IEmailSender.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Repository\\IEmailSender.cs",
+              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Repository\\IEmailSender.cs",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Repository\\IEmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T11:59:55.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "History.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\History.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Views\\Account\\History.cshtml",
@@ -264,7 +320,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "DashboardController.cs",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\DashboardController.cs",
               "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Controllers\\DashboardController.cs",
@@ -276,7 +332,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
@@ -288,7 +344,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 12,
               "Title": "PaginateModel.cs",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\PaginateModel.cs",
               "RelativeDocumentMoniker": "WebBanDT\\Models\\PaginateModel.cs",
@@ -300,7 +356,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 23,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Cart\\Index.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Views\\Cart\\Index.cshtml",
@@ -312,7 +368,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "StatisticalModel.cs",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\StatisticalModel.cs",
               "RelativeDocumentMoniker": "WebBanDT\\Models\\StatisticalModel.cs",
@@ -324,7 +380,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 18,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Brand\\Index.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Brand\\Index.cshtml",
@@ -336,7 +392,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 17,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Category\\Index.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Category\\Index.cshtml",
@@ -348,7 +404,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 19,
               "Title": "GetChartData.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Dashboard\\GetChartData.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Dashboard\\GetChartData.cshtml",
@@ -360,7 +416,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 15,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
@@ -372,7 +428,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 16,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Contact\\Index.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Contact\\Index.cshtml",
@@ -384,7 +440,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 21,
               "Title": "FormMail.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\template\\FormMail.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\template\\FormMail.cshtml",
@@ -396,7 +452,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 20,
               "Title": "ThongKeDoanhThuTheoNgay.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Dashboard\\ThongKeDoanhThuTheoNgay.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Dashboard\\ThongKeDoanhThuTheoNgay.cshtml",
@@ -408,7 +464,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 24,
               "Title": "CartItemModel.cs",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\CartItemModel.cs",
               "RelativeDocumentMoniker": "WebBanDT\\Models\\CartItemModel.cs",
@@ -420,7 +476,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 22,
               "Title": "CartController.cs",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CartController.cs",
               "RelativeDocumentMoniker": "WebBanDT\\Controllers\\CartController.cs",
@@ -432,31 +488,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "CheckoutController.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CheckoutController.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\CheckoutController.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CheckoutController.cs",
-              "RelativeToolTip": "WebBanDT\\Controllers\\CheckoutController.cs",
-              "ViewState": "AgIAAGgAAAAAAAAAAAAqwGsAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-01T05:54:06.226Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "EmailSender.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAA6wDEAAABMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-01T06:39:19.202Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 26,
               "Title": "RatingModel.cs",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\RatingModel.cs",
               "RelativeDocumentMoniker": "WebBanDT\\Models\\RatingModel.cs",
@@ -468,7 +500,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 29,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\appsettings.Development.json",
               "RelativeDocumentMoniker": "WebBanDT\\appsettings.Development.json",
@@ -480,7 +512,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 37,
               "Title": "20241030152236_addStatisticalModel.cs",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\20241030152236_addStatisticalModel.cs",
               "RelativeDocumentMoniker": "WebBanDT\\Migrations\\20241030152236_addStatisticalModel.cs",
@@ -492,7 +524,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 28,
               "Title": "appsettings.json",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\appsettings.json",
               "RelativeDocumentMoniker": "WebBanDT\\appsettings.json",
@@ -504,7 +536,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 27,
               "Title": "AccountController.cs",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "WebBanDT\\Controllers\\AccountController.cs",
@@ -516,7 +548,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 33,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\_Layout.cshtml",
@@ -528,7 +560,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 31,
               "Title": "Login.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\Login.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Views\\Account\\Login.cshtml",
@@ -540,7 +572,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 30,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Program.cs",
               "RelativeDocumentMoniker": "WebBanDT\\Program.cs",
@@ -552,7 +584,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 32,
               "Title": "DataContext.cs",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\DataContext.cs",
               "RelativeDocumentMoniker": "WebBanDT\\Models\\Repository\\DataContext.cs",
@@ -564,7 +596,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 34,
               "Title": "DataContextModelSnapshot.cs",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\DataContextModelSnapshot.cs",
               "RelativeDocumentMoniker": "WebBanDT\\Migrations\\DataContextModelSnapshot.cs",
@@ -576,7 +608,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 35,
               "Title": "NewPass.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\NewPass.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Views\\Account\\NewPass.cshtml",
@@ -588,7 +620,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 36,
               "Title": "UpdateAccount.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\UpdateAccount.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Views\\Account\\UpdateAccount.cshtml",
@@ -597,6 +629,10 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2024-10-30T14:54:19.307Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
             }
           ]
         }
