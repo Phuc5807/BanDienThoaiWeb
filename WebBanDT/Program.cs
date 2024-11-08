@@ -4,14 +4,18 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using WebBanDT.Areas.Admin.Repository;
 using WebBanDT.Models;
+using WebBanDT.Models.Momo;
 using WebBanDT.Models.Repository;
+using WebBanDT.Service.Momo;
 
 var builder = WebApplication.CreateBuilder(args);
 
 
+//đăng kí momo api
+builder.Services.Configure<MomoOptionModel>(builder.Configuration.GetSection("MomoAPI"));
+builder.Services.AddScoped<IMomoService, MomoService>();
 
-
-//Connection db
+//Connection db sql
 builder.Services.AddDbContext<DataContext>(options =>{
     options.UseSqlServer(builder.Configuration["ConnectionStrings:ConnectedDb"]);
 });
@@ -24,6 +28,7 @@ builder.Services.AddSession(options => {
     options.IdleTimeout = TimeSpan.FromMinutes(30);
     options.Cookie.IsEssential = true;
 });
+
 builder.Services.AddIdentity<AppUserModel,IdentityRole>()
 	.AddEntityFrameworkStores<DataContext>().AddDefaultTokenProviders();
 

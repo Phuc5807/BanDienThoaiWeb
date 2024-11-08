@@ -297,6 +297,10 @@
       "PackagePath": "staticwebassets\\media\\logo\\logo.png"
     },
     {
+      "Id": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\logo\\momo.jpg",
+      "PackagePath": "staticwebassets\\media\\logo\\momo.jpg"
+    },
+    {
       "Id": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\google-pixel-5a.jpg",
       "PackagePath": "staticwebassets\\media\\products\\google-pixel-5a.jpg"
     },

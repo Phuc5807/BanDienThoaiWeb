@@ -3,156 +3,28 @@
   "WorkspaceRootPath": "E:\\WebBanDT_Asp.netCore\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\repository\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\repository\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\repository\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\repository\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\order\\vieworder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\order\\vieworder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\views\\account\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\account\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\models\\paginatemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\paginatemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\models\\statisticalmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\statisticalmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\brand\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\brand\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\dashboard\\getchartdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\dashboard\\getchartdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\dashboard\\thongkedoanhthutheongay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\dashboard\\thongkedoanhthutheongay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\template\\formmail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\template\\formmail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\models\\cartitemmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\cartitemmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\service\\momo\\momoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\service\\momo\\momoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\models\\ratingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\ratingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\models\\repository\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\repository\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\migrations\\datacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\migrations\\datacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\views\\account\\newpass.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\account\\newpass.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\views\\account\\updateaccount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\account\\updateaccount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\migrations\\20241030152236_addstatisticalmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\migrations\\20241030152236_addstatisticalmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\service\\momo\\imomoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\service\\momo\\imomoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -162,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -173,466 +45,86 @@
               "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ProductModel.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ProductModel.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Models\\ProductModel.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ProductModel.cs",
-              "RelativeToolTip": "WebBanDT\\Models\\ProductModel.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-05T03:20:40.978Z"
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ViewOrder.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Order\\ViewOrder.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Order\\ViewOrder.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Order\\ViewOrder.cshtml",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Order\\ViewOrder.cshtml",
-              "ViewState": "AgIAACcAAAAAAAAAAAAAACMAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-04T04:24:27.205Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Product\\Details.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Views\\Product\\Details.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Product\\Details.cshtml",
-              "RelativeToolTip": "WebBanDT\\Views\\Product\\Details.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAIBJwCcAAABbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-01T03:10:16.509Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "OrderController.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\OrderController.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Controllers\\OrderController.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\OrderController.cs",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Controllers\\OrderController.cs",
-              "ViewState": "AgIAAIEAAAAAAAAAAAAAwIYAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-10-30T16:16:03.874Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "EmailSender.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAmwDgAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-01T06:39:19.202Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ProductController.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\ProductController.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Controllers\\ProductController.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\ProductController.cs",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Controllers\\ProductController.cs",
-              "ViewState": "AgIAAHsAAAAAAAAAAAAmwIYAAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-05T03:24:34.408Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Order\\Index.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Order\\Index.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Order\\Index.cshtml",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Order\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-04T03:56:11.287Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "ViewState": "AgIAAGgAAAAAAAAAAAAAwG4AAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-10-30T15:28:59.594Z"
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "CheckoutController.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CheckoutController.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\CheckoutController.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CheckoutController.cs",
-              "RelativeToolTip": "WebBanDT\\Controllers\\CheckoutController.cs",
-              "ViewState": "AgIAAGUAAAAAAAAAAAAqwIkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-01T05:54:06.226Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CategoryController.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\CategoryController.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CategoryController.cs",
-              "RelativeToolTip": "WebBanDT\\Controllers\\CategoryController.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBwAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-05T11:58:26.521Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IEmailSender.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Repository\\IEmailSender.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Repository\\IEmailSender.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Repository\\IEmailSender.cs",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Repository\\IEmailSender.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-05T11:59:55.679Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "History.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\History.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Views\\Account\\History.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\History.cshtml",
-              "RelativeToolTip": "WebBanDT\\Views\\Account\\History.cshtml",
-              "ViewState": "AgIAABwAAAAAAAAAAAAAwDsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-05T06:15:22.191Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "DashboardController.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\DashboardController.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Controllers\\DashboardController.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\DashboardController.cs",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Controllers\\DashboardController.cs",
-              "ViewState": "AgIAAFkAAAAAAAAAAAAawGQAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-10-30T15:28:56.309Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-05T03:23:33.001Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "PaginateModel.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\PaginateModel.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Models\\PaginateModel.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\PaginateModel.cs",
-              "RelativeToolTip": "WebBanDT\\Models\\PaginateModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-05T04:25:49.447Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Cart\\Index.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Views\\Cart\\Index.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Cart\\Index.cshtml",
-              "RelativeToolTip": "WebBanDT\\Views\\Cart\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-01T03:15:14.977Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "StatisticalModel.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\StatisticalModel.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Models\\StatisticalModel.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\StatisticalModel.cs",
-              "RelativeToolTip": "WebBanDT\\Models\\StatisticalModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-10-30T15:17:11.323Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Brand\\Index.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Brand\\Index.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Brand\\Index.cshtml",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Brand\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-04T12:43:57.448Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Category\\Index.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Category\\Index.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Category\\Index.cshtml",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Category\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-04T12:44:06.38Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "GetChartData.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Dashboard\\GetChartData.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Dashboard\\GetChartData.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Dashboard\\GetChartData.cshtml",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Dashboard\\GetChartData.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-10-30T16:01:31.442Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAGwAAAAAAAAAAAAAAIMAAABZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-10-30T16:11:54.636Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Contact\\Index.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Contact\\Index.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Contact\\Index.cshtml",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Contact\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-04T12:44:11.157Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "FormMail.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\template\\FormMail.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\template\\FormMail.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\template\\FormMail.cshtml",
-              "RelativeToolTip": "WebBanDT\\template\\FormMail.cshtml",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-01T06:25:40.028Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "ThongKeDoanhThuTheoNgay.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Dashboard\\ThongKeDoanhThuTheoNgay.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Dashboard\\ThongKeDoanhThuTheoNgay.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Dashboard\\ThongKeDoanhThuTheoNgay.cshtml",
-              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Dashboard\\ThongKeDoanhThuTheoNgay.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-02T15:23:36.273Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "CartItemModel.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\CartItemModel.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Models\\CartItemModel.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\CartItemModel.cs",
-              "RelativeToolTip": "WebBanDT\\Models\\CartItemModel.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-01T04:12:15.124Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "CartController.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CartController.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\CartController.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CartController.cs",
-              "RelativeToolTip": "WebBanDT\\Controllers\\CartController.cs",
-              "ViewState": "AgIAAFIAAAAAAAAAAAAkwLEAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-01T04:12:41.471Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "RatingModel.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\RatingModel.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Models\\RatingModel.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\RatingModel.cs",
-              "RelativeToolTip": "WebBanDT\\Models\\RatingModel.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAkwBYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-01T03:09:57.675Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "WebBanDT\\appsettings.Development.json",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\appsettings.Development.json",
-              "RelativeToolTip": "WebBanDT\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2024-11-01T03:00:22.452Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "20241030152236_addStatisticalModel.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\20241030152236_addStatisticalModel.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Migrations\\20241030152236_addStatisticalModel.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\20241030152236_addStatisticalModel.cs",
-              "RelativeToolTip": "WebBanDT\\Migrations\\20241030152236_addStatisticalModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-10-30T15:22:36.898Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\appsettings.json",
-              "RelativeDocumentMoniker": "WebBanDT\\appsettings.json",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\appsettings.json",
-              "RelativeToolTip": "WebBanDT\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2024-10-31T14:28:09.471Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "AccountController.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\AccountController.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\AccountController.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\AccountController.cs",
-              "RelativeToolTip": "WebBanDT\\Controllers\\AccountController.cs",
-              "ViewState": "AgIAALMBAAAAAAAAAAAiwMkBAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-10-30T15:02:16.586Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\_Layout.cshtml",
               "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "WebBanDT\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJEAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFEAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-10-30T16:13:12.341Z"
+              "WhenOpened": "2024-11-08T03:13:44.823Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\Login.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Views\\Account\\Login.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\Login.cshtml",
-              "RelativeToolTip": "WebBanDT\\Views\\Account\\Login.cshtml",
-              "ViewState": "AgIAABkAAAAAAAAAAAAqwDQAAABbAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "FormMail.cshtml",
+              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\template\\FormMail.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\template\\FormMail.cshtml",
+              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\template\\FormMail.cshtml",
+              "RelativeToolTip": "WebBanDT\\template\\FormMail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-10-31T14:12:31.931Z"
+              "WhenOpened": "2024-11-07T13:51:45.566Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Program.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Program.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Program.cs",
-              "RelativeToolTip": "WebBanDT\\Program.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAIBJwC4AAABZAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "IMomoService.cs",
+              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Service\\Momo\\IMomoService.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Service\\Momo\\IMomoService.cs",
+              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Service\\Momo\\IMomoService.cs",
+              "RelativeToolTip": "WebBanDT\\Service\\Momo\\IMomoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-10-31T14:31:58.48Z"
+              "WhenOpened": "2024-11-07T13:20:20.427Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "DataContext.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\DataContext.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Models\\Repository\\DataContext.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\DataContext.cs",
-              "RelativeToolTip": "WebBanDT\\Models\\Repository\\DataContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAIBZwA0AAAACAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "MomoService.cs",
+              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Service\\Momo\\MomoService.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Service\\Momo\\MomoService.cs",
+              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Service\\Momo\\MomoService.cs",
+              "RelativeToolTip": "WebBanDT\\Service\\Momo\\MomoService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAzwFcAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-10-30T15:22:03.815Z"
+              "WhenOpened": "2024-11-07T13:10:33.886Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "DataContextModelSnapshot.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\DataContextModelSnapshot.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Migrations\\DataContextModelSnapshot.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\DataContextModelSnapshot.cs",
-              "RelativeToolTip": "WebBanDT\\Migrations\\DataContextModelSnapshot.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\PaymentController.cs",
+              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "WebBanDT\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-10-30T15:21:55.472Z"
+              "WhenOpened": "2024-11-07T13:10:28.902Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "NewPass.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\NewPass.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Views\\Account\\NewPass.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\NewPass.cshtml",
-              "RelativeToolTip": "WebBanDT\\Views\\Account\\NewPass.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAIwGkAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-10-30T15:02:34.864Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "UpdateAccount.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\UpdateAccount.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Views\\Account\\UpdateAccount.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\UpdateAccount.cshtml",
-              "RelativeToolTip": "WebBanDT\\Views\\Account\\UpdateAccount.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-10-30T14:54:19.307Z"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+              "WhenOpened": "2024-09-27T15:03:15.298Z"
             }
           ]
         }

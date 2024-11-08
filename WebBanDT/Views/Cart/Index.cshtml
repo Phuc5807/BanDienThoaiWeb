@@ -104,6 +104,15 @@
                                     }
                                 </div>
                             </td>
+                            <td>
+                                <form method="POST" asp-action="CreatePaymentMomo" asp-controller="Payment">
+                                    <input type="hidden" name="Amount" value="@Model.GrandTotal" />
+                                    <input type="hidden" name="OrderId" value="@Guid.NewGuid().ToString()" />
+                                    <input type="hidden" name="OrderInfo" value="Thanh toán MoMo cho đơn hàng tại TTD Shop" />
+                                    <input type="hidden" name="FullName" value="TTDShop" />
+                                    <button class="btn btn-danger" type="submit">Thanh Toán với MoMo</button>
+                                </form>
+                            </td>
                         </tr>
                     }
                     else

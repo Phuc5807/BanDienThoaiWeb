@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "wYQWQLRo4sYXcEyralXUM8KS3n+u+1ZxGxDSIBtOwq8=",
+  "Hash": "GgsBqIC5/qA02Y5IIEje/ktn2IOcGqRswffdx7xdP1g=",
   "Source": "WebBanDT",
   "BasePath": "_content/WebBanDT",
   "Mode": "Default",
@@ -1440,6 +1440,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\media\\logo\\logo.png"
+    },
+    {
+      "Identity": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\logo\\momo.jpg",
+      "SourceId": "WebBanDT",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\",
+      "BasePath": "_content/WebBanDT",
+      "RelativePath": "media/logo/momo.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\media\\logo\\momo.jpg"
     },
     {
       "Identity": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\media\\products\\google-pixel-5a.jpg",
