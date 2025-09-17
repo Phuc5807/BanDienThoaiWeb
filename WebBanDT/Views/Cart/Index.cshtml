@@ -2,7 +2,7 @@
 <style>
     /* Add your CSS styles here */
 </style>
-@model CartItemViewModel
+@model CartItemViewModel 
 
 <section id="cart_items">
     <div class="container">
@@ -111,6 +111,16 @@
                                     <input type="hidden" name="OrderInfo" value="Thanh toán MoMo cho đơn hàng tại TTD Shop" />
                                     <input type="hidden" name="FullName" value="TTDShop" />
                                     <button class="btn btn-danger" type="submit">Thanh Toán với MoMo</button>
+                                </form>
+                            </td>
+                            <td>
+                                <form method="POST" asp-action="CreatePaymentUrlVnpay" asp-controller="Payment">
+                                    <input type="hidden" name="Amount" value="@Model.GrandTotal" />
+
+                                    <input type="hidden" name="OrderDescription" value="Thanh toán VNPay cho đơn hàng tại TTD Shop" />
+                                    <input type="hidden" name="OrderType" value="other" />
+                                    <input type="hidden" name="Name" value="@User.Identity.Name" />
+                                    <button class="btn btn-danger" type="submit">Thanh Toán với VNPay</button>
                                 </form>
                             </td>
                         </tr>

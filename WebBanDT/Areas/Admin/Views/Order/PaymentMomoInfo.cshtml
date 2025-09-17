@@ -1,0 +1,28 @@
+﻿@model MomoInfoModel
+@{
+    ViewData["title"] = "MOMO thông tin";
+}
+<body>
+    <header>Thông tin MOMO:</header>
+    <a class="btn btn-primary" asp-action="Index" asp-controller="Order">Quay lại</a>
+    <table class="table" id="my-table">
+        <thead>
+            <tr>
+                <th scope="col">OrderId</th>
+                <th scope="col">OrderInfo</th>
+                <th scope="col">Full Name</th>
+                <th scope="col">Amount</th>
+                <th scope="col">Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>@Model.OrderId</td>
+                <td>@Model.OrderInfo</td>
+                <td>@Model.FullName</td>
+                <td>@Model.Amount</td>
+                <td>@Model.DatePaid</td>
+            </tr>
+        </tbody>
+    </table>
+</body>

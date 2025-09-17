@@ -7,6 +7,7 @@ using WebBanDT.Models;
 using WebBanDT.Models.Momo;
 using WebBanDT.Models.Repository;
 using WebBanDT.Service.Momo;
+using WebBanDT.Service.Vnpay;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -58,7 +59,8 @@ builder.Services.AddAuthentication(options =>
     options.ClientSecret = builder.Configuration.GetSection("GoogleKeys:ClientSecret").Value;
 
 });
-
+//Connect VNPay API
+builder.Services.AddScoped<IVnPayService, VnPayService>();
 var app = builder.Build();
 app.UseStatusCodePagesWithRedirects("/Home/Error?statuscode={0}");
 app.UseSession();

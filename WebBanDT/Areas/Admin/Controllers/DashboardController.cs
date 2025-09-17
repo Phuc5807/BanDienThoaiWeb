@@ -22,7 +22,9 @@ namespace WebBanDT.Areas.Admin.Controllers
             // Tính tổng giá trị sản phẩm từ OrderDetails
             var totalProductValue = (decimal)_dataContext.OrderDetails
                 .Sum(od => (od.Price) * (od.Quantity));
-
+            // Tính tổng giá trị sản phẩm nhập vào (tổng tiền nhập hàng)
+            //var totalCapitalValue = (decimal)_dataContext.OrderDetails
+            //    .Sum(od => (od.Product.CapitalPrice) * (od.Quantity));
             // Tính tổng phí vận chuyển từ Orders
             var totalShippingCost = _dataContext.Orders
                 .Sum(o => o.ShippingCost);
@@ -35,7 +37,9 @@ namespace WebBanDT.Areas.Admin.Controllers
 
             // Tổng doanh thu
             var totalRevenue = totalProductValue + totalShippingCost;
-
+            //var tongDoanhThu=totalProductValue - totalCapitalValue;
+            //ViewBag.TongDoanhThuSauTruGiaNhap = totalRevenue.ToString("N0", new CultureInfo("vi-VN")) + " VND";
+         
             // Lưu vào ViewBag
             ViewBag.TotalRevenue = totalRevenue.ToString("N0") ;
             var count_product=_dataContext.Products.Count();

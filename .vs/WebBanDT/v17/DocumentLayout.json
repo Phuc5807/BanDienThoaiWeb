@@ -1,30 +1,562 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\WebBanDT_Asp.netCore\\",
+  "WorkspaceRootPath": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\home\\indexadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\home\\indexadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\cartitemmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\cartitemmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\controllers\\brandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\controllers\\brandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\ordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\ordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\repository\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\repository\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\appusermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\appusermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\repository\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\repository\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\repository\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\repository\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\controllers\\shippingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\controllers\\shippingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\orderinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\orderinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\orderdetailmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\orderdetailmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\service\\momo\\imomoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\service\\momo\\imomoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\momo\\momooptionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\momo\\momooptionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\momo\\momoexecuteresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\momo\\momoexecuteresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\momo\\momocreatepaymentresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\momo\\momocreatepaymentresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\account\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\account\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\shared\\components\\categories\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\components\\categories\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\shared\\_sidebarpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\_sidebarpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\shared\\_productcommentspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\_productcommentspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\shared\\_paginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\_paginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\home\\wishlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\home\\wishlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\wishlistmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\wishlistmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\shared\\_sliderpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\_sliderpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\shared\\_notificationpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\_notificationpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\paginatemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\paginatemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\viewmodels\\cartitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\viewmodels\\cartitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\categorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\categorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\template\\formmail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\template\\formmail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\shared\\_filterproductspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\_filterproductspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\controllers\\brandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\brandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\service\\momo\\momoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\service\\momo\\momoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\shippingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\shippingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\vnpaymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\vnpaymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\shared\\_notificationpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\shared\\_notificationpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\repository\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\repository\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\repository\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\repository\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\comment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\comment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\product\\addquantity.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\product\\addquantity.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\shared\\_paginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\shared\\_paginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\shared\\_sidebarpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\shared\\_sidebarpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\shipping\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\shipping\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\slider\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\slider\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\slider\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\slider\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\slider\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\slider\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\slider\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\slider\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\shared\\_footerpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\_footerpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\ratingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\ratingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\wwwroot\\js\\jquery.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\wwwroot\\js\\jquery.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\viewmodels\\productdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\viewmodels\\productdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\productquantitymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\productquantitymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\brandmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\brandmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\repository\\components\\brandviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\repository\\components\\brandviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\repository\\components\\footerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\repository\\components\\footerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\repository\\components\\categoriesviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\repository\\components\\categoriesviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\shared\\components\\brand\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\components\\brand\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\shared\\components\\footer\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\shared\\components\\footer\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\brand\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\brand\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\contactmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\contactmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|e:\\webbandt_asp.netcore\\webbandt\\service\\momo\\imomoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\service\\momo\\imomoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\repository\\validation\\fileextensionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\repository\\validation\\fileextensionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\wwwroot\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\wwwroot\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\wwwroot\\js\\price-range.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\wwwroot\\js\\price-range.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\wwwroot\\js\\scripts.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\wwwroot\\js\\scripts.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\wwwroot\\js\\html5shiv.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\wwwroot\\js\\html5shiv.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\wwwroot\\js\\gmaps.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\wwwroot\\js\\gmaps.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\wwwroot\\js\\contact.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\wwwroot\\js\\contact.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\wwwroot\\js\\bootstrap.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\wwwroot\\js\\bootstrap.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\wwwroot\\js\\jquery.scrollup.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\wwwroot\\js\\jquery.scrollup.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\wwwroot\\css\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\wwwroot\\css\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\wwwroot\\css\\button.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\wwwroot\\css\\button.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\wwwroot\\css\\font-awesome.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\wwwroot\\css\\font-awesome.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\contact\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\contact\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\product\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\product\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\account\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\account\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\role\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\role\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\areas\\admin\\views\\role\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\areas\\admin\\views\\role\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\slidermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\slidermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\statisticalmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\statisticalmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\momoinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\momoinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\couponmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\couponmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\models\\comparemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\models\\comparemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\home\\compare.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\home\\compare.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\template\\formmail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\template\\formmail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\migrations\\20241114071243_update_ratings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\migrations\\20241114071243_update_ratings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\migrations\\20241105042640_updatevaicot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\migrations\\20241105042640_updatevaicot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\migrations\\20240927074956_firstmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\migrations\\20240927074956_firstmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\migrations\\20240927075327_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\migrations\\20240927075327_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\account\\updateaccount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\account\\updateaccount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\views\\account\\newpass.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\views\\account\\newpass.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|d:\\dh huflit\\nam 3\\hk2\\bdclpm\\da\\webbandt_asp.netcore\\webbandt\\migrations\\datacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522AACF1-DCC7-4E50-AEBF-35208829A4D2}|WebBanDT\\WebBanDT.csproj|solutionrelative:webbandt\\migrations\\datacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,97 +566,1678 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 5,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SessionExtensions.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\SessionExtensions.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\Repository\\SessionExtensions.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\SessionExtensions.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\Repository\\SessionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T12:23:05.596Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "WebBanDT\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFEAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-08T03:13:44.823Z",
+              "DocumentIndex": 13,
+              "Title": "AppUserModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\AppUserModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\AppUserModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\AppUserModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\AppUserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T01:09:55.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "WebBanDT\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T07:56:48.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\appsettings.json",
+              "RelativeDocumentMoniker": "WebBanDT\\appsettings.json",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\appsettings.json",
+              "RelativeToolTip": "WebBanDT\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-02-18T06:45:05.403Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "FormMail.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\template\\FormMail.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\template\\FormMail.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\template\\FormMail.cshtml",
-              "RelativeToolTip": "WebBanDT\\template\\FormMail.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAYAAAAAAAAAA==",
+              "Title": "IndexAdmin.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Home\\IndexAdmin.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Home\\IndexAdmin.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Home\\IndexAdmin.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Home\\IndexAdmin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-07T13:51:45.566Z",
+              "WhenOpened": "2025-02-21T14:53:34.975Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IMomoService.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Service\\Momo\\IMomoService.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Service\\Momo\\IMomoService.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Service\\Momo\\IMomoService.cs",
-              "RelativeToolTip": "WebBanDT\\Service\\Momo\\IMomoService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-07T13:20:20.427Z"
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAAANgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-24T15:52:19.551Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "MomoService.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Service\\Momo\\MomoService.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Service\\Momo\\MomoService.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Service\\Momo\\MomoService.cs",
-              "RelativeToolTip": "WebBanDT\\Service\\Momo\\MomoService.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAzwFcAAAAlAAAAAAAAAA==",
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEcAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-07T13:10:33.886Z"
+              "WhenOpened": "2025-03-09T12:20:24.444Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "PaymentController.cs",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\PaymentController.cs",
-              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\PaymentController.cs",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\PaymentController.cs",
-              "RelativeToolTip": "WebBanDT\\Controllers\\PaymentController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CartController.cs",
+              "RelativeToolTip": "WebBanDT\\Controllers\\CartController.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAAAJcAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-07T13:10:28.902Z"
+              "WhenOpened": "2025-02-18T08:03:51.586Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
+              "Title": "CartItemModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\CartItemModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\CartItemModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\CartItemModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\CartItemModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T01:05:35.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BrandController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\BrandController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Controllers\\BrandController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\BrandController.cs",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Controllers\\BrandController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T06:44:11.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Cart\\Index.cshtml",
-              "RelativeDocumentMoniker": "WebBanDT\\Views\\Cart\\Index.cshtml",
-              "ToolTip": "E:\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Cart\\Index.cshtml",
-              "RelativeToolTip": "WebBanDT\\Views\\Cart\\Index.cshtml",
-              "ViewState": "AgIAAEcAAAAAAAAAAAAIwGkAAAAhAAAAAAAAAA==",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAFYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-09-27T15:03:15.298Z"
+              "WhenOpened": "2025-04-01T13:22:53.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\OrderModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\OrderModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\OrderModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\OrderModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T05:57:48.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\DataContext.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\Repository\\DataContext.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\DataContext.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\Repository\\DataContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T12:22:06.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\SeedData.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\Repository\\SeedData.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\SeedData.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\Repository\\SeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T12:22:32.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ShippingController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\ShippingController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Controllers\\ShippingController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\ShippingController.cs",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Controllers\\ShippingController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-12T07:03:51.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-05T04:27:03.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebBanDT\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAAAKsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T16:02:44.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderDetailModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\OrderDetailModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\OrderDetailModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\OrderDetailModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\OrderDetailModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T05:57:40.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderInfoModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\OrderInfoModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\OrderInfoModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\OrderInfoModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\OrderInfoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T01:10:09.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MomoOptionModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Momo\\MomoOptionModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\Momo\\MomoOptionModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Momo\\MomoOptionModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\Momo\\MomoOptionModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-09T03:12:23.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MomoExecuteResponseModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Momo\\MomoExecuteResponseModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\Momo\\MomoExecuteResponseModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Momo\\MomoExecuteResponseModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\Momo\\MomoExecuteResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-09T03:12:27.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IMomoService.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Service\\Momo\\IMomoService.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Service\\Momo\\IMomoService.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Service\\Momo\\IMomoService.cs",
+              "RelativeToolTip": "WebBanDT\\Service\\Momo\\IMomoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T07:39:05.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MomoCreatePaymentResponseModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Momo\\MomoCreatePaymentResponseModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\Momo\\MomoCreatePaymentResponseModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Momo\\MomoCreatePaymentResponseModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\Momo\\MomoCreatePaymentResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-09T03:12:29.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "WebBanDT\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAAAMUAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T08:03:42.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-12T04:41:23.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAEIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T10:00:22.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\CheckoutController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "WebBanDT\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAKIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T07:56:51.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_PaginPartial.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_PaginPartial.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\_PaginPartial.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_PaginPartial.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Shared\\_PaginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-03T01:42:49.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AgIAANMAAAAAAAAAAAAAADwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-21T14:54:09.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\History.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Account\\History.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\History.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Account\\History.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-18T07:41:57.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "_NotificationPartial.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_NotificationPartial.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\_NotificationPartial.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_NotificationPartial.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Shared\\_NotificationPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-03T14:01:35.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\Components\\Categories\\Default.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\Components\\Categories\\Default.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\Components\\Categories\\Default.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Shared\\Components\\Categories\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-24T16:00:09.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_SidebarPartial.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_SidebarPartial.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\_SidebarPartial.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_SidebarPartial.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Shared\\_SidebarPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-03T01:18:15.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_ProductCommentsPartial.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_ProductCommentsPartial.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\_ProductCommentsPartial.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_ProductCommentsPartial.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Shared\\_ProductCommentsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-27T14:36:51.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_SliderPartial.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_SliderPartial.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\_SliderPartial.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_SliderPartial.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Shared\\_SliderPartial.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAADQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-03T01:18:54.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-07T07:49:29.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Wishlist.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Home\\Wishlist.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Home\\Wishlist.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Home\\Wishlist.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Home\\Wishlist.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-18T14:54:33.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "WebBanDT\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAADYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T07:56:31.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ProductModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ProductModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\ProductModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ProductModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\ProductModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T05:57:28.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PaginateModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\PaginateModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\PaginateModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\PaginateModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\PaginateModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T01:10:12.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "WishListModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\WishListModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\WishListModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\WishListModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\WishListModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T01:09:44.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ShippingModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ShippingModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\ShippingModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ShippingModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\ShippingModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T11:37:15.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAAAAcBAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-27T15:49:18.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CartItemViewModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ViewModels\\CartItemViewModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\ViewModels\\CartItemViewModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ViewModels\\CartItemViewModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\ViewModels\\CartItemViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T01:51:38.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CategoryModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\CategoryModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\CategoryModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\CategoryModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\CategoryModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T17:23:22.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAANEAAAAAAAAAAAAuwCoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-21T14:54:10.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "_FilterProductsPartial.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_FilterProductsPartial.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\_FilterProductsPartial.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_FilterProductsPartial.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Shared\\_FilterProductsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-27T14:37:13.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Category\\Index.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAcwJAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-24T15:56:52.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "BrandController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\BrandController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\BrandController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\BrandController.cs",
+              "RelativeToolTip": "WebBanDT\\Controllers\\BrandController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABEAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T08:03:47.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-20T07:56:18.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAwwEYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-07T06:26:56.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Class.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Models\\Class.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Models\\Class.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Models\\Class.cs",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Models\\Class.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T10:05:18.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "VnpayModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\VnpayModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\VnpayModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\VnpayModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\VnpayModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T01:09:45.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-12T07:03:32.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-07T07:57:20.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-05T09:53:44.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAANIAAAAAAAAAAAAuwAIBAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-20T07:56:21.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "_NotificationPartial.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shared\\_NotificationPartial.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Shared\\_NotificationPartial.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shared\\_NotificationPartial.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Shared\\_NotificationPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-07T07:52:20.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "SliderController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-12T07:03:50.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "EmailSender.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Repository\\EmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-12T07:03:54.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IEmailSender.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Repository\\IEmailSender.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Repository\\IEmailSender.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Repository\\IEmailSender.cs",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Repository\\IEmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-12T07:03:55.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "_PaginPartial.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shared\\_PaginPartial.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Shared\\_PaginPartial.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shared\\_PaginPartial.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Shared\\_PaginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-09T13:14:11.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AddQuantity.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Product\\AddQuantity.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Product\\AddQuantity.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Product\\AddQuantity.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Product\\AddQuantity.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-07T07:52:28.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAPIAAAAAAAAAAAAAAAUBAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-15T05:53:20.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Comment\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Comment\\Index.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Comment\\Index.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Comment\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-12T03:26:32.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\UserController.cs",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T09:18:39.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "_SidebarPartial.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shared\\_SidebarPartial.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Shared\\_SidebarPartial.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shared\\_SidebarPartial.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Shared\\_SidebarPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-12T07:03:35.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-12T07:03:35.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Slider\\Delete.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Slider\\Delete.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Slider\\Delete.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Slider\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-12T07:03:26.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Slider\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Slider\\Edit.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Slider\\Edit.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Slider\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-12T07:03:25.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-12T07:03:24.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\ApplicationDbContext.cs",
+              "RelativeToolTip": "WebBanDT\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T00:47:51.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Program.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Program.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Program.cs",
+              "RelativeToolTip": "WebBanDT\\Program.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T06:53:25.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "_FooterPartial.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_FooterPartial.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\_FooterPartial.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\_FooterPartial.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Shared\\_FooterPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-27T14:37:09.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-05T14:30:42.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-05T14:30:39.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Slider\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Slider\\Create.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Slider\\Create.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Slider\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-09T14:28:12.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shipping\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Shipping\\Index.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Shipping\\Index.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Shipping\\Index.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAADoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-05T14:54:12.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-05T14:31:01.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-05T14:31:02.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-12T07:02:27.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "RatingModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\RatingModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\RatingModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\RatingModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\RatingModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T17:22:45.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAH0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T05:54:12.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "jquery.js",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\jquery.js",
+              "RelativeDocumentMoniker": "WebBanDT\\wwwroot\\js\\jquery.js",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\jquery.js",
+              "RelativeToolTip": "WebBanDT\\wwwroot\\js\\jquery.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-03-05T15:14:33.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "ProductDetailsViewModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ViewModels\\ProductDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\ViewModels\\ProductDetailsViewModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ViewModels\\ProductDetailsViewModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\ViewModels\\ProductDetailsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T15:42:44.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Product\\Details.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAGAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-25T03:48:38.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "BrandModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\BrandModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\BrandModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\BrandModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\BrandModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T17:23:17.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T15:43:33.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "ProductQuantityModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ProductQuantityModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\ProductQuantityModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ProductQuantityModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\ProductQuantityModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T04:01:14.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\UserModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\UserModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\UserModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T16:35:51.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "FooterViewComponent.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\Components\\FooterViewComponent.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\Repository\\Components\\FooterViewComponent.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\Components\\FooterViewComponent.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\Repository\\Components\\FooterViewComponent.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T11:33:50.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "BrandViewComponent.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\Components\\BrandViewComponent.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\Repository\\Components\\BrandViewComponent.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\Components\\BrandViewComponent.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\Repository\\Components\\BrandViewComponent.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T07:20:45.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "CategoriesViewComponent.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\Components\\CategoriesViewComponent.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\Repository\\Components\\CategoriesViewComponent.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\Components\\CategoriesViewComponent.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\Repository\\Components\\CategoriesViewComponent.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T07:21:29.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\Components\\Brand\\Default.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\Components\\Brand\\Default.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\Components\\Brand\\Default.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Shared\\Components\\Brand\\Default.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-24T16:00:01.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\Components\\Footer\\Default.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Shared\\Components\\Footer\\Default.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Shared\\Components\\Footer\\Default.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Shared\\Components\\Footer\\Default.cshtml",
+              "ViewState": "AQIAAA0AAAAAAAAAAABBwBYAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-02T15:00:04.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Brand\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Brand\\Index.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Brand\\Index.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Brand\\Index.cshtml",
+              "ViewState": "AQIAAAQAAAAAAAAAAABBwA0AAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-27T14:05:08.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "WebBanDT\\Controllers\\LoginController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T07:56:45.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Controllers\\PaymentController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "WebBanDT\\Controllers\\PaymentController.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAABBwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T14:52:45.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Controllers\\ContactController.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Controllers\\ContactController.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAABBwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T12:16:09.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "ContactModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ContactModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\ContactModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ContactModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\ContactModel.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAABBwAsAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T01:10:01.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "FileExtensionAttribute.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\Validation\\FileExtensionAttribute.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\Repository\\Validation\\FileExtensionAttribute.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\Repository\\Validation\\FileExtensionAttribute.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\Repository\\Validation\\FileExtensionAttribute.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T07:18:20.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "price-range.js",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\price-range.js",
+              "RelativeDocumentMoniker": "WebBanDT\\wwwroot\\js\\price-range.js",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\price-range.js",
+              "RelativeToolTip": "WebBanDT\\wwwroot\\js\\price-range.js",
+              "ViewState": "AQIAABAAAAAAAAAAAABBwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-03-05T15:15:33.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "Scripts.js",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\Scripts.js",
+              "RelativeDocumentMoniker": "WebBanDT\\wwwroot\\js\\Scripts.js",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\Scripts.js",
+              "RelativeToolTip": "WebBanDT\\wwwroot\\js\\Scripts.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-03-05T15:15:32.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "main.js",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\main.js",
+              "RelativeDocumentMoniker": "WebBanDT\\wwwroot\\js\\main.js",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\main.js",
+              "RelativeToolTip": "WebBanDT\\wwwroot\\js\\main.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-03-05T15:16:01.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "bootstrap-grid.css",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeDocumentMoniker": "WebBanDT\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeToolTip": "WebBanDT\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-05T15:16:39.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeDocumentMoniker": "WebBanDT\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeToolTip": "WebBanDT\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-05T15:16:35.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "bootstrap.min.js",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\bootstrap.min.js",
+              "RelativeDocumentMoniker": "WebBanDT\\wwwroot\\js\\bootstrap.min.js",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\bootstrap.min.js",
+              "RelativeToolTip": "WebBanDT\\wwwroot\\js\\bootstrap.min.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-03-05T15:15:02.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "contact.js",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\contact.js",
+              "RelativeDocumentMoniker": "WebBanDT\\wwwroot\\js\\contact.js",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\contact.js",
+              "RelativeToolTip": "WebBanDT\\wwwroot\\js\\contact.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-03-05T15:15:05.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "gmaps.js",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\gmaps.js",
+              "RelativeDocumentMoniker": "WebBanDT\\wwwroot\\js\\gmaps.js",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\gmaps.js",
+              "RelativeToolTip": "WebBanDT\\wwwroot\\js\\gmaps.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-03-05T15:15:19.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "bootstrap-utilities.css",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "RelativeDocumentMoniker": "WebBanDT\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "RelativeToolTip": "WebBanDT\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-05T15:16:48.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "html5shiv.js",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\html5shiv.js",
+              "RelativeDocumentMoniker": "WebBanDT\\wwwroot\\js\\html5shiv.js",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\html5shiv.js",
+              "RelativeToolTip": "WebBanDT\\wwwroot\\js\\html5shiv.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-03-05T15:14:56.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "jquery.scrollUp.min.js",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\jquery.scrollUp.min.js",
+              "RelativeDocumentMoniker": "WebBanDT\\wwwroot\\js\\jquery.scrollUp.min.js",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\js\\jquery.scrollUp.min.js",
+              "RelativeToolTip": "WebBanDT\\wwwroot\\js\\jquery.scrollUp.min.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-03-05T15:14:39.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 117,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Contact\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Contact\\Edit.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Contact\\Edit.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Contact\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-05T10:07:50.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 116,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Contact\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Contact\\Index.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Contact\\Index.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Contact\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-05T10:07:54.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "font-awesome.min.css",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\css\\font-awesome.min.css",
+              "RelativeDocumentMoniker": "WebBanDT\\wwwroot\\css\\font-awesome.min.css",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\css\\font-awesome.min.css",
+              "RelativeToolTip": "WebBanDT\\wwwroot\\css\\font-awesome.min.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-05T10:16:37.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "button.css",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\css\\button.css",
+              "RelativeDocumentMoniker": "WebBanDT\\wwwroot\\css\\button.css",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\css\\button.css",
+              "RelativeToolTip": "WebBanDT\\wwwroot\\css\\button.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-05T10:16:39.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "bootstrap.min.css",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\css\\bootstrap.min.css",
+              "RelativeDocumentMoniker": "WebBanDT\\wwwroot\\css\\bootstrap.min.css",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\wwwroot\\css\\bootstrap.min.css",
+              "RelativeToolTip": "WebBanDT\\wwwroot\\css\\bootstrap.min.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-05T10:19:21.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 120,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Product\\Search.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Product\\Search.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Product\\Search.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Product\\Search.cshtml",
+              "ViewState": "AQIAABwAAAAAAAAAAABBwBIAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-03T14:05:49.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 115,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Product\\Index.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Product\\Index.cshtml",
+              "ViewState": "AQIAAAcAAAAAAAAAAABBwBoAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-25T03:13:58.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 118,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "ViewState": "AQIAAAoAAAAAAAAAAABBwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-05T09:44:35.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 119,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Account\\Login.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-04T03:17:30.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 121,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Account\\Create.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\Create.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Account\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-18T07:21:31.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 122,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Role\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Role\\Create.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Role\\Create.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Role\\Create.cshtml",
+              "ViewState": "AQIAAAEAAAAAAAAAAABBwAoAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-04T04:31:24.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 123,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Role\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Areas\\Admin\\Views\\Role\\Index.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Areas\\Admin\\Views\\Role\\Index.cshtml",
+              "RelativeToolTip": "WebBanDT\\Areas\\Admin\\Views\\Role\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-04T04:31:18.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 124,
+              "Title": "SliderModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\SliderModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\SliderModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\SliderModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\SliderModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T01:09:48.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 125,
+              "Title": "StatisticalModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\StatisticalModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\StatisticalModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\StatisticalModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\StatisticalModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T16:35:58.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 126,
+              "Title": "MomoInfoModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\MomoInfoModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\MomoInfoModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\MomoInfoModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\MomoInfoModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T16:36:07.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 127,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\ErrorViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T01:10:05.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 128,
+              "Title": "CouponModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\CouponModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\CouponModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\CouponModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\CouponModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T13:24:23.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 129,
+              "Title": "CompareModel.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\CompareModel.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Models\\CompareModel.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Models\\CompareModel.cs",
+              "RelativeToolTip": "WebBanDT\\Models\\CompareModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T13:22:47.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 130,
+              "Title": "Compare.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Home\\Compare.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Home\\Compare.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Home\\Compare.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Home\\Compare.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-03T01:20:02.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 131,
+              "Title": "FormMail.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\template\\FormMail.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\template\\FormMail.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\template\\FormMail.cshtml",
+              "RelativeToolTip": "WebBanDT\\template\\FormMail.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-02T15:19:16.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 132,
+              "Title": "20241114071243_Update_Ratings.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\20241114071243_Update_Ratings.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Migrations\\20241114071243_Update_Ratings.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\20241114071243_Update_Ratings.cs",
+              "RelativeToolTip": "WebBanDT\\Migrations\\20241114071243_Update_Ratings.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAABBwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T13:30:42.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 135,
+              "Title": "20240927075327_Initial.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\20240927075327_Initial.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Migrations\\20240927075327_Initial.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\20240927075327_Initial.cs",
+              "RelativeToolTip": "WebBanDT\\Migrations\\20240927075327_Initial.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T13:28:42.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 134,
+              "Title": "20240927074956_FirstMigration.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\20240927074956_FirstMigration.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Migrations\\20240927074956_FirstMigration.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\20240927074956_FirstMigration.cs",
+              "RelativeToolTip": "WebBanDT\\Migrations\\20240927074956_FirstMigration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T13:28:46.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 133,
+              "Title": "20241105042640_UpdateVaiCot.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\20241105042640_UpdateVaiCot.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Migrations\\20241105042640_UpdateVaiCot.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\20241105042640_UpdateVaiCot.cs",
+              "RelativeToolTip": "WebBanDT\\Migrations\\20241105042640_UpdateVaiCot.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAABBwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T13:30:09.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 136,
+              "Title": "UpdateAccount.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\UpdateAccount.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Account\\UpdateAccount.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\UpdateAccount.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Account\\UpdateAccount.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-18T07:57:26.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 137,
+              "Title": "NewPass.cshtml",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\NewPass.cshtml",
+              "RelativeDocumentMoniker": "WebBanDT\\Views\\Account\\NewPass.cshtml",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Views\\Account\\NewPass.cshtml",
+              "RelativeToolTip": "WebBanDT\\Views\\Account\\NewPass.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-18T07:57:35.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 138,
+              "Title": "DataContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\DataContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "WebBanDT\\Migrations\\DataContextModelSnapshot.cs",
+              "ToolTip": "D:\\DH Huflit\\Nam 3\\HK2\\BDCLPM\\DA\\WebBanDT_Asp.netCore\\WebBanDT\\Migrations\\DataContextModelSnapshot.cs",
+              "RelativeToolTip": "WebBanDT\\Migrations\\DataContextModelSnapshot.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T06:45:02.013Z"
             }
           ]
         }

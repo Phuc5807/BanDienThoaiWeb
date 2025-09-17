@@ -15,8 +15,8 @@
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
 	<link rel="stylesheet" href="https://code.jquery.com/ui/1.14.0/themes/base/jquery-ui.css">
     <link href="~/css/csslayout.css" rel="stylesheet" />
-
-
+	
+    <link href="~/css/button.css" rel="stylesheet">
 	<link rel="shortcut icon" href="images/ico/favicon.ico">
 	<link rel="apple-touch-icon-precomposed" sizes="144x144" href="images/ico/apple-touch-icon-144-precomposed.png">
 	<link rel="apple-touch-icon-precomposed" sizes="114x114" href="images/ico/apple-touch-icon-114-precomposed.png">
@@ -38,7 +38,7 @@
 						</div>
 					</div>
 					<div class="col-sm-8">
-						<div class="shop-menu pull-right">
+						 <div class="shop-menu pull-right">
 							<ul class="nav navbar-nav">
 								<li class="dropdown">
 									<a style="cursor:pointer" class="dropdown-toggle" data-toggle="dropdown">
@@ -50,8 +50,8 @@
 										
 									</ul>
 								</li>
-								<li><a asp-action="Wishlist" asp-controller="Home"><i class="fa fa-heart"></i> Yêu thích</a></li>
-								<li><a asp-action="Compare" asp-controller="Home"><i class="fa fa-star"></i> So sánh</a></li>
+								@* <li><a asp-action="Wishlist" asp-controller="Home"><i class="fa fa-heart"></i> Yêu thích</a></li>
+								<li><a asp-action="Compare" asp-controller="Home"><i class="fa fa-star"></i> So sánh</a></li> *@
 								<li><a asp-action="Index" asp-controller="Cart"><i class="fa fa-shopping-cart"></i> Giỏ hàng</a></li>
 								@if (User.Identity?.IsAuthenticated ?? false)
 								{
@@ -64,46 +64,157 @@
 								}
 							</ul>
 
-						</div>
+						</div> 
 					</div>
 				</div>
 			</div>
 		</div><!--/header-middle-->
 
-		<div class="header-bottom">
-			<!--header-bottom-->
-			<div class="container">
-				<div class="row">
-					<div class="col-sm-9">
-						<div class="navbar-header">
-							<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-								<span class="sr-only">Toggle navigation</span>
-								<span class="icon-bar"></span>
-								<span class="icon-bar"></span>
-								<span class="icon-bar"></span>
-                            </button>
-						</div>
-						<div class="mainmenu pull-left">
-							<ul class="nav navbar-nav collapse navbar-collapse">
-								<li><a asp-controller="Home" asp-action="Index" class="active">Home</a></li>
-								
-								
-								<li><a asp-action="Contact" asp-controller="Home">Contact</a></li>
-							</ul>
-						</div>
-					</div>
-					<div class="col-sm-3">
-						<form asp-controller="Product" asp-action="Search" menthod="post">
-							<div class="search_box pull-right">
-								<input type="text" placeholder="Tìm kiếm sản phẩm ngay...." name="searchTerm" />
-								<button class="btn btn-warning" type="submit">Tìm kiếm</button>
-							</div>
-						</form>
+        <div class="header-bottom">
+            <style>
+                /* Định dạng cho phần header-bottom */
+                .header-bottom {
+                    background-color: #f8f9fa; /* Màu nền sáng cho header */
+                    padding: 10px 0;
+                }
 
-					</div>
-				</div>
-			</div>
-		</div><!--/header-bottom-->
+                    /* Định dạng cho container */
+                    .header-bottom .container {
+                        max-width: 1200px;
+                        margin: 0 auto;
+                    }
+
+                    /* Định dạng cho row */
+                    .header-bottom .row {
+                        display: flex;
+                        justify-content: space-between;
+                    }
+
+                    /* Định dạng cho col-sm-9 */
+                    .header-bottom .col-sm-9 {
+                        display: flex;
+                        align-items: center;
+                    }
+
+                    /* Định dạng cho navbar-header */
+                    .header-bottom .navbar-header {
+                        margin-right: 20px;
+                    }
+
+                    /* Định dạng cho nút toggle */
+                    .header-bottom .navbar-toggle {
+                        background-color: #343a40;
+                        border: none;
+                        padding: 10px;
+                    }
+
+                        /* Định dạng cho các icon-bar (3 thanh ngang) */
+                        .header-bottom .navbar-toggle .icon-bar {
+                            background-color: #ffffff;
+                            height: 3px;
+                            width: 25px;
+                            margin: 5px auto;
+                        }
+
+                    /* Định dạng cho menu chính */
+                    .header-bottom .mainmenu ul {
+                        list-style: none;
+                        margin: 0;
+                        padding: 0;
+                        display: flex;
+                    }
+
+                    /* Định dạng cho từng item trong menu */
+                    .header-bottom .mainmenu li {
+                        margin-right: 20px;
+                    }
+
+                    /* Định dạng cho các liên kết trong menu */
+                    .header-bottom .mainmenu a {
+                        color: #333;
+                        font-size: 16px;
+                        text-decoration: none;
+                        display: block;
+                        padding: 10px 15px;
+                    }
+
+                        /* Định dạng cho liên kết active */
+                        .header-bottom .mainmenu a.active {
+                            background-color: #007bff;
+                            color: #fff;
+                            border-radius: 4px;
+                        }
+
+                    /* Định dạng cho col-sm-3 */
+                    .header-bottom .col-sm-3 {
+                        display: flex;
+                        justify-content: flex-end;
+                    }
+
+                    /* Định dạng cho ô tìm kiếm */
+                    .header-bottom .search_box {
+                        display: flex;
+                        align-items: center;
+                        border: 1px solid #ccc;
+                        border-radius: 4px;
+                        padding: 5px 10px;
+                    }
+
+                        /* Định dạng cho input tìm kiếm */
+                        .header-bottom .search_box input {
+                            border: none;
+                            padding: 5px;
+                            font-size: 14px;
+                            flex-grow: 1;
+                        }
+
+                        /* Định dạng cho button tìm kiếm */
+                        .header-bottom .search_box button {
+                            background-color: #ffc107;
+                            border: none;
+                            padding: 6px 12px;
+                            font-size: 14px;
+                            cursor: pointer;
+                            border-radius: 4px;
+                        }
+
+                            /* Định dạng cho button khi hover */
+                            .header-bottom .search_box button:hover {
+                                background-color: #e0a800;
+                            }
+            </style>
+
+            <!--header-bottom-->
+             <div class="container">
+                <div class="row">
+                    <div class="col-sm-9">
+                        <div class="navbar-header">
+                            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                                <span class="sr-only">Toggle navigation</span>
+                                <span class="icon-bar"></span>
+                                <span class="icon-bar"></span>
+                                <span class="icon-bar"></span>
+                            </button>
+                        </div>
+                        <div class="mainmenu pull-left">
+                            <ul class="nav navbar-nav collapse navbar-collapse">
+                                <li><a asp-controller="Home" asp-action="Index" class="active">Trang chủ</a></li>
+                                <li><a asp-action="Contact" asp-controller="Home">Liên hệ</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <form asp-controller="Product" asp-action="Search" method="post">
+                            <div class="search_box pull-right">
+                                <input type="text" placeholder="Tìm kiếm sản phẩm ngay...." name="searchTerm" />
+                                <button class="btn btn-warning" type="submit">Tìm kiếm</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div> 
+        </div>
+        <!--/header-bottom-->
 	</header><!--/header-->
 	<!--/chỗ này là của slider-->
 
@@ -122,7 +233,7 @@
 		<!--Footer-->
 		<partial name="_FooterPartial" />
 		<!--chatbot -->
-		<script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+		@* <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script> *@
 		<df-messenger intent="WELCOME"
 					  chat-title="TTDPhone"
 					  agent-id="913d5c88-90d0-4be1-b909-dc1a0f37f847"

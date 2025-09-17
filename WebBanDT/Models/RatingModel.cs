@@ -16,6 +16,10 @@ namespace WebBanDT.Models
         [Required(ErrorMessage = "Yêu cầu nhập Email")]
         public string Email { get; set; }
         public string Star { get; set; }//để đánh giá sao
+
+        [NotMapped]
+        public DateTime Time { get; set; }
+
         [ForeignKey("ProductId")]
         public ProductModel Product { get; set; }
     }

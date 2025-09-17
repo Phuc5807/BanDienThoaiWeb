@@ -9,307 +9,317 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = WebBanDT
 build_property.RootNamespace = WebBanDT
-build_property.ProjectDir = E:\WebBanDT_Asp.netCore\WebBanDT\
+build_property.ProjectDir = D:\DH Huflit\Nam 3\HK2\BDCLPM\DA\WebBanDT_Asp.netCore\WebBanDT\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 6.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = E:\WebBanDT_Asp.netCore\WebBanDT
+build_property.MSBuildProjectDirectory = D:\DH Huflit\Nam 3\HK2\BDCLPM\DA\WebBanDT_Asp.netCore\WebBanDT
 build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 6.0
+build_property.EnableCodeStyleSeverity = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Brand/Create.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Brand/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQnJhbmRcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Brand/Edit.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Brand/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQnJhbmRcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Brand/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Brand/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQnJhbmRcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Category/Create.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Category/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ2F0ZWdvcnlcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Category/Edit.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Category/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ2F0ZWdvcnlcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Category/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Category/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ2F0ZWdvcnlcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Contact/Edit.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Comment/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ29tbWVudFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Contact/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ29udGFjdFxFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Contact/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Contact/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ29udGFjdFxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Coupon/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Coupon/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ291cG9uXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Dashboard/GetChartData.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcRGFzaGJvYXJkXEdldENoYXJ0RGF0YS5jc2h0bWw=
-build_metadata.AdditionalFiles.CssScope = 
-
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Dashboard/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Dashboard/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcRGFzaGJvYXJkXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Dashboard/ThongKeDoanhThuTheoNgay.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcRGFzaGJvYXJkXFRob25nS2VEb2FuaFRodVRoZW9OZ2F5LmNzaHRtbA==
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Order/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcT3JkZXJcRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Order/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Order/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcT3JkZXJcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Order/ViewOrder.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Order/PaymentMomoInfo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcT3JkZXJcUGF5bWVudE1vbW9JbmZvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Order/ViewOrder.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcT3JkZXJcVmlld09yZGVyLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Product/AddQuantity.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Product/AddQuantity.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcUHJvZHVjdFxBZGRRdWFudGl0eS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Product/Create.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Product/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcUHJvZHVjdFxDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Product/Edit.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Product/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcUHJvZHVjdFxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Product/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcUHJvZHVjdFxFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Product/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Product/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcUHJvZHVjdFxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Role/Create.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Role/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcUm9sZVxDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Role/Edit.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Role/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcUm9sZVxFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Role/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Role/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcUm9sZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Shared/Error.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Shared/_NotificationPartial.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Shared/_NotificationPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXF9Ob3RpZmljYXRpb25QYXJ0aWFsLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Shared/_PaginPartial.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Shared/_PaginPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXF9QYWdpblBhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Shared/_SidebarPartial.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Shared/_SidebarPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXF9TaWRlYmFyUGFydGlhbC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Shared/_ValidationScriptsPartial.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Shipping/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Shipping/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hpcHBpbmdcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Slider/Create.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Slider/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2xpZGVyXENyZWF0ZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Slider/Delete.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Slider/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2xpZGVyXERlbGV0ZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Slider/Edit.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Slider/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2xpZGVyXEVkaXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Slider/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Slider/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2xpZGVyXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/User/Create.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/User/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcVXNlclxDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/User/Edit.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/User/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcVXNlclxFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/User/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/User/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcVXNlclxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/_ViewImports.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/_ViewStart.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/template/FormMail.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/template/FormMail.cshtml]
 build_metadata.AdditionalFiles.TargetPath = dGVtcGxhdGVcRm9ybU1haWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Account/Create.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Account/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Account/ForgotPass.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Account/ForgotPass.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxGb3Jnb3RQYXNzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Account/History.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Account/History.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxIaXN0b3J5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Account/Login.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Account/Login.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Account/NewPass.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Account/NewPass.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxOZXdQYXNzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Account/UpdateAccount.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Account/UpdateAccount.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxVcGRhdGVBY2NvdW50LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Brand/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Brand/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQnJhbmRcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Cart/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Cart/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FydFxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Category/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Category/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcnlcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Checkout/Index.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hlY2tvdXRcSW5kZXguY3NodG1s
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Checkout/PaymentCallBack.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hlY2tvdXRcUGF5bWVudENhbGxCYWNrLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Home/Compare.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Home/Compare.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb21wYXJlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Home/Contact.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Home/Contact.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb250YWN0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Home/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Home/IndexAdmin.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Home/IndexAdmin.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleEFkbWluLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Home/NotFound.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Home/NotFound.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxOb3RGb3VuZC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Home/Privacy.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Home/Wishlist.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Home/Wishlist.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxXaXNobGlzdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Product/Details.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Product/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxEZXRhaWxzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Product/Index.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Product/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Product/Search.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Product/Search.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxTZWFyY2guY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/Components/Brand/Default.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/Components/Brand/Default.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcQnJhbmRcRGVmYXVsdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/Components/Categories/Default.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/Components/Categories/Default.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcQ2F0ZWdvcmllc1xEZWZhdWx0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/Components/Footer/Default.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/Components/Footer/Default.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcRm9vdGVyXERlZmF1bHQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/Error.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_FilterProductsPartial.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_FilterProductsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9GaWx0ZXJQcm9kdWN0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_FooterPartial.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_FooterPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Gb290ZXJQYXJ0aWFsLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_LayoutAdmin.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_LayoutAdmin.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXRBZG1pbi5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_NotificationPartial.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_NotificationPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Ob3RpZmljYXRpb25QYXJ0aWFsLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_PaginPartial.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_PaginPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9QYWdpblBhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_ProductCommentsPartial.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_ProductCommentsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Qcm9kdWN0Q29tbWVudHNQYXJ0aWFsLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_SidebarPartial.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_SidebarPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9TaWRlYmFyUGFydGlhbC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_SliderPartial.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_SliderPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9TbGlkZXJQYXJ0aWFsLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_ValidationScriptsPartial.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/_ViewImports.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/_ViewStart.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Shared/_Layout.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Areas/Admin/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-9lgu9nkpqu
 
-[E:/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_Layout.cshtml]
+[D:/DH Huflit/Nam 3/HK2/BDCLPM/DA/WebBanDT_Asp.netCore/WebBanDT/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-enmzq0vqax

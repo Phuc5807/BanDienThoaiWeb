@@ -1,110 +1,244 @@
-﻿@model ProductDetailsViewModel
+﻿@using System.Security.Claims
+@model ProductDetailsViewModel
+<style>
+    .container {
+    margin-top: 20px;
+}
 
-<div class="row">
-    <div class="col-sm-3">
-        @Html.Partial("_SidebarPartial")
-    </div>
+.product-details {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
 
-    <div class="col-sm-9 padding-right">
-        <!-- Product Details -->
-        <div class="product-details">
-            <div class="row">
-                <div class="col-sm-5">
-                    <div class="view-product">
-                        <img src="~/media/products/@Model.ProductDetals.Image" alt="@Model.ProductDetals.Name" class="img-fluid" />
-                        <h3>ZOOM</h3>
+.product-details .view-product img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.product-information {
+    margin-top: 15px;
+}
+
+.product-price {
+    color: #d9534f;
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.add-to-cart, .btn-secondary {
+    margin-top: 10px;
+    background-color: #5cb85c;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.category-tab {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.product-reviews .review-item {
+    border-bottom: 1px solid #e9e9e9;
+    padding: 10px 0;
+}
+
+.review-form .form-control {
+    margin-bottom: 15px;
+}
+
+.recommended-items .product-card {
+    text-align: center;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.recommended-items .product-card img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.title {
+    margin: 20px 0;
+    font-size: 1.6em;
+    color: #333;
+}
+
+.carousel-inner .item.active .product-card {
+    display: flex;
+    justify-content: center;
+}
+
+</style>
+<div class="container">
+    <div class="row">
+        <aside class="col-sm-3">
+            @Html.Partial("_SidebarPartial")
+        </aside>
+
+        <main class="col-sm-9">
+            <!-- Product Details -->
+            <section class="product-details">
+                <div class="row">
+                    <div class="col-sm-5">
+                        <div class="view-product">
+                            <img src="~/media/products/@Model.ProductDetals.Image" alt="@Model.ProductDetals.Name" class="img-fluid" />
+                        </div>
                     </div>
-                </div>
-                <div class="col-sm-7">
-                    <div class="product-information">
-                        <h2>@Model.ProductDetals.Name</h2>
-                        <span>
-                            <span class="price">@Model.ProductDetals.Price.ToString("#,##0 VNĐ")</span>
-                            <label>Quantity: </label>
+                    <div class="col-sm-7">
+                        <div class="product-information">
+                            <h2>@Model.ProductDetals.Name</h2>
+                            <span class="product-price">@Model.ProductDetals.Price.ToString("#,##0 VNĐ")</span>
+                            <label>Số lượng: </label>
                             <input type="number" min="1" value="1" class="quantity-input" />
                             @if (Model.ProductDetals.Id > 0)
                             {
-                                <a class="btn btn-default add-to-cart" asp-action="Add" asp-controller="Cart" asp-route-Id="@Model.ProductDetals.Id"><i class="fa fa-shopping-cart"></i>Thêm vào giỏ hàng</a>
+                                <a class="btn btn-primary add-to-cart" asp-action="Add" asp-controller="Cart" asp-route-Id="@Model.ProductDetals.Id"><i class="fa fa-shopping-cart"></i> Thêm vào giỏ hàng</a>
                             }
                             else
                             {
-
-                                <button type="button" class="btn btn-default ">
-                                    <i class="fa fa-shopping-cart"></i> Hết hàng
+                                <button type="button" class="btn btn-secondary disabled">
+                                    <i class="fa fa-shopping-cart"></i> Hết hàng
                                 </button>
                             }
-                        </span>
-                        <p><b>Chi tiết:</b> @Model.ProductDetals.Description</p>
-                        <p><b>Thương hiệu:</b> @Model.ProductDetals.Brand.Name</p>
-                        <p><b>Danh mục:</b> @Model.ProductDetals.Category.Name</p>
-                        <p><b>Sản phẩm đã bán được:</b> @Model.ProductDetals.Sold chiếc</p>
+
+                            <div class="product-details-info">
+                                <p><strong>Chi tiết:</strong> @Model.ProductDetals.Description</p>
+                                <p><strong>Thương hiệu:</strong> @Model.ProductDetals.Brand.Name</p>
+                                <p><strong>Danh mục:</strong> @Model.ProductDetals.Category.Name</p>
+                                <p><strong>Đã bán:</strong> @Model.ProductDetals.Sold chiếc</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
-            </div>
-        </div>
+            </section>
 
-        <!-- Category Tab -->
-        <div class="category-tab shop-details-tab">
-            <div class="col-sm-12">
-                <div class="tab-header">
-                    <a href="#reviews" class="tab-link active" data-toggle="tab">Đánh giá sản phẩm</a>
+            <!-- Reviews Section -->
+            <section class="product-reviews">
+                <h3 class="review-title">Đánh giá sản phẩm</h3>
+
+                <!-- Hiển thị thông báo thành công hoặc lỗi -->
+                @if (TempData["success"] != null)
+                {
+                    <div class="alert alert-success">@TempData["success"]</div>
+                }
+                else if (TempData["error"] != null)
+                {
+                    <div class="alert alert-danger">@TempData["error"]</div>
+                }
+
+                <!-- Button to toggle reviews -->
+                <button id="toggle-reviews" class="btn btn-outline-primary mb-3">Hiện đánh giá</button>
+
+                <!-- Reviews List with collapsible functionality -->
+                <div class="reviews-list" id="reviews-list" style="display: none;">
+                    @if (Model.Ratings != null && Model.Ratings.Any())
+                    {
+                        @foreach (var rating in Model.Ratings)
+                        {
+                            <div class="review-item">
+                                <ul class="reviews-meta" style="list-style-type: none; padding: 0;">
+                                    <li>
+                                        <i class="fa fa-user"></i>
+                                        <span class="review-author">@rating.Name</span>
+                                    </li>
+                                    <li>
+                                        <i class="fa fa-calendar"></i>
+                                        <span class="review-date">@rating.Time.ToString("dd-MM-yyyy HH:mm")</span>
+                                    </li>
+                                    <li>
+                                        <i class="fa fa-star"></i>
+                                        <span class="review-stars">@rating.Star sao</span>
+                                    </li>
+                                </ul>
+                                <p class="review-comment">@rating.Comment</p>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <p class="no-reviews">Chưa có đánh giá nào cho sản phẩm này.</p>
+                    }
                 </div>
-            </div>
 
-            <div class="tab-content">
-                <!-- Reviews Tab -->
-                <div class="tab-pane fade" id="reviews">
-                    <div class="col-sm-12">
-                        <ul class="reviews-meta">
-                            <li><i class="fa fa-user"></i> tienAdmin</li>
-                            <li><i class="fa fa-clock-o"></i> 12:41 PM</li>
-                            <li><i class="fa fa-calendar-o"></i> 29-10-2024</li>
-                        </ul>
-                        <form autocomplete="off" asp-action="CommentProduct" asp-controller="Product" method="POST">
-                            <span>
-                                <input type="hidden" name="ProductId" value="@Model.ProductDetals.Id" />
-                                <input name="Star" type="number" min="1" max="5" value="4" />
-                                <input asp-for="Name" type="text" placeholder="Tên của bạn" />
-                                <span asp-validation-for="Name" class="text-danger" />
-                                <input asp-for="Email" type="email" placeholder="Email Address" />
-                                <span asp-validation-for="Email" class="text-danger" />
-                            </span>
-                            <textarea asp-for="Comment" placeholder="Đánh giá của bạn"></textarea>
-                            <span asp-validation-for="Comment" class="text-danger" />
-                            <b>Rating: </b><img src="~/media/products/star.jpg" width="20px" height="20px" />
-                            <button type="submit" class="btn btn-default pull-right">Submit</button>
-                        </form>
+                <!-- Review Form -->
+                <form class="review-form" autocomplete="off" asp-action="CommentProduct" asp-controller="Product" method="POST">
+                    <!-- Gán ID sản phẩm vào form -->
+                    <input type="hidden" name="productId" value="@Model.ProductDetals.Id" />
+
+                    <div class="form-group">
+                        <!-- Đánh giá sao (1-5) -->
+                        <label for="star">Đánh giá sao (1-5):</label>
+                        <input id="star" name="star" type="number" min="1" max="5" value="5" class="form-control" required />
                     </div>
-                </div>
-            </div>
-        </div>
 
-        <!-- Recommended Items -->
-        <div class="recommended_items">
-            <h2 class="title text-center">Sản phẩm liên quan</h2>
-            <div id="recommended-item-carousel" class="carousel slide" data-ride="carousel">
-                <div class="carousel-inner">
-                    <div class="item active">
+                    <div class="form-group">
+                        <!-- Tên người dùng, sử dụng thông tin đã đăng nhập -->
+                        <label for="name">Tên của bạn:</label>
+                        <input id="name" name="name" type="text" value="@User.Identity.Name" class="form-control" readonly required />
+                    </div>
+
+                    <div class="form-group">
+                        <!-- Email của người dùng, sử dụng thông tin email từ claim -->
+                        <label for="email">Email của bạn:</label>
+                        <input id="email" name="email" type="email" value="@User.FindFirstValue(ClaimTypes.Email)" class="form-control" readonly required />
+                    </div>
+
+                    <div class="form-group">
+                        <!-- Nhập nội dung đánh giá -->
+                        <label for="comment">Đánh giá của bạn:</label>
+                        <textarea id="comment" name="comment" placeholder="Đánh giá của bạn" class="form-control" rows="3" required></textarea>
+                    </div>
+
+                    <!-- Nút gửi đánh giá -->
+                    <button type="submit" class="btn btn-primary">Gửi đánh giá</button>
+                </form>
+
+
+            </section>
+
+
+            <!-- Recommended Items -->
+            <section class="recommended-items">
+                <h2 class="title text-center">Sản phẩm liên quan</h2>
+                <div id="recommended-item-carousel" class="carousel slide" data-ride="carousel">
+                    <div class="carousel-inner">
                         @foreach (var relatedProduct in ViewBag.RelatedProducts as IEnumerable<ProductModel>)
                         {
                             <div class="col-sm-4">
-                                <div class="product-image-wrapper">
-                                    <div class="single-products">
-                                        <div class="productinfo text-center">
-                                            <a href="@Url.Action("Details", "Product", new { Id = relatedProduct.Id })">
-                                                <img src="~/media/products/@relatedProduct.Image" alt="@relatedProduct.Name" class="img-fluid" />
-                                                <h2>@relatedProduct.Price.ToString("#,##0 VNĐ")</h2>
-                                                <p>@relatedProduct.Name</p>
-                                            </a>
-                                            <button class="btn btn-default add-to-cart">Thêm vào giỏ hàng</button>
-                                        </div>
-                                    </div>
+                                <div class="product-card">
+                                    <a href="@Url.Action("Details", "Product", new { Id = relatedProduct.Id })">
+                                        <img src="~/media/products/@relatedProduct.Image" alt="@relatedProduct.Name" class="img-fluid" />
+                                        <h4>@relatedProduct.Price.ToString("#,##0 VNĐ")</h4>
+                                        <p>@relatedProduct.Name</p>
+                                    </a>
+                                    <button class="btn btn-secondary">Thêm vào giỏ hàng</button>
                                 </div>
                             </div>
                         }
                     </div>
                 </div>
-            </div>
-        </div>
+            </section>
+        </main>
     </div>
 </div>
+<script>
+    document.getElementById('toggle-reviews').addEventListener('click', function () {
+        var reviewsList = document.getElementById('reviews-list');
+        var isHidden = reviewsList.style.display === 'none';
+
+        // Toggle display
+        reviewsList.style.display = isHidden ? 'block' : 'none';
+
+        // Change button text based on visibility
+        this.textContent = isHidden ? 'Ẩn đánh giá' : 'Hiện đánh giá';
+    });
+</script>

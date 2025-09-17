@@ -29,8 +29,9 @@ namespace WebBanDT.Models
         public string Image { get; set; }
         public int Quantity { get; set; }
         public int Sold { get; set; }
-        public RatingModel Ratings { get; set; }
-		[NotMapped]
+        // Định nghĩa Ratings như một tập hợp để lưu nhiều đánh giá
+        public ICollection<RatingModel> Ratings { get; set; } = new List<RatingModel>();
+        [NotMapped]
 		[FileExtension]
         [Required(ErrorMessage = "Yêu cầu chọn hình ảnh sản phẩm")]
         public IFormFile? ImageUpload {  get; set; }

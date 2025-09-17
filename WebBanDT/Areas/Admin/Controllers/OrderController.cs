@@ -15,9 +15,60 @@ namespace WebBanDT.Areas.Admin.Controllers
 		{
 			_dataContext = context;
 		}
-		public async Task<IActionResult> Index()
+
+
+        [HttpGet]
+        public async Task<IActionResult> Delete(int id)
+        {
+            // Tìm đơn hàng theo Id
+            var order = await _dataContext.Orders.FindAsync(id);
+
+            if (order == null)
+            {
+                return NotFound();
+            }
+
+            return View(order); // Trả về view xác nhận xóa
+        }
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> DeleteConfirmed(int id)
+        {
+            // Tìm đơn hàng theo Id
+            var order = await _dataContext.Orders.FirstOrDefaultAsync(o => o.Id == id);
+
+            if (order == null)
+            {
+                return NotFound();
+            }
+
+            // Xóa tất cả chi tiết đơn hàng dựa trên OrderCode của đơn hàng
+            var orderDetails = await _dataContext.OrderDetails
+                .Where(od => od.OrderCode == order.OrderCode)
+                .ToListAsync();
+
+            _dataContext.OrderDetails.RemoveRange(orderDetails); // Xóa tất cả chi tiết đơn hàng
+
+            // Xóa đơn hàng khỏi cơ sở dữ liệu
+            _dataContext.Orders.Remove(order);
+            await _dataContext.SaveChangesAsync();
+
+            TempData["success"] = "Đơn hàng đã được xóa thành công";
+            return RedirectToAction("Index");
+        }
+
+
+
+
+        public async Task<IActionResult> Index()
 		{
-			return View(await _dataContext.Orders.OrderByDescending(p=>p.Id).ToListAsync());
+			// Lấy số lượng đơn hàng mới
+			var newOrdersCount = await _dataContext.Orders.CountAsync(o => o.Status == 1);
+			// Truyền số lượng đơn hàng mới vào ViewData
+			ViewData["NewOrdersCount"] = newOrdersCount;
+
+			//return View(await _dataContext.Orders.OrderByDescending(p => p.Id).ToListAsync());
+			return View(await _dataContext.Orders.OrderByDescending(p => p.Id).ToListAsync());
 		}
         public async Task<IActionResult> ViewOrder(string orderCode)
         {
@@ -28,81 +79,7 @@ namespace WebBanDT.Areas.Admin.Controllers
             ViewBag.Status= Order.Status;
             return View(detailsOrder);
         }
-        //[HttpPost]
-        //      public async Task<IActionResult> UpdateOrder(string orderCode,int status)
-        //{
-        //          var order = await _dataContext.Orders.FirstOrDefaultAsync(o=>o.OrderCode== orderCode);
-        //	if (order == null)
-        //	{
-        //		return NotFound();
-        //	}
-        //	order.Status = status;
-        //	_dataContext.Update(order);
-        //		if (status == 0)
-        //		{
-        //			//lấy dữ liệu orderdetail dựa vào order.OrderCode
-        //			var DetailsOrder = await _dataContext.OrderDetails
-        //				.Include(od => od.Product)
-        //				.Where(od => od.OrderCode == orderCode)
-        //				.Select
-        //				(od => new
-        //				{
-        //					od.Quantity,
-        //					od.Product.Price,
-        //					od.Product.CapitalPrice,
-        //				}).ToListAsync();
-        //			// Lấy data thống kê dựa vào ngày đặt hàng
-        //			var statisticalModel = await _dataContext.Statisticals
-        //			.FirstOrDefaultAsync(s => s.DateCreated.Date == order.CreatedDate.Date);
 
-        //			if (statisticalModel != null)
-        //			{
-        //                      foreach (var orderDetail in DetailsOrder)
-        //                      {
-
-        //                          //tồn tại ngày thì cộng dồn
-        //                          statisticalModel.Quantity += 1;
-        //                          statisticalModel.Sold += orderDetail.Quantity;
-        //                          statisticalModel.Revenue += (orderDetail.Quantity * orderDetail.Price);
-        //                          statisticalModel.Profit += (orderDetail.Quantity * (orderDetail.Price - orderDetail.CapitalPrice));
-        //                      }
-        //                      _dataContext.Update(statisticalModel);
-        //                  }	
-        //                  else
-        //			{
-        //                      int new_quantity = 0;
-        //                      int new_sold = 0;
-        //                      double new_profit = 0;
-        //                      foreach (var orderDetail in DetailsOrder)
-        //				{
-        //                          new_quantity += 1;
-        //                          new_sold += orderDetail.Quantity;
-        //                          new_profit += orderDetail.Price - orderDetail.CapitalPrice;
-        //                          statisticalModel = new StatisticalModel
-        //                          {
-        //                              DateCreated = order.CreatedDate,
-        //                              Quantity = new_quantity,
-        //                              Sold = new_sold,
-        //                              Revenue = orderDetail.Quantity * orderDetail.Price,
-        //                              Profit = new_profit,
-        //                          };
-        //                      }
-
-
-        //                  }		
-        //			_dataContext.Add(statisticalModel);
-        //		}
-        //          try
-        //          {
-        //             await _dataContext.SaveChangesAsync();
-        //              return Ok(new { success = true, message = "Trạng thái đơn hàng đã được cập nhật thành công" });
-        //          }
-        //          catch (Exception ex)
-        //	{
-        //		return StatusCode(500,"Xảy ra lỗi trong quá trình cập nhật đơn hàng");
-        //	}
-
-        //      }
         [HttpPost]
         public async Task<IActionResult> UpdateOrder(string orderCode, int status)
         {
@@ -185,6 +162,15 @@ namespace WebBanDT.Areas.Admin.Controllers
                 return StatusCode(500, "Xảy ra lỗi trong quá trình cập nhật đơn hàng");
             }
         }
-
+        [HttpGet]
+        public async Task<IActionResult> PaymentMomoInfo(string orderId)
+        {
+            var momoInfo=await _dataContext.MomoInfos.FirstOrDefaultAsync(m=>m.OrderId==orderId);
+            if (momoInfo == null)
+            {
+                return NotFound();  
+            }
+            return View(momoInfo);
+        }
     }
 }

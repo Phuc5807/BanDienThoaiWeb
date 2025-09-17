@@ -8,6 +8,8 @@ using WebBanDT.Models.Repository;
 using System.IO;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Routing.Template;
+using WebBanDT.Service.Momo;
+using WebBanDT.Service.Vnpay;
 
 namespace WebBanDT.Controllers
 {
@@ -16,15 +18,27 @@ namespace WebBanDT.Controllers
         private readonly IWebHostEnvironment _webHostEnvironment;
         private readonly DataContext _dataContext;
         private readonly IEmailSender _emailSender;
+        private readonly IMomoService _momoService; // Add this line
+        private readonly IVnPayService _vnPayService;
+        //   private static readonly HttpClient _httpClient = new HttpClient();
 
-        public CheckoutController(IWebHostEnvironment webHostEnvironment, DataContext dataContext, IEmailSender emailSender)
+        public CheckoutController(
+            IWebHostEnvironment webHostEnvironment,
+            DataContext dataContext,
+            IEmailSender emailSender,
+            IMomoService momoService, IVnPayService vnPayService
+
+
+        )
         {
             _webHostEnvironment = webHostEnvironment;
             _dataContext = dataContext;
             _emailSender = emailSender;
+            _momoService = momoService;
+            _vnPayService = vnPayService;
         }
 
-        public async Task<IActionResult> Checkout()
+        public async Task<IActionResult> Checkout(string OrderId)
         {
             var UserEmail = User.FindFirstValue(ClaimTypes.Email);
             var UserName = User.FindFirstValue(ClaimTypes.Name);
@@ -75,6 +89,16 @@ namespace WebBanDT.Controllers
                 orderItem.CouponCode = coupon_code;
                 orderItem.UserName = UserName;
                 orderItem.UserEmail = UserEmail;
+                //liên quan tới momo
+                if(OrderId != null)
+                {
+                    orderItem.PaymentMethod=OrderId;
+                }
+                else
+                {
+                    orderItem.PaymentMethod = "COD";
+                }
+
                 orderItem.Status = 1;
                 orderItem.CreatedDate = DateTime.Now;
 
@@ -132,6 +156,65 @@ namespace WebBanDT.Controllers
                 return RedirectToAction("History", "Account");
             }
             return View();
+        }
+        [HttpGet]
+         public async Task<IActionResult> PaymentCallBack(MomoInfoModel model)
+        {
+            var response = _momoService.PaymentExecuteAsync(HttpContext.Request.Query);
+            var requestQuery = HttpContext.Request.Query;
+            if (requestQuery["resultCode"] != 0)//nếu tải appp thì ==0
+            {
+                var newMomoInsert = new MomoInfoModel
+                {
+                    OrderId = requestQuery["orderId"],
+                    FullName = User.FindFirstValue(ClaimTypes.Email),
+                    Amount = double.Parse(requestQuery["Amount"]),
+                    OrderInfo = requestQuery["orderInfo"],
+                    DatePaid = DateTime.Now
+                };
+                _dataContext.Add(newMomoInsert);
+                await _dataContext.SaveChangesAsync();
+                //Tiến hành dặt đơn hàng khi thanh toán momo thành công
+                await Checkout(requestQuery["orderId"]);
+            }
+            else
+            {
+                TempData["success"] = "Đã giao dịch Momo không thành công.";
+                return RedirectToAction("Index", "Cart");
+            }
+            
+            return View(response);
+        }
+        [HttpGet]
+        public async Task<IActionResult> PaymentCallbackVnpay()
+        {
+            var response = _vnPayService.PaymentExecute(Request.Query);
+            if (response.VnPayResponseCode == "0")//nếu tải appp thì ==0
+            {
+                var newVnpayInsert = new VnpayModel
+                {
+                    OrderId = response.OrderId,
+                    PaymentMethod = response.PaymentMethod,
+                    OrderDescription = response.OrderDescription,
+                    TransactionId = response.TransactionId,
+                    PaymentId = response.PaymentId,
+                    DateCreated = DateTime.Now
+                };
+
+                _dataContext.Add(newVnpayInsert);
+                await _dataContext.SaveChangesAsync();
+                //Tiến hành dặt đơn hàng khi thanh toán momo thành công
+                var PaymentMethod = response.PaymentMethod;
+                var PaymentId = response.PaymentId;
+              //  await Checkout(PaymentMethod, PaymentId);
+            }
+            else
+            {
+                TempData["success"] = "Đã giao dịch VNpay không thành công.";
+                return RedirectToAction("Index", "Cart");
+            }
+
+            return View(response);
         }
 
     }

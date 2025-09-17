@@ -73,9 +73,10 @@
                     <td>@shipping.City</td>
                     <td>@shipping.District</td>
                     <td>@shipping.Ward</td>
-                    <td>@shipping.Price.</td>
+                    <td>@shipping.Price.ToString("#,##0") VNĐ</td>
+
                     <td>
-                        <a onclick="return confirm('Bạn có chắc muốn xóa')" href="@Url.Action("Delete", "Shipping", new { id =shipping.Id})" class="btn btn-danger">Delete</a>
+                        <a onclick="return confirm('Bạn có chắc muốn xóa')" href="@Url.Action("Delete", "Shipping", new { id =shipping.Id})" class="btn btn-danger">Xóa</a>
                     </td>
                 </tr>
             }

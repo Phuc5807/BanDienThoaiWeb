@@ -9,17 +9,71 @@
     
     <div class="container mt-5">
         <h3 class="text-center">Thống kê</h3>
-        <h4 class="text-center">Tổng Doanh thu của Cửa hàng</h4>
 
-        <div class="row my-4">
-            <div class="col-md-4">
-                <div class="card text-white bg-primary mb-3">
-                    <div class="card-header">Tổng doanh thu</div>
+        <div class="row">
+            <div class="col-md-2">
+                <div class="card text-center mb-3">
                     <div class="card-body">
-                        <p class="card-text">@ViewBag.TotalRevenue VND</p>
+                        <p class="card-text">Sản phẩm</p>
+                        <h5>@ViewBag.CountProduct</h5>
                     </div>
                 </div>
             </div>
+            <div class="col-md-2">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <p class="card-text">Đơn hàng</p>
+                        <h5>@ViewBag.CountOrder</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <p class="card-text">Danh mục</p>
+                        <h5>@ViewBag.CountCategory</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <p class="card-text">Thương hiệu</p>
+                        <h5>@ViewBag.CountBrand</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <p class="card-text">Người dùng</p>
+                        <h5>@ViewBag.CountUser</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+        <h4 class="text-center">Tổng Doanh thu của Cửa hàng</h4>
+
+       
+        <div class="col-md-4">
+            <div class="card text-white bg-primary mb-3">
+                <div class="card-header">Tổng doanh thu cửa hàng</div>
+                <div class="card-body">
+                    <p class="card-text">@ViewBag.TotalRevenue VND</p>
+                </div>
+            </div>
+        </div>
+          @*   <div class="col-md-4">
+                <div class="card text-white bg-primary mb-3">
+                    <div class="card-header">Tổng tiền cửa hàng nhận</div>
+                    <div class="card-body">
+                    <p class="card-text">@ViewBag.TongDoanhThuSauTruGiaNhap VND</p>
+                    </div>
+                </div>
+            </div> *@
             <div class="col-md-4">
                 <div class="card text-white bg-success mb-3">
                     <div class="card-header">Tổng doanh thu sản phẩm</div>
@@ -68,52 +122,7 @@
 
         <!-- Canvas cho biểu đồ -->
         <canvas id="revenueChart" width="800" height="400"></canvas>
-        <h4 class="text-center">Thống kê khác</h4>
-        <div class="row">
-            <div class="col-md-2">
-                <div class="card text-center mb-3">
-                    <div class="card-body">
-                        <p class="card-text">Sản phẩm</p>
-                        <h5>@ViewBag.CountProduct</h5>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-2">
-                <div class="card text-center mb-3">
-                    <div class="card-body">
-                        <p class="card-text">Đơn hàng</p>
-                        <h5>@ViewBag.CountOrder</h5>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-2">
-                <div class="card text-center mb-3">
-                    <div class="card-body">
-                        <p class="card-text">Danh mục</p>
-                        <h5>@ViewBag.CountCategory</h5>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-2">
-                <div class="card text-center mb-3">
-                    <div class="card-body">
-                        <p class="card-text">Thương hiệu</p>
-                        <h5>@ViewBag.CountBrand</h5>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-2">
-                <div class="card text-center mb-3">
-                    <div class="card-body">
-                        <p class="card-text">Người dùng</p>
-                        <h5>@ViewBag.CountUser</h5>
-                    </div>
-                </div>
-            </div>
-        </div>
-
        
-    </div>
     <div class="text-center my-4">
       @*   <a href="@url.action("getchartdata", "dashboard", new { area = "areas" })" class="btn btn-primary">xem dữ liệu biểu đồ</a> *@
       @*   <a asp-area="Admin" asp-controller="Dashboard" asp-action="GetChartData" class="active">Xem dữ liệu biểu đồ</a> *@
@@ -281,6 +290,7 @@
 
             });
         </script>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
 
     }

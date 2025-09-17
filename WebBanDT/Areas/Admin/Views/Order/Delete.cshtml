@@ -1,0 +1,11 @@
+﻿@model WebBanDT.Models.OrderModel
+
+<h2>Xác nhận xóa đơn hàng</h2>
+
+<p>Bạn có chắc chắn muốn xóa đơn hàng với mã <strong>@Model.OrderCode</strong> không?</p>
+
+<form asp-action="DeleteConfirmed" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Xóa</button>
+    <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+</form>

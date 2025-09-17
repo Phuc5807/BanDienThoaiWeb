@@ -1,0 +1,48 @@
+﻿@model IEnumerable<WebBanDT.Models.RatingModel>
+
+<div class="container">
+    <h2>Quản lý Bình luận</h2>
+
+    @if (TempData["success"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["success"]
+        </div>
+    }
+    @if (TempData["error"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["error"]
+        </div>
+    }
+
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Tên sản phẩm</th>
+                <th>Tên người đánh giá</th>
+                <th>Email</th>
+                <th>Đánh giá</th>
+                <th>Thời gian</th>
+                <th>Thao tác</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var rating in Model)
+            {
+                <tr>
+                    <td>@rating.Product.Name</td> <!-- Hiển thị tên sản phẩm -->
+                    <td>@rating.Name</td>
+                    <td>@rating.Email</td>
+                    <td>@Html.Raw(rating.Comment)</td> <!-- Hiển thị bình luận với tag HTML để in đậm nếu có từ nhạy cảm -->
+                    <td>@rating.Time.ToString("dd-MM-yyyy HH:mm")</td>
+                    <td>
+                        <form method="post" action="@Url.Action("Delete", "Comment", new { id = rating.Id })">
+                            <button type="submit" class="btn btn-danger">Xóa</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

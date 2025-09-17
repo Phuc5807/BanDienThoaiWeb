@@ -1,0 +1,11 @@
+﻿@using WebBanDT.Models.Momo
+@model MomoExecuteResponseModel
+
+@{
+    ViewData["title"] = "Kết qua thanh toán thanh công";
+}
+<h5>Thanh toán MOMO thanh cong với: </h5>
+<h6>OrderId : @Model.OrderId</h6>
+<h6>OrderInfo : @Model.OrderInfo</h6>
+<h6>Tổng tiền: @Model.Amount VND</h6>
+<h5>Xem <a asp-controller="Account" asp-action="History">lich su đơn hang da đat</a></h5>

@@ -13,10 +13,10 @@
 	<link href="~/css/bootstrap.min.css" rel="stylesheet">
 	<link href="~/css/font-awesome.min.css" rel="stylesheet">
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/morris.js/0.5.1/morris.css">
-	<link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.2/dist/sweetalert2.min.css" rel="stylesheet">
+	@*<link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.2/dist/sweetalert2.min.css" rel="stylesheet">*@
 	<link href="https://cdn.datatables.net/2.1.8/css/dataTables.dataTables.min.css" rel="stylesheet">
-	<link href="https://cdn.datatables.net/buttons/3.1.2/css/buttons.dataTables.css" rel="stylesheet">
-	
+	@*<link href="https://cdn.datatables.net/buttons/3.1.2/css/buttons.dataTables.css" rel="stylesheet">*@
+
 	<!--[if lt IE 9]>
 	<script src="~/js/html5shiv.~/js"></script>
 	<script src="~/js/respond.min.~/js"></script>
@@ -27,7 +27,154 @@
 	<link rel="apple-touch-icon-precomposed" sizes="72x72" href="images/ico/apple-touch-icon-72-precomposed.png">
 	<link rel="apple-touch-icon-precomposed" href="images/ico/apple-touch-icon-57-precomposed.png">
 </head><!--/head-->
+<style>
+	* Global styles */
+	body {
+		font-family: Arial, sans-serif;
+		background-color: #f9f9f9; /* Light background */
+		color: #555; /* Slightly darker text */
+	}
 
+	/* Header styles */
+	#header {
+		background-color: #bbdefb; /* Lighter blue for header */
+		color: #333;
+	}
+
+	.header_top, .header-middle, .header-bottom {
+		background-color: #cfe2f3; /* Even lighter blue for a subtle effect */
+	}
+
+	.logo img {
+		max-width: 180px;
+	}
+
+	/* Navbar */
+	.navbar-header button.navbar-toggle {
+		border: 1px solid #ddd;
+	}
+
+	.mainmenu ul {
+		list-style: none;
+		padding: 0;
+		display: flex;
+		flex-wrap: wrap; /* Allow items to wrap onto the next line */
+		justify-content: space-evenly; /* Distribute the items evenly across the navbar */
+	}
+
+		.mainmenu ul li {
+			display: inline-block;
+			margin-right: 20px;
+			margin-bottom: 10px; /* Spacing between rows */
+		}
+
+			.mainmenu ul li a {
+				color: #333;
+				text-transform: uppercase;
+				text-decoration: none;
+				padding: 12px 25px;
+				border-radius: 5px;
+				transition: background-color 0.3s ease;
+				font-weight: normal; /* Remove bold */
+			}
+
+				.mainmenu ul li a:hover,
+				.mainmenu ul li a.active {
+					background-color: #bbdefb; /* Light blue background on hover or active */
+					color: #0056b3; /* Darker text on hover */
+				}
+
+	/* Footer styles */
+	#footer {
+		background-color: #e1f5fe; /* Soft, light blue footer */
+		color: #333;
+		padding: 15px 0;
+		text-align: center;
+	}
+
+	/* Container section */
+	section {
+		margin-top: 25px;
+	}
+
+	/* Notification and content */
+	.notification, .content {
+		margin: 20px 0;
+	}
+
+	/* Table styles (DataTable) */
+	table {
+		width: 100%;
+		margin-top: 25px;
+		border-collapse: collapse;
+	}
+
+		table th, table td {
+			padding: 12px;
+			border: 1px solid #ddd;
+			text-align: center;
+		}
+
+		table th {
+			background-color: #bbdefb; /* Light blue background for headers */
+			color: #333;
+		}
+
+		table tr:nth-child(even) {
+			background-color: #f8f8f8; /* Very light gray for even rows */
+		}
+
+		table tr:hover {
+			background-color: #e1f5fe; /* Soft highlight on hover */
+		}
+
+	/* Button styles */
+	.btn {
+		background-color: #bbdefb;
+		color: #333;
+		border: none;
+		padding: 12px 25px;
+		border-radius: 5px;
+		transition: background-color 0.3s ease;
+	}
+
+		.btn:hover {
+			background-color: #90caf9; /* Slightly darker shade of blue on hover */
+		}
+
+	<style >
+	/* Đặt menu thành 2 hàng */
+	.mainmenu ul {
+		list-style: none;
+		padding: 0;
+		display: flex;
+		flex-wrap: wrap; /* Cho phép các mục menu xuống hàng khi không đủ chỗ */
+		justify-content: space-evenly; /* Các mục sẽ phân bố đều trong hàng */
+	}
+
+	.mainmenu ul li {
+		display: inline-block;
+		margin-right: 15px; /* Khoảng cách giữa các mục */
+		margin-bottom: 10px; /* Khoảng cách giữa các hàng */
+	}
+
+		.mainmenu ul li a {
+			color: #333;
+			text-transform: uppercase;
+			text-decoration: none;
+			padding: 10px 20px;
+			border-radius: 5px;
+			transition: background-color 0.3s ease;
+			font-weight: normal; /* Không in đậm */
+		}
+
+			/* Thêm hiệu ứng hover */
+			.mainmenu ul li a:hover,
+			.mainmenu ul li a.active {
+				background-color: #bbdefb; /* Màu nền khi hover hoặc active */
+				color: #0056b3; /* Màu chữ khi hover */
+			}
+</style>
 <body>
 	<header id="header">
 		<!--header-->
@@ -81,12 +228,31 @@
 									<li><a asp-area="Admin" asp-controller="Shipping" asp-action="Index">Vận chuyển</a></li>
 									<li><a asp-area="Admin" asp-controller="Category" asp-action="Index">Danh mục</a></li>
 									<li><a asp-area="Admin" asp-controller="Brand" asp-action="Index">Thương hiệu</a></li>
-									<li><a asp-area="Admin" asp-controller="Order" asp-action="Index">Đơn hàng</a></li>
+								<li>
+									<a asp-area="Admin" asp-controller="Order" asp-action="Index">
+										Đơn hàng
+											@if (ViewData["NewOrdersCount"] != null && (int)ViewData["NewOrdersCount"] > 0)
+											{
+											<span class="badge badge-danger">@ViewData["NewOrdersCount"]</span> <!-- Hiển thị số lượng đơn hàng mới -->
+											}
+									</a>
+								</li>
 									<li><a asp-area="Admin" asp-controller="User" asp-action="Index">Tài khoản</a></li>
 									<li><a asp-area="Admin" asp-controller="Role" asp-action="Index">Phân quyền</a></li>
 									<li><a asp-area="Admin" asp-controller="Slider" asp-action="Index">Sliders</a></li>
 									<li><a asp-area="Admin" asp-controller="Contact" asp-action="Index">Liên hệ</a></li>
-								<li><a asp-area="Admin" asp-controller="Coupon" asp-action="Index">Khuyến mãi</a></li>
+									<li><a asp-area="Admin" asp-controller="Coupon" asp-action="Index">Khuyến mãi</a></li>
+								<li>
+									<a asp-area="Admin" asp-controller="Comment" asp-action="Index" >
+										Bình luận
+										@if (ViewData["ViolationsCount"] != null && (int)ViewData["ViolationsCount"] > 0)
+										{
+											<span class="badge badge-danger">@ViewData["ViolationsCount"]</span> <!-- Hiển thị số lượng vi phạm -->
+										}
+
+									</a>
+								</li>
+								
 
 							</ul>
 						</div>

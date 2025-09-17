@@ -83,7 +83,7 @@ namespace WebBanDT.Service.Momo
 
             return new MomoExecuteResponseModel()
             {
-                Amount = amount,
+               Amount = double.Parse(amount), // Chuyển đổi từ string sang double
                 OrderId = orderId,
                 OrderInfo = orderInfo
             };

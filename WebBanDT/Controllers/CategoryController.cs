@@ -55,7 +55,6 @@ namespace WebBanDT.Controllers
 						productsByCategory=productsByCategory.OrderByDescending(p => p.Id);
 					}
 				}
-
 				else
 				{
 					productsByCategory = productsByCategory.OrderByDescending(p => p.Id);

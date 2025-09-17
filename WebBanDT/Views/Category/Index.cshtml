@@ -1,159 +1,220 @@
 ﻿@model IEnumerable<ProductModel>
 
 <div class="col-sm-3">
-	@Html.Partial("_SidebarPartial")
+    @Html.Partial("_SidebarPartial")
 </div>
+
 <style>
-	.product-image-wrapper{
-		height:450px
-	}
+    .features_items .col-sm-4 {
+        flex: 0 0 32%; /* Đảm bảo mỗi sản phẩm chiếm 32% chiều rộng */
+        margin-bottom: 30px;
+        box-sizing: border-box;
+    }
+
+    .product-image-wrapper {
+        border: 1px solid #eaeaea; /* Viền xung quanh mỗi sản phẩm */
+        padding: 15px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Bóng đổ nhẹ */
+        background-color: #fff; /* Màu nền trắng */
+        border-radius: 5px; /* Bo góc */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .productinfo {
+        margin-bottom: 15px;
+    }
+
+        .productinfo img {
+            width: 100%; /* Đảm bảo hình ảnh chiếm toàn bộ chiều rộng của container */
+            height: 200px; /* Đặt chiều cao cố định */
+            object-fit: cover; /* Đảm bảo hình ảnh không bị méo và cắt để vừa khung */
+            object-position: center; /* Căn giữa hình ảnh */
+        }
+    .choose ul.nav-pills.nav-justified {
+        display: flex;
+        justify-content: space-between; /* Căn đều các nút */
+        padding-left: 0;
+        list-style-type: none;
+    }
+
+    .choose .nav-pills li {
+        width: 48%; /* Mỗi nút chiếm gần nửa chiều rộng */
+        margin-bottom: 10px; /* Khoảng cách giữa các nút */
+    }
+
+    .add-btn-wishlist, .add-btn-compare {
+        padding: 5px 10px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .add-btn-wishlist {
+        background-color: #f8d7da;
+        color: #721c24;
+        border: 1px solid #f5c6cb;
+    }
+
+    .add-btn-compare {
+        background-color: #cce5ff;
+        color: #004085;
+        border: 1px solid #b8daff;
+    }
+
+        .add-btn-wishlist:hover, .add-btn-compare:hover {
+            opacity: 0.8;
+        }
+
+
 </style>
+
 <div class="col-sm-9 padding-right">
-	<partial name="_FilterProductsPartial">
-	<div class="features_items">
-		<!--features_items-->
-		<h2 class="title text-center">@ViewBag.Slug</h2>
-		@foreach (var item in Model)
-		{
-			<div class="col-sm-4">
-						<div class="product-image-wrapper">
-							<div class="single-products">
-								<a asp-action="Details" asp-controller="Product" asp-route-Id="@item.Id">
-								<div class="productinfo text-center">
-									<img src="~/media/products/@item.Image" alt="@item.Name" width="100%" />
-									<h2>@item.Price.ToString("#,##0 VNĐ")</h2>
-									<p>@item.Name</p>
-									<p>Danh mục : @item.Category.Name</p>
-									<p>Thương hiệu : @item.Brand.Name</p>
-								@if (@item.Quantity > 0)
-								{
-									<a class="btn btn-default add-to-cart" asp-action="Add" asp-controller="Cart" asp-route-Id="@item.Id"><i class="fa fa-shopping-cart"></i>Add to cart</a>
-								}
-								else
-								{
+    <partial name="_FilterProductsPartial">
+        <div class="features_items">
+            <!--features_items-->
+            <h2 class="title text-center">@ViewBag.Slug</h2>
+            <div class="row">
+                @foreach (var item in Model)
+                {
+                    <div class="col-sm-4">
+                        <div class="product-image-wrapper">
+                            <div class="single-products">
+                                <a asp-action="Details" asp-controller="Product" asp-route-Id="@item.Id">
+                                    <div class="productinfo text-center">
+                                        <img src="~/media/products/@item.Image" alt="@item.Name" />
+                                        <h2>@item.Price.ToString("#,##0 VNĐ")</h2>
+                                        <p>@item.Name</p>
+                                        <p>Danh mục : @item.Category.Name</p>
+                                        <p>Thương hiệu : @item.Brand.Name</p>
+                                        @if (@item.Quantity > 0)
+                                        {
+                                            <a class="btn btn-default add-to-cart" asp-action="Add" asp-controller="Cart" asp-route-Id="@item.Id">
+                                                <i class="fa fa-shopping-cart"></i>Thêm vào giỏ hàng
+                                            </a>
+                                        }
+                                        else
+                                        {
+                                            <button type="button" class="btn btn-default ">
+                                                <i class="fa fa-shopping-cart"></i> Hết hàng
+                                            </button>
+                                        }
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="choose">
+                            @if (User.Identity?.IsAuthenticated ?? false)
+                            {
+                                <ul class="nav nav-pills nav-justified">
+                                    <li>
+                                        <button class="btn btn-danger add-btn-wishlist" data-product_id="@item.Id">
+                                            <i class="fa fa-heart"></i> Yêu thích
+                                        </button>
+                                    </li>
+                                    <li>
+                                        <button class="btn btn-primary add-btn-compare" data-product_id="@item.Id">
+                                            <i class="fa fa-exchange"></i> <!-- Icon So sánh --> So sánh
+                                        </button>
+                                    </li>
+                                </ul>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+</div>
 
-									<button type="button" class="btn btn-default ">
-										<i class="fa fa-shopping-cart"></i> Hết hàng
-									</button>
-								}
-							</div>
-							</a>
-					
-							</div>
-						</div>
-					<div class="choose">
-						@if (User.Identity?.IsAuthenticated ?? false)
-						{
-							<ul class="nav nav-pills nav-justified">
-								<li>
-									<button class="btn btn-danger add-btn-wishlist" data-product_id="@item.Id">
-										<i class="fa fa-heart"></i> Yêu thích
-									</button>
-								</li>
-								<li>
-									<button class="btn btn-primary add-btn-compare" data-product_id="@item.Id">
-										<i class="fa fa-heart"></i> So sánh
-									</button>
-								</li>
 
-
-
-							</ul>
-						}
-					</div>
-			</div>
-		}
-	</div>
 @section Scripts {
-			<script src="https://code.jquery.com/jquery-3.7.1.js"></script>
-			<script src="https://code.jquery.com/ui/1.14.0/jquery-ui.js"></script>
-			<script>
-				$(document).ready(function () {
-					$(function () {
-						$("#slider-range").slider({
-							range: true,
-							step: 100000,
-							min: 1000000,
-							max: 50000000,
-							values: [1000000, 3000000],
-							slide: function (event, ui) {
-								$("#amount").val(
-									new Intl.NumberFormat('vn-VN', { style: 'currency', currency: 'VND' })
-										.format(ui.values[0])
-									+ " - " + new Intl.NumberFormat('vn-VN', { style: 'currency', currency: 'VND' })
-										.format(ui.values[1]))
-							}
-						});
-						$("#amount").val(
-							new Intl.NumberFormat('vn-VN', { style: 'currency', currency: 'VND' })
-							.format($("#slider-range").slider("values", 0)) +
-							" - " + new Intl.NumberFormat('vn-VN', { style: 'currency', currency: 'VND' })
-								.format($("#slider-range").slider("values", 1)));
-					});
-					//btn lọc giá
-					$('.btn-locgia').on('click', function () {
-						var url = $(this).data("current_url");
-						if (url) {
-							window.location = url + "?startprice=" + $("#slider-range").slider("values", 0)
-								+ "&endprice=" + $("#slider-range").slider("values", 1)
-						}
-						return false;
-					});
-				});
-			</script>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.0/jquery-ui.js"></script>
+    <script>
+        $(document).ready(function () {
+            $(function () {
+                $("#slider-range").slider({
+                    range: true,
+                    step: 100000,
+                    min: 1000000,
+                    max: 50000000,
+                    values: [1000000, 3000000],
+                    slide: function (event, ui) {
+                        $("#amount").val(
+                            new Intl.NumberFormat('vn-VN', { style: 'currency', currency: 'VND' })
+                                .format(ui.values[0])
+                            + " - " + new Intl.NumberFormat('vn-VN', { style: 'currency', currency: 'VND' })
+                                .format(ui.values[1]))
+                    }
+                });
+                $("#amount").val(
+                    new Intl.NumberFormat('vn-VN', { style: 'currency', currency: 'VND' })
+                    .format($("#slider-range").slider("values", 0)) +
+                    " - " + new Intl.NumberFormat('vn-VN', { style: 'currency', currency: 'VND' })
+                        .format($("#slider-range").slider("values", 1)));
+            });
+            //btn lọc giá
+            $('.btn-locgia').on('click', function () {
+                var url = $(this).data("current_url");
+                if (url) {
+                    window.location = url + "?startprice=" + $("#slider-range").slider("values", 0)
+                        + "&endprice=" + $("#slider-range").slider("values", 1)
+                }
+                return false;
+            });
+        });
+    </script>
 
-			<script type="text/javascript">
-		$(document).ready(function () {
-			$('#sort_by').on('change', function () {
-				var url = $(this).val();
-				if (url) {
-					window.location = url;
-				}
-				return false;
-			});
-		});
-	</script>
-			<script>
-				$(document).ready(function () {
+        <script type="text/javascript" >
+            $(document).ready(function () {
+                $('#sort_by').on('change', function () {
+                    var url = $(this).val();
+                    if (url) {
+                        window.location = url;
+                    }
+                    return false;
+                });
+            });
+        </script>
+        <script>
+        $(document).ready(function () {
+            $('.add-btn-wishlist').click(function () {
+                var Id = $(this).data("product_id");
 
-					$('.add-btn-wishlist').click(function () {
-						var Id = $(this).data("product_id");
+                $.ajax({
+                    type: "POST",
+                    url: "@Url.Action("AddWishList", "Home")",
+                    data: { Id: Id },
+                    success: function (result) {
+                        if (result.success) {
+                            Swal.fire("Thêm vào sản phẩm yêu thích thành công");
+                        } else {
+                            Swal.fire("Đã xảy ra lỗi khi thêm vào yêu thích");
+                        }
+                    },
+                    error: function () {
+                        Swal.fire("Đã xảy ra lỗi khi thêm vào yêu thích");
+                    }
+                });
+            });
+        });
+        </script>
 
-						$.ajax({
-							type: "POST",
-							url: "@Url.Action("AddWishList", "Home")",
-							data: { Id: Id },
-							success: function (result) {
-								if (result.success) {
-									Swal.fire("Thêm vào sản phẩm yêu thích thành công");
-								} else {
-									Swal.fire("Đã xảy ra lỗi khi thêm vào yêu thích");
-								}
-							},
-							error: function () {
-								Swal.fire("Đã xảy ra lỗi khi thêm vào yêu thích");
-							}
-						});
-					});
-				});
-			</script>
+        //so sánh
+        <script>
+            $('.add-btn-compare').click(function () {
+                var Id = $(this).data("product_id");
 
-			<!--so sánh -->
-			<script>
-				$('.add-btn-compare').click(function () {
-					var Id = $(this).data("product_id");
-
-					$.ajax({
-						type: "POST",
-						url: "@Url.Action("AddCompare", "Home")",
-						data: { Id: Id }, //gửi data về ht
-						success: function (result) {
-							if (result) {
-								Swal.fire("Thêm vào so sánh sản phẩm thành công");
-							}
-						}
-					});
-				});
-
-			</script>
+                $.ajax({
+                    type: "POST",
+                    url: "@Url.Action("AddCompare", "Home")",
+                    data: { Id: Id }, //gửi data về ht
+                    success: function (result) {
+                        if (result) {
+                            Swal.fire("Thêm vào so sánh sản phẩm thành công");
+                        }
+                    }
+                });
+            });
+        </script>
 }

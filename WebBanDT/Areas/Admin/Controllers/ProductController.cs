@@ -157,32 +157,78 @@ namespace WebBanDT.Areas.Admin.Controllers
             }
 
         }
-        [HttpPost]
-        public async Task<IActionResult> Delete(int Id)
+        //[HttpPost]
+        //public async Task<IActionResult> Delete(int Id)
+        //{
+        //    ProductModel product = await _dataContext.Products.FindAsync(Id);
+        //    if(product == null)
+        //    {
+        //        return NotFound();
+        //    }
+        //    string uploadDir = Path.Combine(_webHostEnviroment.WebRootPath, "media/products");
+        //    string oldfileImage = Path.Combine(uploadDir, product.Image);
+        //    try
+        //    {
+        //        if (System.IO.File.Exists(oldfileImage))
+        //        {
+        //          System.IO.File.Delete(oldfileImage);
+        //        }
+        //    }catch (Exception ex)
+        //    {
+        //        ModelState.AddModelError("", "An error occurred while deleteing the product image");
+        //    }
+
+        //    _dataContext.Products.Remove(product);
+        //    await _dataContext.SaveChangesAsync();
+        //    TempData["error"] = "Sản phẩm đã xóa";
+        //    return RedirectToAction("Index");
+        //}
+
+
+        [HttpGet]
+        public async Task<IActionResult> Delete(int id)
         {
-            ProductModel product = await _dataContext.Products.FindAsync(Id);
-            if(product == null)
+            // Tìm sản phẩm theo Id
+            var product = await _dataContext.Products.FindAsync(id);
+
+            if (product == null)
             {
                 return NotFound();
             }
-            string uploadDir = Path.Combine(_webHostEnviroment.WebRootPath, "media/products");
-            string oldfileImage = Path.Combine(uploadDir, product.Image);
-            try
+
+            return View(product); // Trả về trang xác nhận xóa sản phẩm
+        }
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> DeleteConfirmed(int id)
+        {
+            // Tìm sản phẩm theo Id
+            var product = await _dataContext.Products.FindAsync(id);
+
+            if (product == null)
             {
-                if (System.IO.File.Exists(oldfileImage))
-                {
-                  System.IO.File.Delete(oldfileImage);
-                }
-            }catch (Exception ex)
-            {
-                ModelState.AddModelError("", "An error occurred while deleteing the product image");
+                return NotFound();
             }
-          
+
+            // Thiết lập đường dẫn cho ảnh
+            string uploadDir = Path.Combine(_webHostEnviroment.WebRootPath, "media/products");
+            string oldFileImage = Path.Combine(uploadDir, product.Image);
+
+            // Xóa ảnh sản phẩm nếu có
+            if (System.IO.File.Exists(oldFileImage))
+            {
+                System.IO.File.Delete(oldFileImage);
+            }
+
+            // Xóa sản phẩm khỏi cơ sở dữ liệu
             _dataContext.Products.Remove(product);
             await _dataContext.SaveChangesAsync();
-            TempData["error"] = "Sản phẩm đã xóa";
+
+            TempData["success"] = "Sản phẩm đã được xóa thành công";
             return RedirectToAction("Index");
         }
+
+
         // add more quantity to products
         //[Route("AddQuantity")]
         [HttpGet]

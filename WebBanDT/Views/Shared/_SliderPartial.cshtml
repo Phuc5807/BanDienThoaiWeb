@@ -1,13 +1,65 @@
-﻿@{int index=0;}
+﻿@{ int index = 0; }
 <style>
-	.carousel-inner{
-		width:100%;
-		height:436px !important;
+	/* Carousel Inner */
+	.carousel-inner {
+		width: 100%;
+		height: 436px !important;
+		overflow: hidden; /* Đảm bảo không có gì vượt ra ngoài */
 	}
+
+	/* Item transitions */
 	.carousel-inner .item {
-		transition: transform 0.5s ease-in-out; /* Adjust the timing as needed */
+		transition: transform 0.5s ease-in-out; /* Mượt mà khi chuyển slide */
 	}
+
+	/* Slider Image */
+	.carousel-inner .item img {
+		width: 100%;
+		height: auto;
+		max-height: 436px; /* Giới hạn chiều cao của ảnh */
+		object-fit: cover; /* Đảm bảo ảnh không bị méo mó */
+	}
+
+	/* Carousel Control (Left & Right Arrows) */
+	.control-carousel {
+		position: absolute;
+		top: 50%;
+		transform: translateY(-50%);
+		z-index: 10;
+	}
+
+	.control-carousel.left {
+		left: 10px;
+	}
+
+	.control-carousel.right {
+		right: 10px;
+	}
+
+	/* Indicators */
+	.carousel-indicators {
+		position: absolute;
+		bottom: 10px;
+		left: 50%;
+		transform: translateX(-50%);
+		z-index: 10;
+	}
+
+	.carousel-indicators li {
+		border-radius: 50%;
+		background-color: #fff;
+		width: 10px;
+		height: 10px;
+	}
+
+	.carousel-indicators .active {
+			background-color: #007bff; /* Màu sắc chỉ mục khi active #007bff*/
+	}
+
+	/* Responsive Design */
+	
 </style>
+
 <section id="slider">
 	<!-- Slider -->
 	<div class="container">
@@ -16,12 +68,16 @@
 				<div id="slider-carousel" class="carousel slide" data-ride="carousel" data-interval="2000">
 					<!-- Set interval for 2 seconds -->
 					<ol class="carousel-indicators">
-						<li data-target="#slider-carousel" data-slide-to="0" class="active"></li>
-						<li data-target="#slider-carousel" data-slide-to="1"></li>
-						<li data-target="#slider-carousel" data-slide-to="2"></li>
+						@foreach (var slider in ViewBag.Sliders)
+						{
+							<li data-target="#slider-carousel" data-slide-to="@index" class="@((index == 0) ? "active" : "")"></li>
+							index++;
+						}
 					</ol>
+					
 					<div class="carousel-inner">
-						@foreach(var slider in ViewBag.Sliders)
+						@{ index = 0; }
+						@foreach (var slider in ViewBag.Sliders)
 						{
 							<div class="item @( index == 0 ? "active" : "")">
 								<div class="col-sm-12">
@@ -30,20 +86,9 @@
 							</div>
 							index++;
 						}
-						@* <div class="item active">
-							<div class="col-sm-6">
-								<h1><span>TTD</span>-PHONE</h1>
-								<h2>Sự lựa chọn tốt nhất khi mua điện thoại</h2>
-								<button type="button" class="btn btn-default get">Mua ngay</button>
-							</div>
-							<div class="col-sm-6">
-								<img src="images/home/girl1.jpg" class="girl img-responsive" alt="" />
-								<img src="images/home/pricing.png" class="pricing" alt="" />
-							</div>
-						</div> *@
-						
 					</div>
 
+					<!-- Carousel Controls -->
 					<a href="#slider-carousel" class="left control-carousel hidden-xs" data-slide="prev">
 						<i class="fa fa-angle-left"></i>
 					</a>

@@ -10,8 +10,8 @@
         pageNo = pager.CurrentPage;
     }
 }
-<h3>List Products</h3>
-<a asp-action="Create" asp-controller="Category"> Add Category</a>
+<h3>Danh sách danh mục</h3>
+<a asp-action="Create" asp-controller="Category" class="btn btn-warning btn-sm confirmDeletion"> Thêm danh mục</a>
 <table class="table" id="my-table">
     <thead>
         <tr>
@@ -44,8 +44,8 @@
                     }
                 </td>
                 <td>
-                    <a asp-action="Edit" class="btn btn-warning btn-sm confirmDeletion" asp-controller="Category" asp-route-Id="@item.Id" class="btn btn-warning btn-sm">Edit</a>
-                    <a asp-action="Delete" class="btn btn-danger btn-sm confirmDeletion" asp-controller="Category" asp-route-Id="@item.Id" class="btn btn-danger btn-sm">Delete</a>
+                    <a asp-action="Edit" class="btn btn-warning btn-sm confirmDeletion" asp-controller="Category" asp-route-Id="@item.Id" class="btn btn-warning btn-sm">Sửa</a>
+                    <a asp-action="Delete" class="btn btn-danger btn-sm confirmDeletion" asp-controller="Category" asp-route-Id="@item.Id" class="btn btn-danger btn-sm">Xóa</a>
                 </td>
             </tr>
         }

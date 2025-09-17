@@ -256,7 +256,7 @@ namespace WebBanDT.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Brands");
+                    b.ToTable("Brands", (string)null);
                 });
 
             modelBuilder.Entity("WebBanDT.Models.CategoryModel", b =>
@@ -283,7 +283,7 @@ namespace WebBanDT.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Categories");
+                    b.ToTable("Categories", (string)null);
                 });
 
             modelBuilder.Entity("WebBanDT.Models.CompareModel", b =>
@@ -304,7 +304,7 @@ namespace WebBanDT.Migrations
 
                     b.HasIndex("ProductId");
 
-                    b.ToTable("Compares");
+                    b.ToTable("Compares", (string)null);
                 });
 
             modelBuilder.Entity("WebBanDT.Models.ContactModel", b =>
@@ -333,7 +333,7 @@ namespace WebBanDT.Migrations
 
                     b.HasKey("Name");
 
-                    b.ToTable("Contacts");
+                    b.ToTable("Contacts", (string)null);
                 });
 
             modelBuilder.Entity("WebBanDT.Models.CouponModel", b =>
@@ -366,7 +366,35 @@ namespace WebBanDT.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Coupons");
+                    b.ToTable("Coupons", (string)null);
+                });
+
+            modelBuilder.Entity("WebBanDT.Models.MomoInfoModel", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<double>("Amount")
+                        .HasColumnType("float");
+
+                    b.Property<DateTime>("DatePaid")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("FullName")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("OrderId")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("OrderInfo")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("MomoInfos", (string)null);
                 });
 
             modelBuilder.Entity("WebBanDT.Models.OrderDetailModel", b =>
@@ -402,7 +430,7 @@ namespace WebBanDT.Migrations
 
                     b.HasIndex("ProductId");
 
-                    b.ToTable("OrderDetails");
+                    b.ToTable("OrderDetails", (string)null);
                 });
 
             modelBuilder.Entity("WebBanDT.Models.OrderModel", b =>
@@ -422,6 +450,9 @@ namespace WebBanDT.Migrations
                     b.Property<string>("OrderCode")
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("PaymentMethod")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<decimal>("ShippingCost")
                         .HasColumnType("decimal(18,2)");
 
@@ -436,7 +467,7 @@ namespace WebBanDT.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Orders");
+                    b.ToTable("Orders", (string)null);
                 });
 
             modelBuilder.Entity("WebBanDT.Models.ProductModel", b =>
@@ -485,7 +516,7 @@ namespace WebBanDT.Migrations
 
                     b.HasIndex("CategoryId");
 
-                    b.ToTable("Products");
+                    b.ToTable("Products", (string)null);
                 });
 
             modelBuilder.Entity("WebBanDT.Models.ProductQuantityModel", b =>
@@ -507,7 +538,7 @@ namespace WebBanDT.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("ProductQuantities");
+                    b.ToTable("ProductQuantities", (string)null);
                 });
 
             modelBuilder.Entity("WebBanDT.Models.RatingModel", b =>
@@ -536,12 +567,14 @@ namespace WebBanDT.Migrations
                     b.Property<string>("Star")
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<DateTime>("Time")
+                        .HasColumnType("datetime2");
+
                     b.HasKey("Id");
 
-                    b.HasIndex("ProductId")
-                        .IsUnique();
+                    b.HasIndex("ProductId");
 
-                    b.ToTable("Ratings");
+                    b.ToTable("Ratings", (string)null);
                 });
 
             modelBuilder.Entity("WebBanDT.Models.ShippingModel", b =>
@@ -566,7 +599,7 @@ namespace WebBanDT.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Shippings");
+                    b.ToTable("Shippings", (string)null);
                 });
 
             modelBuilder.Entity("WebBanDT.Models.SliderModel", b =>
@@ -593,7 +626,7 @@ namespace WebBanDT.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Sliders");
+                    b.ToTable("Sliders", (string)null);
                 });
 
             modelBuilder.Entity("WebBanDT.Models.StatisticalModel", b =>
@@ -621,7 +654,7 @@ namespace WebBanDT.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Statisticals");
+                    b.ToTable("Statisticals", (string)null);
                 });
 
             modelBuilder.Entity("WebBanDT.Models.WishListModel", b =>
@@ -642,7 +675,7 @@ namespace WebBanDT.Migrations
 
                     b.HasIndex("ProductId");
 
-                    b.ToTable("WishLists");
+                    b.ToTable("WishLists", (string)null);
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRoleClaim<string>", b =>
@@ -740,8 +773,8 @@ namespace WebBanDT.Migrations
             modelBuilder.Entity("WebBanDT.Models.RatingModel", b =>
                 {
                     b.HasOne("WebBanDT.Models.ProductModel", "Product")
-                        .WithOne("Ratings")
-                        .HasForeignKey("WebBanDT.Models.RatingModel", "ProductId")
+                        .WithMany("Ratings")
+                        .HasForeignKey("ProductId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
